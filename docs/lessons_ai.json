@@ -791,6 +791,66 @@
     "https://www.ddaily.co.kr/page/view/2026112715584873716",
     "https://kbthink.com/stock/trading.html"
    ]
+  },
+  {
+   "id": "ai-2026-11-29",
+   "title": "일찍 닫은 날, 한 주 성적표 읽기",
+   "terms": [
+    "stock_index",
+    "trading_volume"
+   ],
+   "cards": [
+    "11월 27일 미국 증시는 추수감사절 다음 날이라 오후 1시에 일찍 문을 닫았어요.",
+    "이날 미국 3대 지수가 모두 올랐고, 한 주로 보면 나스닥이 4월 이후 가장 크게 올랐어요.",
+    "연휴 영향으로 이날 거래량은 평소보다 적었어요. 거래량이 적은 날의 숫자는 조심해서 봐요.",
+    "이번 주는 AI 투자 걱정으로 크게 흔들렸다가 기술주가 반등한 한 주였어요.",
+    "'주간 최대 상승' 뉴스를 보면 그 전에 얼마나 내렸는지도 함께 확인해요."
+   ],
+   "quiz": [
+    {
+     "q": "11월 27일 미국 증시는 언제 문을 닫았을까요?",
+     "options": [
+      "오후 1시",
+      "정오",
+      "평소와 같은 시각",
+      "문을 열지 않았다"
+     ],
+     "answer": 0,
+     "explain": "추수감사절 다음 날은 오후 1시에 일찍 닫아요. 평소 폐장 시각은 오후 4시예요."
+    },
+    {
+     "q": "연휴 때 일찍 닫는 날의 거래량은 보통 어땠다고 했나요?",
+     "options": [
+      "평소보다 적었다",
+      "평소보다 훨씬 많았다",
+      "거래가 전혀 없었다",
+      "항상 똑같다"
+     ],
+     "answer": 0,
+     "explain": "이날도 연휴 영향으로 거래량이 평소보다 적었다고 전해졌어요."
+    },
+    {
+     "q": "'이번 주 가장 크게 올랐다'는 뉴스를 볼 때 함께 확인하면 좋은 것은?",
+     "options": [
+      "그 전에 얼마나 내렸는지",
+      "회사 대표의 나이",
+      "뉴스를 쓴 기자 이름",
+      "달력의 요일"
+     ],
+     "answer": 0,
+     "explain": "크게 내린 뒤의 반등이면 큰 상승도 내린 만큼을 되돌린 것일 수 있어요."
+    }
+   ],
+   "stage": 2,
+   "date": "2026-11-29",
+   "news_url": "https://www.newsis.com/view/NISX20261128_0003886952",
+   "verified": true,
+   "sources": [
+    "https://www.nyse.com/trade/hours-calendars",
+    "https://www.newsis.com/view/NISX20261128_0003886952",
+    "https://www.hankyung.com/article/2026112857597",
+    "https://indexbox.io/ko/blog/wall-street-rebounds-over-5-in-thanksgiving-week-as-ai-stocks-recover"
+   ]
   }
  ]
 }
