@@ -1,60 +1,61 @@
 {
- "id": "ai-2026-12-01",
- "title": "환율이 내리면 원화 가치는 어떻게 될까요",
+ "id": "ai-2026-12-02",
+ "title": "두 회사가 합친다는 소문, 어떻게 읽을까요",
  "terms": [
-  "exchange_rate",
-  "kospi_kosdaq"
+  "merger",
+  "mna",
+  "dilution"
  ],
  "cards": [
-  "11월 30일 원·달러 환율이 전날보다 13원 넘게 내려 1,324원대에 마감했어요.",
-  "환율이 내렸다는 건 달러 한 장을 사는 데 필요한 원화가 줄었다는 뜻이에요. 원화 가치가 올랐어요.",
-  "이날은 외국인이 코스피 주식을 2조 원 넘게 사들였고, 월말 수출기업이 달러를 내놓은 영향도 있었다고 전해졌어요.",
-  "원화가 강해지면 수입품 값 부담은 줄어요. 하지만 달러로 번 돈을 원화로 바꾸는 수출기업은 받는 돈이 줄 수 있어요.",
-  "다음에 환율 뉴스를 보면 왜 움직였는지, 어떤 회사에 득과 실이 있는지 함께 살펴봐요."
+  "테슬라와 스페이스X가 합병을 논의 중이라는 보도가 나왔어요. 아직 계약이 맺어진 건 아니에요.",
+  "합병은 두 회사가 하나로 합쳐지는 일이에요. 주식을 서로 맞바꾸는 방식이라는 보도예요.",
+  "이때 주식 1주를 얼마나 바꿔 줄지 정한 비율이 교환 비율이에요. 이게 주주에게 중요해요.",
+  "합병이 되려면 주주들의 동의가 필요해요. 보도에 따르면 발행된 주식의 절반 이상 찬성이 필요하대요.",
+  "다음에 합병 뉴스를 보면 '확정인가 논의인가', '교환 비율', '주주 동의'를 차례로 확인해요."
  ],
  "quiz": [
   {
-   "q": "원·달러 환율이 내려가면 원화 가치는 어떻게 된 걸까요?",
+   "q": "합병은 어떤 일인가요?",
    "options": [
-    "올랐어요",
-    "내렸어요",
-    "그대로예요",
-    "알 수 없어요"
+    "두 회사가 하나로 합쳐지는 일",
+    "회사가 배당을 늘리는 일",
+    "회사가 이름을 바꾸는 일",
+    "회사가 주식을 상장폐지하는 일"
    ],
    "answer": 0,
-   "explain": "달러 한 장을 사는 데 필요한 원화가 줄었으니 원화 가치가 오른 거예요."
+   "explain": "합병은 두 회사가 하나로 합쳐지는 것이에요."
   },
   {
-   "q": "원화가 강해질 때 수입품 값 부담이 줄어드는 쪽은?",
+   "q": "주식 교환 방식 합병에서 교환 비율은 무엇을 정할까요?",
    "options": [
-    "해외에서 물건을 사 오는 회사와 가계",
-    "달러로 번 돈을 원화로 바꾸는 수출기업",
-    "환율을 아예 모르는 사람",
-    "외국인 투자자만"
+    "한 회사 주식 1주를 상대 회사 주식 몇 주로 바꿔 줄지",
+    "회사의 새 이름",
+    "합병하는 날짜",
+    "직원 수"
    ],
    "answer": 0,
-   "explain": "같은 물건을 사 오는 데 드는 원화가 줄어서 수입하는 쪽의 부담이 줄어요."
+   "explain": "교환 비율은 주식을 서로 맞바꿀 때의 비율이라서 주주가 받는 몫에 영향을 줘요."
   },
   {
-   "q": "11월 30일 환율이 내린 이유로 전해진 것은?",
+   "q": "합병 논의 보도를 읽을 때 가장 먼저 확인할 것은?",
    "options": [
-    "외국인의 주식 대량 구입과 월말 수출기업의 달러 내놓기",
-    "한국은행의 기준금리 인하",
-    "증시 휴장",
-    "달러 발행 중단"
+    "계약이 확정됐는지 논의 단계인지",
+    "회사 로고 색",
+    "기자 이름",
+    "뉴스가 올라온 시간"
    ],
    "answer": 0,
-   "explain": "외국인이 주식을 사들이면서 달러를 사려는 수요가 줄고, 월말 수출기업의 달러 물량이 겹쳤다고 전해졌어요."
+   "explain": "논의 중인 일은 바뀌거나 무산될 수 있어서 확정 여부부터 확인해요."
   }
  ],
- "stage": 3,
- "date": "2026-12-01",
- "news_url": "https://www.news1.kr/finance/market-exr/6370762",
+ "stage": 4,
+ "date": "2026-12-02",
+ "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJRTF1NXBlQlNSdXBwSVFNV2hYcTZCUmFaa1ZmVEJRZU9xVkkwTGQwWmlFd2syNlRMUnBzYURQUndLZ2RCMmNOWUFabDgzazNrb3JaWlRwRE1FNXZqZTMxcEVvV0NpU3R4T19ISm1DZVLSAXRBVV95cUxONUhSY1V0MUdsNjdTeENya01kb1dvT3ZWOUotOWR2azVXVkZ1aUtFbllzaF93M0NOZlMtMUFuTVA4Tk5TZGE3ZlgxNUxtc2JydkIyVkN3N1puZXBUaGp2UDZ4YXA0aV9hVEN1bU9tc3d5MTBnRQ?oc=5",
  "verified": true,
  "sources": [
-  "https://www.news1.kr/finance/market-exr/6370762",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301532433270265",
-  "https://www.fnnews.com/news/202611191203382502",
-  "https://www.etoday.co.kr/news/view/2650360"
+  "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+  "https://www.autoevolution.com/news/tesla-sets-december-3-shareholder-meeting-amid-rumors-of-an-imminent-spacex-merger-277282.html",
+  "https://gagadget.com/en/730992-tesla-and-spacex-merger-talks-begin-with-a-high-bar-for-shareholders/",
+  "https://www.sec.gov/Archives/edgar/data/1837686/000110465921046739/tm2037917-32_s4aalternate.htm"
  ]
 }

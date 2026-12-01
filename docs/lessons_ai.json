@@ -911,6 +911,67 @@
     "https://www.fnnews.com/news/202611191203382502",
     "https://www.etoday.co.kr/news/view/2650360"
    ]
+  },
+  {
+   "id": "ai-2026-12-02",
+   "title": "두 회사가 합친다는 소문, 어떻게 읽을까요",
+   "terms": [
+    "merger",
+    "mna",
+    "dilution"
+   ],
+   "cards": [
+    "테슬라와 스페이스X가 합병을 논의 중이라는 보도가 나왔어요. 아직 계약이 맺어진 건 아니에요.",
+    "합병은 두 회사가 하나로 합쳐지는 일이에요. 주식을 서로 맞바꾸는 방식이라는 보도예요.",
+    "이때 주식 1주를 얼마나 바꿔 줄지 정한 비율이 교환 비율이에요. 이게 주주에게 중요해요.",
+    "합병이 되려면 주주들의 동의가 필요해요. 보도에 따르면 발행된 주식의 절반 이상 찬성이 필요하대요.",
+    "다음에 합병 뉴스를 보면 '확정인가 논의인가', '교환 비율', '주주 동의'를 차례로 확인해요."
+   ],
+   "quiz": [
+    {
+     "q": "합병은 어떤 일인가요?",
+     "options": [
+      "두 회사가 하나로 합쳐지는 일",
+      "회사가 배당을 늘리는 일",
+      "회사가 이름을 바꾸는 일",
+      "회사가 주식을 상장폐지하는 일"
+     ],
+     "answer": 0,
+     "explain": "합병은 두 회사가 하나로 합쳐지는 것이에요."
+    },
+    {
+     "q": "주식 교환 방식 합병에서 교환 비율은 무엇을 정할까요?",
+     "options": [
+      "한 회사 주식 1주를 상대 회사 주식 몇 주로 바꿔 줄지",
+      "회사의 새 이름",
+      "합병하는 날짜",
+      "직원 수"
+     ],
+     "answer": 0,
+     "explain": "교환 비율은 주식을 서로 맞바꿀 때의 비율이라서 주주가 받는 몫에 영향을 줘요."
+    },
+    {
+     "q": "합병 논의 보도를 읽을 때 가장 먼저 확인할 것은?",
+     "options": [
+      "계약이 확정됐는지 논의 단계인지",
+      "회사 로고 색",
+      "기자 이름",
+      "뉴스가 올라온 시간"
+     ],
+     "answer": 0,
+     "explain": "논의 중인 일은 바뀌거나 무산될 수 있어서 확정 여부부터 확인해요."
+    }
+   ],
+   "stage": 4,
+   "date": "2026-12-02",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJRTF1NXBlQlNSdXBwSVFNV2hYcTZCUmFaa1ZmVEJRZU9xVkkwTGQwWmlFd2syNlRMUnBzYURQUndLZ2RCMmNOWUFabDgzazNrb3JaWlRwRE1FNXZqZTMxcEVvV0NpU3R4T19ISm1DZVLSAXRBVV95cUxONUhSY1V0MUdsNjdTeENya01kb1dvT3ZWOUotOWR2azVXVkZ1aUtFbllzaF93M0NOZlMtMUFuTVA4Tk5TZGE3ZlgxNUxtc2JydkIyVkN3N1puZXBUaGp2UDZ4YXA0aV9hVEN1bU9tc3d5MTBnRQ?oc=5",
+   "verified": true,
+   "sources": [
+    "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+    "https://www.autoevolution.com/news/tesla-sets-december-3-shareholder-meeting-amid-rumors-of-an-imminent-spacex-merger-277282.html",
+    "https://gagadget.com/en/730992-tesla-and-spacex-merger-talks-begin-with-a-high-bar-for-shareholders/",
+    "https://www.sec.gov/Archives/edgar/data/1837686/000110465921046739/tm2037917-32_s4aalternate.htm"
+   ]
   }
  ]
 }
