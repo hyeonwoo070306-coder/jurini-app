@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-28",
+ "asof": "2026-12-01",
  "note": "경제 지표는 각 기관 공식 일정, 실적 발표일은 회사가 공식 발표한 날짜예요. 시각은 한국 시간.",
  "events": [
   {
@@ -392,6 +392,16 @@
    "source": "연준(Federal Reserve)",
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "id": "2027-03-18:fomc"
+  },
+  {
+   "date": "2027-03-31",
+   "kst": "2027-03-31 21:30",
+   "type": "macro",
+   "kind": "us_pce",
+   "title": "미국 PCE 물가",
+   "source": "미국 경제분석국(BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "id": "2027-03-31:us_pce"
   }
  ]
 }
