@@ -50,8 +50,8 @@
    "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-announce-fiscal-first-quarter-2027-financial",
    "id": "2026-11-19:PANW",
    "result": {
-    "summary": "팔로알토 회계연도 1분기 매출 34.4억 달러로 작년 같은 분기보다 39% 늘었어요.",
-    "impact": "보안 소프트웨어를 파는 회사의 매출이 크게 늘었어요. 사이버아크 인수가 끝나 작년과 단순 비교는 어렵고, 회계 기준 영업이익은 작년보다 줄었어요.",
+    "summary": "팔로알토 네트웍스 회계연도 1분기 매출 34.4억 달러로 작년 같은 분기보다 39% 늘고, 순이익은 4.82억 달러(작년 3.34억)였어요.",
+    "impact": "보안 소프트웨어를 파는 회사의 매출과 이익이 작년보다 늘었어요. 회사는 올해 전체 전망(가이던스)도 크게 올려 잡았다고 밝혔어요.",
     "source": "Palo Alto Networks IR",
     "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
    }
@@ -66,8 +66,8 @@
    "url": "https://www.bea.gov/news/schedule",
    "id": "2026-11-25:us_pce",
    "result": {
-    "summary": "10월 PCE 물가지수가 1년 전보다 3.8% 올랐고, 식품·에너지를 뺀 근원 지수는 3.3% 올랐어요.",
-    "impact": "미국 중앙은행이 물가 지표로 즐겨 보는 숫자예요. 물가 오름세가 9월(3.7%)보다 조금 더 커져서, 금리를 내리기 어렵게 만들 수 있다는 점을 지켜봐요.",
+    "summary": "10월 PCE 물가는 한 달 전보다 0.3%, 1년 전보다 3.8% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 3.3% 올랐어요.",
+    "impact": "PCE는 미국 중앙은행이 물가를 볼 때 즐겨 쓰는 지표예요. 1년 전보다 3.8% 오른 건 아직 물가 오름세가 높다는 뜻이라, 금리를 정할 때 참고돼요.",
     "source": "미국 경제분석국(BEA)",
     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
    }
@@ -82,9 +82,9 @@
    "url": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A",
    "id": "2026-11-26:bok_rate",
    "result": {
-    "summary": "한국은행이 기준금리를 3.00%에서 3.25%로 0.25%p 올렸어요. 위원 5명이 찬성, 2명은 유지를 주장했어요.",
-    "impact": "한국은행이 물가 오름세가 한동안 목표보다 높고 성장세도 강하다고 보고 금리를 올렸어요. 금리가 오르면 대출 이자 부담이 커지고, 예금 이자는 늘 수 있어요.",
-    "source": "한국은행 통화정책방향",
+    "summary": "한국은행이 기준금리를 연 3.00%에서 3.25%로 0.25%p 올렸어요. 금통위원 7명 중 5명이 찬성했어요.",
+    "impact": "기준금리가 오르면 대출 이자 부담이 커지고 예금 이자는 늘 수 있어요. 한국은행은 성장세가 강해지고 물가가 한동안 목표보다 높을 걸로 봤어요.",
+    "source": "한국은행",
     "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y",
     "vs": "hike"
    }
