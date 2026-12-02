@@ -972,6 +972,69 @@
     "https://gagadget.com/en/730992-tesla-and-spacex-merger-talks-begin-with-a-high-bar-for-shareholders/",
     "https://www.sec.gov/Archives/edgar/data/1837686/000110465921046739/tm2037917-32_s4aalternate.htm"
    ]
+  },
+  {
+   "id": "ai-2026-12-03",
+   "title": "국채 금리가 오르면 왜 주식에 부담일까요",
+   "terms": [
+    "treasury_yield",
+    "interest_rate",
+    "oil_price",
+    "inflation"
+   ],
+   "cards": [
+    "12월 1일 미국 증시는 반도체가 올라 마감했지만, 국채 금리와 유가가 오른 점은 부담으로 꼽혔어요.",
+    "미국 10년 국채 금리는 정부가 10년간 돈을 빌릴 때 주는 이자예요. 이날 연 5%선을 넘었다고 해요.",
+    "국채는 나라가 갚는 안전한 투자예요. 이자가 커지면 위험한 주식보다 채권이 더 매력적으로 보일 수 있어요.",
+    "금리가 오르면 회사가 돈을 빌리는 비용도 늘어요. 먼 미래 이익을 기대받는 회사일수록 영향을 받기 쉬워요.",
+    "다음에 지수가 오른 뉴스를 보면 국채 금리와 유가도 같이 봐요. 올리는 힘과 누르는 힘을 함께 보는 거예요."
+   ],
+   "quiz": [
+    {
+     "q": "미국 10년 국채 금리는 무엇일까요?",
+     "options": [
+      "미국 정부가 10년간 돈을 빌릴 때 주는 이자",
+      "미국 회사가 주식을 팔 때 내는 수수료",
+      "미국 은행이 주는 예금 상품 이름",
+      "미국 주식시장이 열리는 시간"
+     ],
+     "answer": 0,
+     "explain": "국채는 정부가 돈을 빌리며 발행하는 채권이고, 그 이자가 국채 금리예요."
+    },
+    {
+     "q": "국채 금리가 오르면 주식시장에 부담이 될 수 있는 이유는?",
+     "options": [
+      "회사 직원 수가 늘어서",
+      "안전한 채권의 이자가 커져 주식이 상대적으로 덜 매력적으로 보여서",
+      "주식 거래 시간이 짧아져서",
+      "회사 이름이 바뀌어서"
+     ],
+     "answer": 1,
+     "explain": "안전하게 받는 이자가 커지면 위험을 지는 주식의 매력이 상대적으로 줄 수 있어요."
+    },
+    {
+     "q": "지수가 오른 날 뉴스를 읽을 때 함께 보면 좋은 것은?",
+     "options": [
+      "기자의 나이",
+      "뉴스가 올라온 요일",
+      "국채 금리와 유가 같은 부담 요인",
+      "회사 로고 색"
+     ],
+     "answer": 2,
+     "explain": "오르게 한 힘과 누르는 힘을 함께 봐야 시장 분위기를 균형 있게 읽을 수 있어요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-03",
+   "news_url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005",
+   "verified": true,
+   "sources": [
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005",
+    "https://www.blockmedia.co.kr/archives/1172957",
+    "https://news.jkn.co.kr/post/1046273",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=85839",
+    "https://www.cmegroup.com/articles/2024/bond-and-beyond.html"
+   ]
   }
  ]
 }
