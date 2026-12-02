@@ -1,7 +1,20 @@
 {
- "asof": "2026-12-01",
+ "asof": "2026-12-02",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
+  {
+   "date": "2026-12-01",
+   "type": "good",
+   "title": "미국 증시가 12월 첫날 반도체 강세로 올라 마감했어요",
+   "impact": "AI 관련 반도체 회사들이 크게 올라서 기술주가 많은 나스닥이 특히 많이 올랐어요. 다만 국채 금리와 유가가 오른 점은 부담으로 꼽혔어요.",
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005",
+   "terms": [
+    "stock_index",
+    "treasury_yield"
+   ],
+   "learn": "국채 금리는 나라가 빌린 돈에 주는 이자예요. 이게 오르면 주식보다 안전한 채권이 매력적으로 보여서 주식시장에 부담이 될 수 있어요."
+  },
   {
    "date": "2026-12-01",
    "type": "good",
