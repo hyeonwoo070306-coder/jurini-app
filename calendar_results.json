@@ -35,5 +35,11 @@
   "source": "한국은행",
   "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y",
   "vs": "hike"
+ },
+ "2026-12-02:kr_cpi": {
+  "summary": "11월 소비자물가는 한 달 전보다 0.3% 내렸고, 1년 전보다 2.7% 올랐어요.",
+  "impact": "물가가 1년 전보다 오른 폭은 10월(2.8%)보다 조금 줄었어요. 물건값 오름세가 살짝 느려졌다는 뜻이라, 한국은행이 금리를 정할 때 참고해요.",
+  "source": "국가데이터처",
+  "url": "https://www.mods.go.kr/menu.es?mid=b70203020000"
  }
 }
