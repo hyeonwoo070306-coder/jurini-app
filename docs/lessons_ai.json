@@ -1035,6 +1035,68 @@
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=85839",
     "https://www.cmegroup.com/articles/2024/bond-and-beyond.html"
    ]
+  },
+  {
+   "id": "ai-2026-12-04",
+   "title": "나스닥은 내리고 다우는 오른 날, 왜일까요",
+   "terms": [
+    "profit_taking",
+    "sector_rotation",
+    "stock_index",
+    "semiconductor"
+   ],
+   "cards": [
+    "12월 2일 미국 증시에서 나스닥은 내리고 다우는 올랐어요. 반도체는 쉬고, 헬스케어·금융이 올랐어요.",
+    "그동안 오른 반도체를 팔아 이익을 챙기는 사람이 많았어요. 이걸 차익실현이라고 해요.",
+    "판 돈이 다른 업종으로 옮겨 가는 일을 순환매라고 해요. 이날은 헬스케어와 금융 쪽으로 갔어요.",
+    "지수마다 담은 회사가 달라요. 나스닥은 기술주가 많고, 다우는 우량주 30개라 방향이 다를 수 있어요.",
+    "다음에 지수가 엇갈린 뉴스를 보면 어느 업종이 쉬고 어느 업종이 올랐는지 먼저 살펴봐요."
+   ],
+   "quiz": [
+    {
+     "q": "차익실현은 무엇일까요?",
+     "options": [
+      "오른 주식을 팔아 이익을 확정하는 것",
+      "주식을 처음 사는 것",
+      "회사 이름을 바꾸는 것",
+      "주식 거래를 하루 쉬는 것"
+     ],
+     "answer": 0,
+     "explain": "가격이 오른 뒤 팔아서 이익을 확정하는 것을 차익실현이라고 해요."
+    },
+    {
+     "q": "순환매를 가장 잘 설명한 것은?",
+     "options": [
+      "회사가 주식을 새로 발행하는 것",
+      "투자 자금이 한 업종에서 다른 업종으로 옮겨 가는 것",
+      "주식 시장이 하루 일찍 닫는 것",
+      "나라끼리 환율을 맞추는 것"
+     ],
+     "answer": 1,
+     "explain": "순환매는 투자 자금이 한 업종에서 다른 업종으로 옮겨 가는 현상이에요."
+    },
+    {
+     "q": "나스닥과 다우가 같은 날 다르게 움직일 수 있는 이유는?",
+     "options": [
+      "두 지수는 열리는 나라가 달라서",
+      "뉴스가 나온 요일이 달라서",
+      "두 지수에 담긴 회사와 계산 방식이 달라서",
+      "두 지수는 같은 숫자를 쓰기 때문에"
+     ],
+     "answer": 2,
+     "explain": "나스닥은 기술주 비중이 높고 다우는 우량주 30개를 담아 계산 방식도 달라요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-04",
+   "news_url": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203500003",
+   "verified": true,
+   "sources": [
+    "https://www.fnnews.com/news/202612030632185578",
+    "https://www.news1.kr/world/international-economy/6374166",
+    "https://megaeconomy.co.kr/news/newsview.php?ncode=1065567811635677",
+    "https://kbthink.com/dictionary/view.html?dictId=KED-00016966"
+   ]
   }
  ]
 }

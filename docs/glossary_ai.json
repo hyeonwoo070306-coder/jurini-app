@@ -37,6 +37,32 @@
     "https://kbthink.com/stock/trading.html",
     "https://www.3o3campus.co.kr/hub/supply-demand"
    ]
+  },
+  {
+   "id": "profit_taking",
+   "term": "차익실현",
+   "definition": "주식 가격이 오른 뒤에 팔아서 번 이익을 확정하는 것이에요.",
+   "example": "많이 오른 반도체 주식을 팔아 이익을 챙기는 사람이 늘었어요.",
+   "why": "한 업종에서 파는 사람이 갑자기 늘면 그 업종 주식이 한동안 쉬어 갈 수 있어요.",
+   "category": "주식 기본",
+   "verified": true,
+   "sources": [
+    "https://kbthink.com/dictionary/view.html?dictId=KED-00016966",
+    "https://www.fnnews.com/news/202612030632185578"
+   ]
+  },
+  {
+   "id": "sector_rotation",
+   "term": "순환매",
+   "definition": "투자 자금이 한 업종에서 다른 업종으로 옮겨 가는 현상이에요.",
+   "example": "반도체에서 판 돈이 헬스케어·금융 업종으로 옮겨 갔어요.",
+   "why": "지수 전체는 비슷해 보여도 업종마다 오르내림이 달라질 수 있어서 시장 분위기를 읽는 단서가 돼요.",
+   "category": "주식 기본",
+   "verified": true,
+   "sources": [
+    "https://kbthink.com/dictionary/view.html?dictId=KED-00016966",
+    "https://megaeconomy.co.kr/news/newsview.php?ncode=1065567811635677"
+   ]
   }
  ]
 }
