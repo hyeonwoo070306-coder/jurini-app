@@ -110,6 +110,19 @@
   ],
   "NVDA": [
    {
+    "date": "2026-12-04",
+    "type": "watch",
+    "title": "미국 의회가 엔비디아 조사 범위를 사업 전반으로 넓혔대요",
+    "impact": "조사가 어디까지 갈지는 아직 몰라요. AI 반도체 규제가 강해지면 해외 판매나 사업 방식에 영향을 줄 수 있어요.",
+    "source": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdElNMks2OXpFQWt1LVJmVVZSa1drWnZnM0JnV0QzYTlhMUZjZm5fbm51MEs0TTJkUjRVTXd3ckhEbjJaa3lHeUhUTlFZdU0tS0oxbmdGS0FFMzRCUDVRS3RyMVhqNnp4UEdnUnNxbElteUF2MGc4T0xncEtWR0FOUW1Taw?oc=5",
+    "terms": [
+     "export_control",
+     "gpu"
+    ],
+    "learn": "수출 규제는 나라가 특정 반도체를 다른 나라에 팔지 못하게 막는 거예요. 규제가 늘면 팔 수 있는 시장이 줄 수 있어요."
+   },
+   {
     "date": "2026-12-03",
     "type": "watch",
     "title": "엔비디아가 싱가포르 매출 공시를 중단해 이유를 두고 말이 나와요",
@@ -146,18 +159,6 @@
      "disclosure"
     ],
     "learn": "공시는 회사가 중요한 사실을 투자자에게 알리는 제도예요. 이해충돌 논란은 이런 공개가 얼마나 투명한지와 이어져요."
-   },
-   {
-    "date": "2026-11-30",
-    "type": "watch",
-    "title": "이번 주 젠슨 황 CEO 관련 청문회가 열린다는 소식이에요",
-    "impact": "결과에 따라 회사 경영과 시장 분위기가 달라질 수 있다는 전망이 나와요. 아직 어떻게 될지는 몰라요.",
-    "source": "오피니언뉴스",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44V0o3ZWkyNk9kT0xJQzBiTldOb3BVTTZ4RnZLc2dqcEJOSERJVDh1LXI1SGlpcHhZZFpMVEJFOWFfNTkxVG1IQU1HQkh5d3NrRlZfRDdpY1duX2pRSHo4Z1htNDN1TDdHUzhWZmJmU2J1QQ?oc=5",
-    "terms": [
-     "key_person_risk"
-    ],
-    "learn": "핵심 경영자 한 사람에게 회사가 크게 기대고 있으면 그 사람 소식에 회사 분위기가 흔들릴 수 있어요."
    }
   ],
   "MSFT": [
@@ -468,6 +469,19 @@
   ],
   "TSLA": [
    {
+    "date": "2026-12-04",
+    "type": "watch",
+    "title": "테슬라·스페이스X가 성탄절 전 합병 발표를 목표로 한다는 보도가 나왔어요. 테슬라는 아직 합의된 게 없다고 했어요",
+    "impact": "보도와 회사 설명이 달라서 실제로 될지는 몰라요. 합병하면 두 회사 주주가 받을 주식 비율이 가장 큰 쟁점이에요.",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zTlE5d3ZrcHkyUXVHOUpELVQyX1dEMk1Nak9meXpoNlBJNFBzdXpjcFkwbjBqU2gyUllJT2xUUEgwTE5mSzI2MmJaMmp4b0ZobzRad0taVkloNU1ZQkhJU3J3d0pxVGc?oc=5",
+    "terms": [
+     "merger",
+     "mna"
+    ],
+    "learn": "합병은 두 회사가 하나가 되는 거예요. 주식을 어떤 비율로 바꿔 주느냐에 따라 주주가 얻는 몫이 달라져요."
+   },
+   {
     "date": "2026-12-03",
     "type": "good",
     "title": "테슬라의 11월 유럽 7개국 신규 등록이 66% 늘었어요",
@@ -505,18 +519,6 @@
      "dilution"
     ],
     "learn": "주주총회는 주주가 중요한 일을 결정하는 자리예요. 합병 조건이 나오면 내 지분이 어떻게 바뀌는지 확인해요."
-   },
-   {
-    "date": "2026-11-30",
-    "type": "watch",
-    "title": "월스트리트저널 \"스페이스X·테슬라 합병 가까워져, 연말 전 합의 가능성\"",
-    "impact": "합병이 실제로 이뤄지면 테슬라 주주들의 지분 가치가 바뀔 수 있어요. 확정된 것은 아니에요.",
-    "source": "경향신문",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93QV9ZTEM4aXJqR1lJSHNhZW1neURWUUN1RHdPM1JYdzNfWEpPcU9qUVZGaXA4QWhMQy1OcUFNM2NaTXZRMVFLMW1wTUZEVXZKUE5wSjNkTEJkUdIBX0FVX3lxTE90dWc4cHBKX1JwNGdaY1dObWpUWFg1aVFLMGZCTG5NZXVNUkRidXItZm84ZE05WUtPNHY1VkZOd3RPRHNDSXo1VnptYUZ1RV9ERWhWYUc3WVZSV1VUQ0k4?oc=5",
-    "terms": [
-     "merger"
-    ],
-    "learn": "합병 비율에 따라 기존 주주가 가진 지분의 비중이 달라질 수 있어요."
    }
   ],
   "LLY": [
@@ -888,6 +890,18 @@
   ],
   "JNJ": [
    {
+    "date": "2026-12-03",
+    "type": "good",
+    "title": "존슨앤드존슨의 방광암 신약이 3상 시험에서 1차 목표를 달성했어요",
+    "impact": "3상은 약이 효과가 있는지 많은 환자로 확인하는 마지막 단계예요. 통과하면 승인 신청으로 한 걸음 가까워져요.",
+    "source": "데일리바이트",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY09EYmFZbWNTX3RrbG9rakN2QVUydFNienJ2am4zbE1jbG5sdzBqQXU2c21UaWM0WWZuX2g5TjF0ZV92end3UWVLcG9qZ19iNC1iUm05UEFSNmJzNDIwNDg0TTN4LWZ0M3NrNzlxZHJsTHQyUjlqOFF5M1Q5STFwVHRnM0FzYldkTDRUMjNDYjFEUQ?oc=5",
+    "terms": [
+     "pipeline"
+    ],
+    "learn": "파이프라인은 개발 중인 신약 목록이에요. 3상 목표 달성은 그중 하나가 상품이 될 가능성이 커졌다는 뜻이에요."
+   },
+   {
     "date": "2026-12-02",
     "type": "bad",
     "title": "존슨앤드존슨이 회사 인수 비용 때문에 내년 이익 전망(가이던스)을 낮췄어요",
@@ -920,18 +934,6 @@
     "impact": "회사를 어떻게 나누고 키울지 구체적인 계획을 알 수 있어요.",
     "source": "J&J 발표",
     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-q3-2026-results-raises-2026-guidance"
-   },
-   {
-    "date": "2026-11-17",
-    "type": "bad",
-    "title": "탈크 발암 논란이 100억 달러대 주주 소송으로 번졌다는 보도예요",
-    "impact": "소송에서 지면 큰돈을 물어야 할 수 있어요. 결과가 나오기 전이라 얼마나 부담이 될지는 아직 알 수 없어요.",
-    "source": "메디컬투데이",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wSFZkUEc3V20xU0VWOTZrUjYxa1R2VmtXeTNQbDBjNW9qTE14dUxQVnJRZmZyOFpKOV90cmJiSFprQnM1SmxFTmp6Q05vOEhtckU1OEcyal9tbWRmRHJjZHFEZ3hxTm1OMXloQg?oc=5",
-    "terms": [
-     "disclosure"
-    ],
-    "learn": "큰 소송은 회사가 공시로 알려요. 결과가 나오기 전엔 부담이 얼마인지 정하기 어려워요."
    }
   ],
   "XOM": [
@@ -1092,6 +1094,19 @@
   ],
   "COST": [
    {
+    "date": "2026-12-03",
+    "type": "good",
+    "title": "코스트코의 11월 매출이 1년 전보다 11.9% 늘었어요",
+    "impact": "월별 매출이 꾸준히 늘면 손님이 계속 찾는다는 뜻이에요. 다만 한 달 숫자라서 분기 실적과 같이 봐야 해요.",
+    "source": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ub0ZUNjJ6VTlWV0wtVFJkNTR5OGs5MzJ3RlZjSnNPYTk1UWVSU3Y2LVF6NzI3VXlubkI5eFJHQlFsU2N6cllDWGZHRVBUdk9BRHZZU2xB0gFbQVVfeXFMT0Rua2tGVU5lZ19TN3hMY0F0ZnNOcFVxUFI0bXZONXktakVIZ05wX0FWT3hxeWJoVGNoQTYtU0JlVjBfX2VoRkdJdnJnMjBEWmNNakhZVGpMRVRfcw?oc=5",
+    "terms": [
+     "yoy_qoq",
+     "membership"
+    ],
+    "learn": "YoY는 1년 전 같은 때와 비교한 거예요. 11.9% 늘었다는 건 작년 11월보다 11.9% 더 팔았다는 뜻이에요."
+   },
+   {
     "date": "2026-12-01",
     "type": "watch",
     "title": "코스트코가 고점 대비 크게 빠질 수 있다는 위험 경고가 나왔어요",
@@ -1129,14 +1144,6 @@
      "dividend_yield"
     ],
     "learn": "특별배당은 정기 배당 외에 한 번 더 주는 돈이에요. 자사주 매입은 회사가 자기 주식을 사서 주식 수를 줄이는 거예요."
-   },
-   {
-    "date": "2026-11-11",
-    "type": "good",
-    "title": "주당 30달러 특별배당, 총 133억 달러 지급",
-    "impact": "회사가 쌓아 둔 현금을 주주에게 크게 돌려줬어요. 현금이 넉넉하다는 뜻이지만 한 번뿐인 배당일 수 있어요.",
-    "source": "FinanceFeeds",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sV1E4NGNiUFBzNHZ6dVFJcE82MEY2d1ZFN3NQaFR0bW1XWnBSUjdUR2U0QTJkbzd6R2hJZU5mN280RFJWS2dwNDVlQXZ4d3ZhMVdLdlFwUURvYllfQ2RDa19yZGhraXJsMEMtTHFjVjBld01mQjNNeVVB?oc=5"
    }
   ],
   "CVX": [
@@ -3589,6 +3596,19 @@
   ],
   "000720": [
    {
+    "date": "2026-12-04",
+    "type": "good",
+    "title": "현대건설이 5.5조 원대 압구정 현대아파트 재건축 사업을 맡았어요",
+    "impact": "큰 공사를 맡으면 앞으로 몇 년 동안 일감과 매출이 생겨요. 다만 공사 비용이 오르면 남는 돈은 줄 수 있어요.",
+    "source": "증권일보",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UNThrRVZkM1dwS18zaWxOMVFrbkdkUUhhT0V3QXJwSTU2N2hLM1Vqd1ZQSjFUN3ppb2lqNEVoWWRoZUxFZ3pHRE9ITmgwdG1wWXFEblBPWlRvcDJKcHFYOA?oc=5",
+    "terms": [
+     "backlog",
+     "revenue"
+    ],
+    "learn": "수주잔고는 계약했지만 아직 매출로 잡지 않은 일감이에요. 이 일감이 많을수록 앞으로 매출이 이어질 가능성이 커요."
+   },
+   {
     "date": "2026-12-02",
     "type": "good",
     "title": "현대건설이 일본 건설 면허를 얻어 현지 데이터센터를 노린대요",
@@ -3624,18 +3644,6 @@
      "backlog"
     ],
     "learn": "수주잔고는 앞으로 할 일감이에요. 큰 사업을 따내면 늘지만, 아직 보도 단계라면 확정은 아니에요."
-   },
-   {
-    "date": "2026-11-24",
-    "type": "good",
-    "title": "현대건설의 99조 원 수주잔고가 앞으로 매출로 바뀔지 주목받아요",
-    "impact": "수주잔고는 앞으로 지을 일감이에요.",
-    "source": "잡포스트",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yN1E0cDNvQm1EOGw0SVZ6SUU5R3hubWxBQy1CY3JyUS1aM1ljZjBzOW9WcnBCdC1uUklWNkJlczk4T01ORlQ5aGdPVE1oYWkzWWVfM1A1WV94ajBpQkpSckpNWGNGd3Y1WlBTcGRQWGQ0UdIBckFVX3lxTE1yN1E0cDNvQm1EOGw0SVZ6SUU5R3hubWxBQy1CY3JyUS1aM1ljZjBzOW9WcnBCdC1uUklWNkJlczk4T01ORlQ5aGdPVE1oYWkzWWVfM1A1WV94ajBpQkpSckpNWGNGd3Y1WlBTcGRQWGQ0UQ?oc=5",
-    "terms": [
-     "backlog"
-    ],
-    "learn": "일감이 실제 매출이 되기까지 시간이 걸려요."
    }
   ],
   "009540": [
@@ -3902,6 +3910,18 @@
   ],
   "097950": [
    {
+    "date": "2026-12-04",
+    "type": "watch",
+    "title": "CJ그룹 정기 인사에서 CJ제일제당 식품·핵심소재 대표가 바뀌었어요",
+    "impact": "대표가 바뀌면 사업 방향이나 속도가 달라질 수 있어요. 새 대표가 수익성을 어떻게 높일지 지켜봐야 해요.",
+    "source": "대한경제",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2V2gtbVRKWGxaaUsxaHZRMXkyeHAwS1ZqZmluYU41QS1wZDdOYmoxdjJOUjM3Q05Vc2pGYThsT28wdTFhZlJzSlFEM0lOUm1MUFpKY2JPdHZVSFduMHpFQzlHXzJKZ1pzSjJjeE13QkV0RnJs?oc=5",
+    "terms": [
+     "operating_margin"
+    ],
+    "learn": "영업이익률은 매출 중 본업으로 남긴 이익의 비율이에요. 새 대표의 과제는 이 비율을 높이는 거예요."
+   },
+   {
     "date": "2026-12-02",
     "type": "good",
     "title": "K-푸드 수출 기대감에 CJ제일제당 등 식품주가 같이 올랐어요",
@@ -3938,21 +3958,21 @@
      "operating_margin"
     ],
     "learn": "영업이익률이 오르는지 봐야 재편이 효과가 있는지 알 수 있어요."
-   },
-   {
-    "date": "2026-11-24",
-    "type": "good",
-    "title": "하나증권이 CJ제일제당 내년 영업이익을 8000억 원으로 전망했어요",
-    "impact": "식품·바이오 실적 반등을 기대한 거예요. 전망일 뿐이에요.",
-    "source": "워크투데이",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jMkQyTjNoTlJvZVJ6bnFNeldhVXVBUGlKWUVSRmh1aDdMbm1uMHZ6akN0M3hEQURHNjhZVzNJN1RQaGFCeDNTZkR0MDRtaFY4bC00bUV1YkUwRXlIUU1SYTZKSUFhMHBPM25tcw?oc=5",
-    "terms": [
-     "operating_income"
-    ],
-    "learn": "영업이익은 본업으로 번 돈이에요."
    }
   ],
   "012450": [
+   {
+    "date": "2026-12-04",
+    "type": "watch",
+    "title": "한화에어로스페이스 대전 사업장의 부분 작업중지가 182일 만에 풀렸어요",
+    "impact": "다시 일할 수 있게 되어 생산 차질은 줄 수 있어요. 세 차례 폭발로 13명이 숨진 사고라 안전 대책이 계속 중요해요.",
+    "source": "데일리방산",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtN2xrb1hyVVVOVl9SV3hiS2drd0haeEdkUTUzaE96S3BHNExaY01mVEFEMTBFb2xPWm96YVdXcFVwanpvQ1FSaFRFUGIzU2hQZXh3RUpKVXlUcW9KLVk0TzhMY1FNQ29fVVJiWWRuRVY?oc=5",
+    "terms": [
+     "supply_chain"
+    ],
+    "learn": "공급망은 부품을 만들어 고객에게 보내는 과정이에요. 공장이 멈추면 납품이 늦어질 수 있어서 작업 재개가 중요해요."
+   },
    {
     "date": "2026-12-02",
     "type": "bad",
@@ -3991,19 +4011,6 @@
      "backlog"
     ],
     "learn": "영업이익은 본업으로 번 돈이에요. 수주잔고는 앞으로 매출이 될 일감이에요."
-   },
-   {
-    "date": "2026-11-27",
-    "type": "watch",
-    "title": "한화에어로스페이스가 스페인 K9 계약 금액 공개를 내년 2월까지 미뤘어요",
-    "impact": "금액은 아직 알 수 없어요. 공개되면 일감 규모를 가늠할 수 있어요.",
-    "source": "비건뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BOU9QeGZRbFhUbHY5S183X1ZQQ08xZm94SjJWdEtCNnA5SEZxSm10Qk1uZXhMZWFlOS1DcTlXVDhxMUJQMG9TLUtMeVZYVmd0RnNaamxCN3pZa2g1WHBvUXd3SDRwUQ?oc=5",
-    "terms": [
-     "defense",
-     "backlog"
-    ],
-    "learn": "공개를 미루는 건 상대와 협의 중이라는 뜻일 수 있어요."
    }
   ],
   "034220": [
@@ -4061,6 +4068,18 @@
   ],
   "003490": [
    {
+    "date": "2026-12-04",
+    "type": "good",
+    "title": "대한항공이 미국 글로벌 트래블러에서 올해의 항공사로 뽑혔어요",
+    "impact": "서비스 평가가 좋으면 브랜드 이미지에 도움이 돼요. 다만 이 상이 바로 실적으로 이어지는지는 따로 봐야 해요.",
+    "source": "라이센스뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PVDRQQ2llbXRsZXphQVhzNDJweG1tSElqOG41UFZkUnp1S1FqcE82M3k5ZWprNjRIVnhEQ1lhSnJLMkwxcEJnWEFaTHpib2NIT1lqVy04eWg1Y3pUQ1FlUjVwcjBpaV9YMTI4?oc=5",
+    "terms": [
+     "market_share"
+    ],
+    "learn": "시장점유율은 한 시장에서 우리 회사가 차지하는 비율이에요. 평가가 좋으면 손님을 모으는 데 도움이 될 수 있어요."
+   },
+   {
     "date": "2026-12-03",
     "type": "watch",
     "title": "대한항공이 통합 출범을 앞두고 아시아나 대표를 초대 사장으로 선임했어요",
@@ -4096,18 +4115,6 @@
      "revenue"
     ],
     "learn": "화물 수송은 승객이 적을 때도 버팀목이 돼요."
-   },
-   {
-    "date": "2026-11-28",
-    "type": "watch",
-    "title": "대한항공이 마일리지 소멸량을 공개하지 않는 이유를 다룬 기획 기사가 나왔어요",
-    "impact": "소비자 관심이 커진 주제예요. 제도가 바뀌면 부담이 생길 수 있어요.",
-    "source": "알티케이뉴스",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIQ0doUll6c1pvdjNkWUFyUnp0aldXSlE1RzV0c2I5d2hXb196Wk90M2pqcC1HdWs0aXNXWWtoTm94R0VaS1dZa1NtbEZ1ekxuWUMtMW5QZ1FJOXpIdEhLNUtLaEFycjRjX0hQTA?oc=5",
-    "terms": [
-     "disclosure"
-    ],
-    "learn": "마일리지는 회사가 미리 약속한 혜택이라 장부에 부채로 잡히기도 해요."
    }
   ],
   "078930": [
