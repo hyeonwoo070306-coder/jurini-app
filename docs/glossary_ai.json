@@ -63,6 +63,33 @@
     "https://kbthink.com/dictionary/view.html?dictId=KED-00016966",
     "https://megaeconomy.co.kr/news/newsview.php?ncode=1065567811635677"
    ]
+  },
+  {
+   "id": "sidecar",
+   "term": "사이드카",
+   "definition": "선물 가격이 크게 움직인 상태가 1분 이어지면 프로그램매매 주문 효력을 5분 동안 멈추는 장치예요.",
+   "example": "시장이 급하게 흔들린 날 사이드카가 나와 프로그램 주문이 5분 멈췄어요.",
+   "why": "시장이 급하게 흔들렸다는 신호라서, 왜 그랬는지 원인을 살피는 출발점이 돼요.",
+   "category": "주식 기본",
+   "verified": true,
+   "sources": [
+    "https://kind.krx.co.kr/external/2026/03/23/000098/20260323000344/99405.htm",
+    "https://regulation.krx.co.kr/contents/RGL/03/03020403/RGL03020403.jsp"
+   ]
+  },
+  {
+   "id": "circuit_breaker",
+   "term": "서킷브레이커",
+   "definition": "지수가 하루 사이 아주 크게 내리면 시장 전체의 거래를 잠시 멈추는 장치예요.",
+   "example": "지수가 크게 내려 서킷브레이커가 나오면 모든 종목 거래가 20분 멈춰요.",
+   "why": "사이드카보다 훨씬 심한 급락 때만 나와서 시장이 매우 불안하다는 신호예요.",
+   "category": "주식 기본",
+   "verified": true,
+   "sources": [
+    "https://kind.krx.co.kr/external/2026/03/23/000098/20260323000344/99405.htm",
+    "https://regulation.krx.co.kr/contents/RGL/03/03020403/RGL03020403.jsp",
+    "https://www.hankyung.com/article/2026101538397"
+   ]
   }
  ]
 }
