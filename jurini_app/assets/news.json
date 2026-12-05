@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
@@ -16,17 +16,31 @@
    "learn": "공시는 회사가 투자자에게 중요한 사실을 알리는 일이에요. 제때 못 내면 회사 숫자를 믿어도 될지 불안해져서 시장이 크게 흔들려요."
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "type": "bad",
-   "title": "미국 증시가 오픈AI 매출 우려에 AI 반도체주 중심으로 흔들렸어요",
-   "impact": "오픈AI의 매출 성장이 느려졌다는 보도가 나오자 AI에 큰돈을 쓰는 회사들의 수익이 걱정됐어요. 엔비디아 같은 AI 반도체주가 크게 내렸고, 고용 지표도 함께 소화하며 지수는 엇갈렸어요.",
-   "source": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RzlEOVd3MkdZbmFkS1dVV3FaaGV0QVVhcER4SVlxQnRldE1lTDkyS3hsb005MllyeTlHd2hHT2U5Y0ltNFFxMHpKWjlEdEFSeWc?oc=5",
+   "title": "AI가 암호를 깰 수 있다는 걱정에 비트코인이 크게 내리고 보안·양자 관련 주식은 올랐어요",
+   "impact": "AI 회사가 암호의 바탕이 되는 수학 문제를 풀었다고 알리자, 가상자산이 안전한지 걱정이 커졌어요. 그래서 비트코인은 크게 내리고, 암호를 지켜 주는 보안·양자 관련 회사에는 돈이 몰렸어요.",
+   "source": "SBS",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879311",
    "terms": [
-    "sector_rotation",
-    "jobs_report"
+    "cybersecurity",
+    "sector_rotation"
    ],
-   "learn": "시장은 한 업종의 큰 걱정이 생기면 그 업종 주식을 한꺼번에 팔기도 해요. 고용 지표는 경기와 금리 전망을 읽는 단서예요."
+   "learn": "보안 회사는 해킹을 막아 주는 회사예요. 위험이 커졌다는 소식이 나오면 막아 주는 회사로 돈이 옮겨 가기도 해요."
+  },
+  {
+   "date": "2026-12-04",
+   "type": "watch",
+   "title": "미국 11월 일자리가 예상과 달리 줄었고, 다음 주 연준 금리 결정에 관심이 모여요",
+   "impact": "일자리가 줄면 경기가 식는다는 신호일 수 있어요. 그래도 실업률은 내려가서 노동시장이 급히 나빠졌다고 보기는 어려워요. 시장은 다음 주 연준이 금리를 올릴지 지켜보고 있어요.",
+   "source": "뉴스1",
+   "url": "https://www.news1.kr/world/international-economy/6376993",
+   "terms": [
+    "jobs_report",
+    "fed_fomc",
+    "rate_hike"
+   ],
+   "learn": "고용보고서는 한 달 동안 일자리가 얼마나 늘었는지 보여 줘요. 연준은 이걸 보고 금리를 올릴지 정해서 시장이 민감하게 봐요."
   },
   {
    "date": "2026-12-04",
@@ -40,19 +54,6 @@
     "market_cap"
    ],
    "learn": "시가총액이 큰 회사는 지수에 미치는 힘이 커요. 그래서 대형주가 움직이면 지수 전체가 따라 움직여요."
-  },
-  {
-   "date": "2026-12-04",
-   "type": "watch",
-   "title": "다음 주 미국 연준의 금리 결정을 앞두고 시장이 긴장하고 있어요",
-   "impact": "물가가 걱정되면 연준이 금리를 올릴 수도 있다는 전망이 나와요. 금리가 오르면 빚이 많은 회사나 성장주는 부담이 커질 수 있어서 시장이 결과를 기다려요.",
-   "source": "TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTHJZTnBBck9RUklZSDlwTVZHWW5IT0FOUEhZUElDQXplVHI2RHNiaGZ6SkpFQ1dKMmstcGc3U0J0YVdfNUszNjh4Mms0Slc2WF8yT2NrZ3RPc3NDV1hleEg5MzhKazRjU2dxaHU1ZTk3c3ZUUFpwc0ppMjVUc0pBVUhUVlJ4R1hnSU1aUVR0QWczYjlMdkd4NGVXVV9uZ0FXR1l4UFhPeHNEVDJaR2x1dEJWcFMwZzRSRk1YSzNuMHluZw?oc=5",
-   "terms": [
-    "fed_fomc",
-    "rate_hike"
-   ],
-   "learn": "금리를 올리면 돈을 빌리는 비용이 커져요. 결과가 아직 나오지 않았으니 발표 전까지는 지켜보는 게 좋아요."
   }
  ],
  "companies": {
@@ -790,6 +791,32 @@
   ],
   "MU": [
    {
+    "date": "2026-12-05",
+    "type": "watch",
+    "title": "마이크론의 실적 발표가 이달 17일로 예정돼 있어요",
+    "impact": "메모리 가격 흐름을 알 수 있는 발표라 삼성전자·SK하이닉스에도 관심이 모여요. 결과가 나오기 전이라 지켜봐야 해요.",
+    "terms": [
+     "earnings_surprise",
+     "memory"
+    ],
+    "learn": "실적 발표에서 예상보다 많이 벌었는지(어닝 서프라이즈)를 봐요. 결과가 나오기 전에는 어느 쪽인지 알 수 없어요.",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2Tk55Q25mbXVsb2x4NDBMdkgyc2o3M1FsN2trcE93b1VJQ0wtekVuaHc1Y1VKMUs0Yno1WERjd3NTTlpMXzVfbGlJVDE1dmJNZUY5QTZMY2tVS3pqSUNZN0xnYjlUZjlydzVhUk1aMlrSAXRBVV95cUxOaFF1TllZd2ZodjdkbzdLRXc3N2ZrZXVIWXdmWlJtbFNaVkVYNGJsTUtkdzNmclZ1WENfMUZEbEZZdlNQd0lrbkxtWlJ2SkpoeWtLbHRyc1BZTXpXOHlzdS1zSHYxM1I2NnN2M2hvT29zel8xQQ?oc=5",
+    "source": "더페어"
+   },
+   {
+    "date": "2026-12-05",
+    "type": "watch",
+    "title": "마이크론이 모바일 낸드 사업에서 손을 떼고 데이터센터 SSD에 집중한대요",
+    "impact": "스마트폰용 저장장치 대신 AI 서버용 저장장치에 힘을 싣겠다는 뜻이에요. 돈이 더 되는 곳에 집중하는 선택이지만 결과는 지켜봐야 해요.",
+    "terms": [
+     "memory",
+     "data_center"
+    ],
+    "learn": "메모리는 데이터를 저장하는 반도체예요. 데이터센터용은 AI 서버에 많이 쓰여서 회사가 이쪽으로 힘을 옮기고 있어요.",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOVDBqSHdXNl9CNERhQ0RDTkh5WDNzY1A2WW5QOVdjcDVXUGMyUktwcWM4T2RyX2Q2MHBWekRRLWwyUy1zTG5iYXhB?oc=5",
+    "source": "코인리더스"
+   },
+   {
     "date": "2026-12-04",
     "type": "bad",
     "title": "오픈AI 매출 부진 보도에 마이크론 등 메모리 반도체주가 내렸어요",
@@ -814,32 +841,6 @@
      "supply_demand"
     ],
     "learn": "물건은 모자라고 찾는 사람이 많으면 값이 오르기 쉬워요."
-   },
-   {
-    "date": "2026-11-30",
-    "type": "bad",
-    "title": "마이크론의 이익 전망이 소폭 낮아졌다며 AI 관련 흐름에 균열 조짐이라는 분석이 나왔어요",
-    "impact": "전문가들이 예상하는 이익이 줄었다는 뜻이에요. 메모리 값이 꺾일지 걱정하는 시선이 있어요.",
-    "source": "한국경제",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORGc1Q0s2OGFHTmZkVnZWTHFRazdkVVNRdnpNaW5vSk9abEt1RW5OelpfMDZSZDFYUktRZ1NRMDZpN0l4NFZJN0c0aFVJZWVQaXUxV0dWT0U5Zw?oc=5",
-    "terms": [
-     "consensus",
-     "memory"
-    ],
-    "learn": "컨센서스는 전문가들이 예상한 평균치예요. 이게 낮아지면 기대가 식고 있다는 신호예요."
-   },
-   {
-    "date": "2026-11-27",
-    "type": "watch",
-    "title": "삼성전자와 SK하이닉스가 메모리 장기계약을 늘리며 마이크론의 재고 위험이 거론됐어요",
-    "impact": "경쟁사가 장기로 판매처를 잡으면 마이크론은 가격과 재고 관리가 더 중요해져요. 실제 영향은 지켜봐야 해요.",
-    "source": "글로벌이코노믹",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTB0V0RSbFBXOG5raHcxZDR1N3QyQngxaXZpNkN2SV9mR3NRcjQyZmVFRmVOWEdNNERRRzBKQmpKUjRWZFR3NVpzUGhTV2hZSjRvNEtaUU82dFN3T0VTZlkyVUF3WTc4cUFheENaaVBKUlEtcjFHb2llLWRORkNRb3VuTWFNdVhl?oc=5",
-    "terms": [
-     "memory",
-     "inventory"
-    ],
-    "learn": "재고가 많이 쌓이면 값을 깎아 팔게 돼서 이익이 줄 수 있어요."
    }
   ],
   "V": [
@@ -939,6 +940,19 @@
   ],
   "XOM": [
    {
+    "date": "2026-12-05",
+    "type": "watch",
+    "title": "엑슨모빌이 호르무즈 해협이 완전히 열려야 2027년 생산을 늘릴 수 있다고 했어요",
+    "impact": "석유가 지나는 바닷길이 막히면 생산 계획도 흔들려요. 길이 열릴지에 따라 회사 계획이 달라질 수 있어요.",
+    "terms": [
+     "oil_price",
+     "supply_demand"
+    ],
+    "learn": "석유 값은 공급과 수요로 움직여요. 바닷길이 막히면 공급이 줄어 값이 흔들릴 수 있어요.",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmJqOFkxZHJvVS0xSnRtaTM5TlBCMnFtVmM1VldyYU82T3o4ZUQtUmFlWl9tV19MYzd3WENNZ2tFQnhaLXRiNWxXQ3B5VXQ4d3VJZ1dBOEZmTnRnQlFxTWFHa1VodFVsVHdlWWdYRFlKTklhUDFwSFczUXU1MXJIT2pHcExkeU93M3VLZ3d3M2FKbDJPZThyNUNsN214U0dybDNWVE1peTJOQW5od0Zj?oc=5",
+    "source": "TIKR.com"
+   },
+   {
     "date": "2026-12-02",
     "type": "good",
     "title": "엑슨모빌이 석유·가스 생산 목표를 높였어요",
@@ -975,19 +989,6 @@
      "capex"
     ],
     "learn": "설비투자는 공장·설비에 쓰는 큰돈이에요. 이 돈이 줄면 남는 현금이 늘어요."
-   },
-   {
-    "date": "2026-11-24",
-    "type": "good",
-    "title": "엑슨모빌이 앙골라 블록 15 수명 연장에 40억 달러 투자를 승인했어요",
-    "impact": "기존 유전에서 오래 석유를 뽑을 수 있게 돼요. 유가가 낮으면 수익성이 변수예요.",
-    "source": "IndexBox",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYU9HSkk0T1htUDFxM2VoUzhRd0I2Q1VFQXBCUW50Q1JCWnlIWGg1NC1wUk4xYlE1ekgtajVpTFhOekVON1htREJrTTRsbV9NV0M1UThLT1ZUUC1WcG1kdm03Z29RN1Z5NGJ2RmVQNDJuZzJLR0pQQnB6YWt4UjM1V3FfOGF5QzNVUlcwMmt6NWpqNFRNYk13Q09ockg2aXNGZFZhbkN3aGtER29mSmJmOXoyS2RLMVd1azhWTF90S2ZKQVBFTDc1MEpB?oc=5",
-    "terms": [
-     "capex",
-     "oil_price"
-    ],
-    "learn": "투자 승인은 앞으로 큰돈을 쓰겠다는 결정이에요. 나중에 생산이 늘어야 보답이 돼요."
    }
   ],
   "MA": [
@@ -1356,6 +1357,18 @@
   ],
   "CSCO": [
    {
+    "date": "2026-12-05",
+    "type": "good",
+    "title": "미국 정보기관의 암호 경고 이후 시스코에 대한 관심이 커졌어요",
+    "impact": "미국 정부가 새 암호 방식으로 바꾸라고 권고하자 보안 장비를 만드는 시스코가 주목받았어요. 실제 매출로 이어질지는 지켜봐야 해요.",
+    "terms": [
+     "cybersecurity"
+    ],
+    "learn": "사이버보안은 해킹에서 정보를 지키는 일이에요. 정부가 보안을 강조하면 보안 장비 회사에 일감이 늘 수 있어요.",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR21oQUdPbDB1bVpRQWhWUk5aWVZQS3dTdVd6Uy1iTG1jc0tKczZ4RVlXWGtNTmliRmx3TTkwaEZaLUF4NTlHeEFBTVBUM01FZTktV1NqcGVlb1pxOGRENk1lVlhhVUlWdmgtemY3eTI5eW9VUFUyblNLVEtpejhTWmZPcXZsNlhyc29STHFVLTFDcHl2b0RNVHJLUTNNNGJIbS1uTjhBeG9vZ0ZtVWJnU2ZXZjEtUXRnYS1RRkJoUkc0NDRBT3gxSjIwMA?oc=5",
+    "source": "TIKR.com"
+   },
+   {
     "date": "2026-12-01",
     "type": "good",
     "title": "시스코가 AI 수요 때문에 광통신 전략을 바꾸고 있다고 설명했어요",
@@ -1391,18 +1404,6 @@
      "cybersecurity"
     ],
     "learn": "패치는 보안 구멍을 고치는 수정본이에요. 패치 전에 막아 주면 공격 위험이 줄어요."
-   },
-   {
-    "date": "2026-11-24",
-    "type": "good",
-    "title": "시스코가 오픈AI와 손잡고 보안 도구를 개발해요",
-    "impact": "AI를 쓴 보안 제품을 늘리려는 움직임이에요. 실제 제품 성과는 앞으로 지켜봐야 해요.",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWXJIWFMzOV83YzZXaGYxR3FVQXlLdnV1MUpLT1doSjRDUHVqSHI1cXcwU1FoLTV0NGtLOE1OMDU1d2Vza3ZicmFkSGgtaXRRRW4wVjdYQzlsZE9ocU13VVV5bWZZN3I2UUtSLTRJamw2ZEtidUV0WmFMWU8tN2NXVw?oc=5",
-    "terms": [
-     "cybersecurity"
-    ],
-    "learn": "파트너십은 함께 만들며 서로 기술을 나누는 약속이에요."
    }
   ],
   "MRK": [
@@ -2512,6 +2513,19 @@
   ],
   "CRWD": [
    {
+    "date": "2026-12-05",
+    "type": "good",
+    "title": "AI 암호 걱정 속에 사이버보안 주식이 한 달 사이 크게 올랐어요",
+    "impact": "암호가 뚫릴까 걱정이 커지자 보안 회사에 돈이 몰렸어요. 크라우드스트라이크도 그 흐름을 탔지만, 걱정이 가라앉으면 흐름이 바뀔 수도 있어요.",
+    "terms": [
+     "cybersecurity",
+     "sector_rotation"
+    ],
+    "learn": "돈이 한 업종으로 몰렸다 빠지는 걸 순환매라고 해요. 소식 때문에 오른 업종은 소식이 식으면 같이 식을 수도 있어요.",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnlrN0J4dlNsWU5idTA5MDYzcDRoZnBtMl9jSlBsOHhzZm5LVXFhU0cwTmJiSDFFdUJlWlVRVVBkMXRXNUVfbnFqdi1FQkRDOWllM3BsYnAzcWEyRjR5alVlenB0OG5oWWZUR2xqMjA4bGdjN1VoMUZ3azZ4Z2pOb01TWHlxNmpSRW02LWFrTFNDS05E?oc=5",
+    "source": "네이버 프리미엄콘텐츠"
+   },
+   {
     "date": "2026-12-01",
     "type": "good",
     "title": "크라우드스트라이크의 구독 계약 기반 매출이 27% 늘고 현금흐름이 최고였어요",
@@ -2549,19 +2563,6 @@
      "cybersecurity"
     ],
     "learn": "인수는 다른 회사를 사서 내 회사로 만드는 일이에요. 합친 뒤 잘 어울리는지가 중요해요."
-   },
-   {
-    "date": "2026-11-24",
-    "type": "good",
-    "title": "크라우드스트라이크가 지스케일러를 약 59조 원에 인수하기로 했어요",
-    "impact": "사이버보안 분야 대형 인수예요. 통합과 큰 인수 비용은 위험이 될 수 있어요.",
-    "source": "IT조선",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82NzVaQVB4YUE3emZZN0JUXzF2RVB2M080NVdQVFZQbGs1MFBpRXdsTlNadDdETzc4VlBwbExLMXNvNDMwTnlLWGlFQmljRWxEUE9XVXJpVmxfd1pBWk9ubHJETnVUWURIbGcxTDdWU09CUFdD0gF0QVVfeXFMTzY3NVpBUHhhQTd6Zlk3QlRfMXZFUHYzTzQ1V1BUVlBsazUwUGlFd2xOU1p0N0RPNzhWUHBsTEsxc280MzBOeUtYaUVCaWNFbERQT1dVcmlWbF93WkFaT25sckROdVRZREhsZzFMN1ZTT0JQV0M?oc=5",
-    "terms": [
-     "mna",
-     "cybersecurity"
-    ],
-    "learn": "인수는 다른 회사를 사는 거예요. 큰돈이 들면 빚과 통합 부담이 생겨요."
    }
   ],
   "IBM": [
