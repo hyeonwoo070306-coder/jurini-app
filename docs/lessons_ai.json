@@ -1159,6 +1159,68 @@
     "https://kind.krx.co.kr/external/2026/03/23/000098/20260323000344/99405.htm",
     "https://regulation.krx.co.kr/contents/RGL/03/03020403/RGL03020403.jsp"
    ]
+  },
+  {
+   "id": "ai-2026-12-06",
+   "title": "분기보고서가 늦어지면 왜 걱정할까요",
+   "terms": [
+    "disclosure",
+    "annual_report",
+    "stock_index"
+   ],
+   "cards": [
+    "엔비디아가 분기보고서(10-Q)를 보통 실적 발표 날 냈는데, 이번에는 미루겠다고 알렸어요.",
+    "분기보고서는 석 달 동안의 성적과 위험을 적은 공시예요. 큰 회사는 분기가 끝나고 40일 안에 내야 해요.",
+    "늦어질 것 같으면 이유를 적은 서류(NT 10-Q)를 내면 5일을 더 받을 수 있어요. 그 뒤엔 더 미룰 수 없어요.",
+    "회사가 이유를 자세히 밝히지 않으면 투자자는 숫자를 믿어도 될지 불안해지고, 시장이 흔들릴 수 있어요.",
+    "다음에 이런 뉴스를 보면 왜 늦는지 회사 설명이 있는지, 보고서가 실제로 나왔는지 확인해요."
+   ],
+   "quiz": [
+    {
+     "q": "분기보고서의 영어 서류 이름은 무엇일까요?",
+     "options": [
+      "10-Q",
+      "10-K",
+      "NT 10-K",
+      "8-K"
+     ],
+     "answer": 0,
+     "explain": "분기보고서는 10-Q예요. 10-K는 1년에 한 번 내는 연간 보고서예요."
+    },
+    {
+     "q": "큰 회사가 분기보고서를 내야 하는 기한은?",
+     "options": [
+      "분기가 끝나고 40일 안",
+      "분기가 끝나고 4일 안",
+      "1년 안",
+      "정해진 기한이 없어요"
+     ],
+     "answer": 0,
+     "explain": "큰 회사(대형 가속 제출자)는 분기가 끝나고 40일 안에 10-Q를 내야 해요."
+    },
+    {
+     "q": "분기보고서가 늦어질 때 가장 먼저 해 볼 일은?",
+     "options": [
+      "이유 없이 겁먹고 무조건 따라 하기",
+      "회사 설명이 있는지와 보고서가 나왔는지 확인하기",
+      "뉴스 제목만 보고 넘기기",
+      "주식 앱을 지우기"
+     ],
+     "answer": 1,
+     "explain": "늦어지는 이유와 실제 제출 여부를 확인하는 게 먼저예요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-06",
+   "news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xNWYycTdZVEZBeGVLMXA1alM4VjRmZ3dFUWVKdGx4S1R3Rlc5dW1MVktJRjV5UC02UEFEYjhTWTk0clBKS0h5ZHNfS2ZwVnBZRGRxeEtUaTZ1cHFWZTV1bHczN1o?oc=5",
+   "verified": true,
+   "sources": [
+    "https://www.sec.gov/answers/form10q.htm",
+    "https://www.law.cornell.edu/cfr/text/17/249.308a",
+    "https://SEC.gov/files/form12b-25.pdf",
+    "https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures",
+    "https://longbridge.com/news/305948432"
+   ]
   }
  ]
 }
