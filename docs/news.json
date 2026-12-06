@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-06",
+ "asof": "2026-12-07",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
@@ -111,6 +111,19 @@
   ],
   "NVDA": [
    {
+    "date": "2026-12-06",
+    "type": "watch",
+    "title": "미국 법무장관이 엔비디아와 젠슨 황이 범죄를 저질렀다는 증거는 없다고 말했대요",
+    "impact": "아직 조사가 끝난 건 아니에요. 다만 큰 법적 문제로 번지지는 않을 수 있다는 말이라 시장이 지켜보고 있어요.",
+    "source": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03QnZpc0FabW1HRndxZ3VlMlhoNnhLd2RrRnZ4bDFBSTU0YVVwZ21UWWM0MlJrbEJueTlYTEswWk1IMGpNVmltdEMzRnY2aHJnR3lOMkVPQVU5TVVYc210U0ZpZlZOWEc3OHhyeVRCcTA?oc=5",
+    "terms": [
+     "disclosure",
+     "key_person_risk"
+    ],
+    "learn": "공시는 회사가 투자자에게 중요한 사실을 알리는 일이에요. 보고서 제출이 늦어진 일과 조사 소식을 함께 보면 흐름이 보여요."
+   },
+   {
     "date": "2026-12-05",
     "type": "bad",
     "title": "엔비디아가 CEO 조사 때문에 분기보고서 제출을 미루고 기존 공시도 다시 살펴본대요",
@@ -148,19 +161,6 @@
      "circular_financing"
     ],
     "learn": "한 큰 고객에게 매출이 몰려 있으면 그 고객이 흔들릴 때 회사도 함께 흔들려요."
-   },
-   {
-    "date": "2026-12-04",
-    "type": "watch",
-    "title": "미국 의회가 엔비디아 조사 범위를 사업 전반으로 넓혔대요",
-    "impact": "조사가 어디까지 갈지는 아직 몰라요. AI 반도체 규제가 강해지면 해외 판매나 사업 방식에 영향을 줄 수 있어요.",
-    "source": "조선일보",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdElNMks2OXpFQWt1LVJmVVZSa1drWnZnM0JnV0QzYTlhMUZjZm5fbm51MEs0TTJkUjRVTXd3ckhEbjJaa3lHeUhUTlFZdU0tS0oxbmdGS0FFMzRCUDVRS3RyMVhqNnp4UEdnUnNxbElteUF2MGc4T0xncEtWR0FOUW1Taw?oc=5",
-    "terms": [
-     "export_control",
-     "gpu"
-    ],
-    "learn": "수출 규제는 나라가 특정 반도체를 다른 나라에 팔지 못하게 막는 거예요. 규제가 늘면 팔 수 있는 시장이 줄 수 있어요."
    }
   ],
   "MSFT": [
@@ -317,6 +317,19 @@
   ],
   "SPCX": [
    {
+    "date": "2026-12-06",
+    "type": "watch",
+    "title": "스페이스X와 테슬라 합병설을 두고 머스크의 속내를 짚는 분석이 나왔어요",
+    "impact": "합병은 두 회사가 하나로 합치는 일이에요. 아직 확정된 게 아니라서 실제로 발표될지 지켜봐야 해요.",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yOGVLdlNFNjNYS0V0X09OQW1VbTh0eFhZOEhnaWpXanRTTy1EY1FNVl9Sc0VkNUJXSXhEWFJOQkdVUGtpc1lBTFV0cThsV1BhZEkzdHdwOE94RnJfZVpmMGZVQk1oVi1Q0gFuQVVfeXFMT250NWM2S2VWeTNBR0h1a0NnUXlQN0NaaUJtZHE5LUNGaW9KT3NRb1c0TVZLa0d3UE16UlVTOW5wbkRlZ1FHODFyY1U5ZERYLW11c1BDQlFNQWpWd1pvOHNzelZlYVNXYkExdU9RTlE?oc=5",
+    "terms": [
+     "merger",
+     "mna"
+    ],
+    "learn": "합병은 회사 둘이 하나가 되는 거예요. 주주가 받는 주식 비율이 어떻게 정해지는지가 핵심이에요."
+   },
+   {
     "date": "2026-12-04",
     "type": "watch",
     "title": "스페이스X·앤트로픽 등의 락업이 풀려 시장이 어떻게 받아들일지 주목받아요",
@@ -354,21 +367,21 @@
      "merger"
     ],
     "learn": "합병은 두 회사가 하나가 되는 거예요. 주식을 어떤 비율로 바꿀지가 주주에게 가장 중요한 부분이에요."
-   },
-   {
-    "date": "2026-11-30",
-    "type": "watch",
-    "title": "스페이스X와 테슬라가 주식 교환 방식으로 합병하는 방안을 논의 중이에요",
-    "impact": "두 회사가 합쳐지면 사업 구조가 크게 바뀌어요. 아직 논의 단계라서 주주 승인과 합의가 남아 있어요.",
-    "source": "IT조선",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJRTF1NXBlQlNSdXBwSVFNV2hYcTZCUmFaa1ZmVEJRZU9xVkkwTGQwWmlFd2syNlRMUnBzYURQUndLZ2RCMmNOWUFabDgzazNrb3JaWlRwRE1FNXZqZTMxcEVvV0NpU3R4T19ISm1DZVLSAXRBVV95cUxONUhSY1V0MUdsNjdTeENya01kb1dvT3ZWOUotOWR2azVXVkZ1aUtFbllzaF93M0NOZlMtMUFuTVA4Tk5TZGE3ZlgxNUxtc2JydkIyVkN3N1puZXBUaGp2UDZ4YXA0aV9hVEN1bU9tc3d5MTBnRQ?oc=5",
-    "terms": [
-     "merger"
-    ],
-    "learn": "합병은 두 회사가 하나가 되는 거예요. 합의와 주주 승인이 끝나야 실제로 이뤄져요."
    }
   ],
   "META": [
+   {
+    "date": "2026-12-06",
+    "type": "watch",
+    "title": "호주의 청소년 SNS 금지가 1년을 맞았고, 메타가 계정 약 153만 개를 막았대요",
+    "impact": "나이 제한 규칙이 엄해지면 어린 이용자가 줄 수 있어요. 다른 나라로 번지면 광고 사업에도 영향이 있을 수 있어요.",
+    "source": "초이스스탁US",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6T1RIQnZxUkdUNndUc0o1Qmx1a21hSUJSd2Exd3Q0Ymw3N3NrVmoxcFVKLTN3TjU5aDI1SF9YcnFNd1hFRUJoRFFway1BdktxTTRXY0Q1eWZQd3ItejBERENBU3pSZU0?oc=5",
+    "terms": [
+     "advertising_revenue"
+    ],
+    "learn": "광고 매출은 이용자가 많고 오래 머물수록 늘어요. 이용자 규제는 이 부분에 영향을 줄 수 있어요."
+   },
    {
     "date": "2026-12-02",
     "type": "good",
@@ -405,19 +418,6 @@
      "rnd"
     ],
     "learn": "R&D는 연구개발비예요. AI 같은 큰 기술 경쟁에는 돈이 많이 들어요."
-   },
-   {
-    "date": "2026-11-18",
-    "type": "watch",
-    "title": "메타가 저커버그의 의결권을 지키려던 무의결권 주식 발행을 보류했어요",
-    "impact": "주주들이 소송을 낸 영향이라고 해요. 창업자가 회사를 쥐고 흔드는 힘을 두고 주주와 다툼이 있다는 뜻이에요.",
-    "source": "중앙일보",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUkdEdDhPTExhZnIyeHJQU3RuT2F1WVFsTTQ5cUhiczZGSkZDV0Vob01WbU9tZTRMYUVrUDdXMWtvdldtZzJEZmtLUDdsOFdCSUwzNG9UZ1hGdms?oc=5",
-    "terms": [
-     "largest_shareholder",
-     "dilution"
-    ],
-    "learn": "의결권은 회사 중요한 일을 정할 때 투표하는 권리예요. 새 주식을 내면 기존 주주의 몫이 줄 수 있어요(희석)."
    }
   ],
   "AVGO": [
@@ -3245,6 +3245,18 @@
   ],
   "051910": [
    {
+    "date": "2026-12-06",
+    "type": "watch",
+    "title": "LG화학이 12월 7~8일 싱가포르에서 해외 투자자 설명회를 열어요",
+    "impact": "회사가 투자자에게 사업 계획과 재무 상태를 직접 설명하는 자리예요. 새 소식이 나올지 지켜볼 만해요.",
+    "source": "비건뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOanFxR3lmYk8yVWhUbDhZRmh0eVlFWWNFMFZRMVRyd29sdVFTcFNxZVdPdnF3bENROWJMZkFxREJTZjJhZktUWVczbXZpdm10SW4yQnR2SFBEOVZDOG9SRkpITTNUQQ?oc=5",
+    "terms": [
+     "guidance"
+    ],
+    "learn": "가이던스는 회사가 말하는 앞으로의 계획이에요. 설명회에서 이런 말이 나오는지 보면 돼요."
+   },
+   {
     "date": "2026-12-01",
     "type": "watch",
     "title": "LG화학이 LG에너지솔루션 미시간 투자 1.3조 원 유상증자를 2년 미뤘어요",
@@ -3281,19 +3293,6 @@
      "disclosure"
     ],
     "learn": "IR은 회사가 투자자에게 경영 상황을 알리는 활동이에요. 새 계획이 나오는지 지켜보면 돼요."
-   },
-   {
-    "date": "2026-11-27",
-    "type": "watch",
-    "title": "LG화학이 2.5조 원을 모으려고 LG에너지솔루션 주식을 더 넘겨요",
-    "impact": "빚을 줄이거나 투자에 쓸 돈을 마련하려는 것으로 보여요. 자회사 지분이 줄어드는 점은 따져봐야 해요.",
-    "source": "아이뉴스24",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85ZnBXWE9jVFIwTG5pVzRBVXJ6R1RMcEstTFVnMWhzXzk3M2h1N0szVlZaTGlKd3oxdjdyemEtRXRCOHRYa2F2aU5NRQ?oc=5",
-    "terms": [
-     "holding_company",
-     "net_debt"
-    ],
-    "learn": "자회사 지분을 팔면 당장 현금은 생기지만 앞으로 그 회사 이익 몫은 줄어요."
    }
   ],
   "001040": [
@@ -4139,6 +4138,18 @@
   ],
   "078930": [
    {
+    "date": "2026-12-06",
+    "type": "good",
+    "title": "GS건설이 주말에 도시정비 3곳에서 1.6조 원 넘게 수주했대요",
+    "impact": "도시정비 수주가 늘면 앞으로 지을 일감이 쌓여요. 건설사는 일감이 많을수록 몇 년간 매출을 예측하기 쉬워요.",
+    "source": "워크투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJOTZuMFJ2TkItbkJQeS01a1JXcm8xTG5SakZ2bFlSV3lKbXBzbE1WZk1fcnRidXJaUldJYzFpaURXU21wU2ZCRGRuRmRiQkhORHVHN3FqdVR3YzRDcHc3bGpFQ2dJY1A0Ykh0Yw?oc=5",
+    "terms": [
+     "backlog"
+    ],
+    "learn": "수주잔고는 앞으로 지어야 할 일감이에요. 많이 쌓일수록 앞으로 매출이 생길 가능성이 커요."
+   },
+   {
     "date": "2026-12-02",
     "type": "good",
     "title": "GS건설이 동해 AI 데이터센터에 착공했고 앤트로픽과 입주를 협의 중이에요",
@@ -4176,18 +4187,6 @@
      "capex"
     ],
     "learn": "GW는 전력 규모예요. 클수록 큰 데이터센터라는 뜻이에요."
-   },
-   {
-    "date": "2026-11-27",
-    "type": "good",
-    "title": "GS리테일이 3분기 최대 실적을 냈고 허서홍 사장이 승진했어요",
-    "impact": "GS그룹의 편의점 계열사가 좋은 성적을 냈어요.",
-    "source": "자본시장뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNDdxVTd1blVWd0tKbUZ0NGUyNU43RDJLWTNJd1EzbGhmNkFXUUNzQ2U3MTZyWXd0T1RiOElhdzJ1OFdja2pFTWVyMS1QemhNMVBPVE5CaDcyZ1dodF94bDFjZ1lFNGs?oc=5",
-    "terms": [
-     "operating_income"
-    ],
-    "learn": "영업이익은 본업으로 번 돈이에요."
    }
   ]
  }
