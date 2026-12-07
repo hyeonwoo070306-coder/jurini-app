@@ -1,7 +1,20 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
+  {
+   "date": "2026-12-07",
+   "type": "bad",
+   "title": "엔비디아發 불안에 미국 반도체 주식이 크게 내렸어요",
+   "impact": "엔비디아 관련 걱정이 커지자 반도체 회사 주식을 한꺼번에 파는 분위기가 됐어요. 반도체는 AI 투자와 엮여 있어 서로 영향을 주고받아서, 한 회사 소식이 업종 전체로 번져요.",
+   "source": "KB Think",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBheWxlZ05RcWppa3FUa3VBUUVDXy1OM3ZKd0tTZmVFSkJ2U2o2eE0waXBrbmRtbjNYaFM5VWcyQzJDNUhHMjQ5YW9aOHB1TU5JVm5ObGlrMzJBYVJsQjFFSVkxblZxNnpOSzlRT0VNTUlFZw?oc=5",
+   "terms": [
+    "semiconductor",
+    "stock_index"
+   ],
+   "learn": "반도체는 AI·스마트폰 등에 들어가는 핵심 부품이에요. 대표 회사가 흔들리면 같은 업종 주식이 함께 움직일 수 있어요."
+  },
   {
    "date": "2026-12-07",
    "type": "watch",
@@ -40,20 +53,6 @@
     "stock_index"
    ],
    "learn": "공시는 회사가 투자자에게 중요한 사실을 알리는 일이에요. 제때 못 내면 회사 숫자를 믿어도 될지 불안해져서 시장이 크게 흔들려요."
-  },
-  {
-   "date": "2026-12-04",
-   "type": "watch",
-   "title": "미국 11월 일자리가 예상과 달리 줄었고, 다음 주 연준 금리 결정에 관심이 모여요",
-   "impact": "일자리가 줄면 경기가 식는다는 신호일 수 있어요. 그래도 실업률은 내려가서 노동시장이 급히 나빠졌다고 보기는 어려워요. 시장은 다음 주 연준이 금리를 올릴지 지켜보고 있어요.",
-   "source": "뉴스1",
-   "url": "https://www.news1.kr/world/international-economy/6376993",
-   "terms": [
-    "jobs_report",
-    "fed_fomc",
-    "rate_hike"
-   ],
-   "learn": "고용보고서는 한 달 동안 일자리가 얼마나 늘었는지 보여 줘요. 연준은 이걸 보고 금리를 올릴지 정해서 시장이 민감하게 봐요."
   }
  ],
  "companies": {
