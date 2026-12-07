@@ -1,62 +1,60 @@
 {
- "id": "ai-2026-12-07",
- "title": "일자리가 줄었는데 실업률은 왜 내렸을까요",
+ "id": "ai-2026-12-08",
+ "title": "미국 주식을 낮에도 사고팔 수 있게 됐어요",
  "terms": [
-  "jobs_report",
-  "fed_fomc",
-  "interest_rate"
+  "trading_volume",
+  "extended_hours"
  ],
  "cards": [
-  "미국 11월 일자리가 6천 명 줄었어요. 시장은 약 9만 명이 늘 거라 봤는데 크게 빗나갔어요.",
-  "고용보고서는 한 달 동안 일자리가 얼마나 늘었는지와 실업률을 알려 주는 성적표예요.",
-  "그런데 실업률은 4.1%에서 4.0%로 내렸어요. 일자리를 찾던 사람이 줄어든 영향도 있었어요.",
-  "연준은 일자리와 물가를 함께 봐요. 그래서 고용 숫자는 금리 결정을 읽는 단서가 돼요.",
-  "다음에 고용 뉴스를 보면 일자리 수, 실업률, 지난달 숫자가 바뀌었는지를 같이 봐요."
+  "12월 7일 한국시간 오전 11시, 나스닥과 NYSE 아카가 야간거래를 시작해 하루 23시간 열려요.",
+  "정규장은 그대로예요. 한국시간 밤 11시 30분~오전 6시(서머타임엔 1시간 앞당겨져요).",
+  "정규장 밖에서 하는 거래를 시간외거래라고 해요. 프리마켓과 애프터마켓이 여기에 들어가요.",
+  "한국 낮에도 거래할 수 있어 미국 소식이 한국 증시에 더 빨리 전해질 수 있다고 해요.",
+  "다음에 이런 뉴스를 보면 거래 시간과 거래량이 어떻게 달라졌는지 함께 살펴봐요."
  ],
  "quiz": [
   {
-   "q": "11월 고용보고서에서 시장 예상과 달랐던 점은?",
+   "q": "12월 7일부터 나스닥과 NYSE 아카가 하루 몇 시간 거래하나요?",
    "options": [
-    "일자리가 늘 거라 봤는데 줄었어요",
-    "일자리가 아주 크게 늘었어요",
-    "실업률이 두 배가 됐어요",
-    "보고서가 나오지 않았어요"
+    "23시간",
+    "12시간",
+    "6시간",
+    "8시간"
    ],
    "answer": 0,
-   "explain": "시장은 약 9만 명 증가를 예상했지만, 실제로는 6천 명 줄었어요."
+   "explain": "한국시간 오전 10~11시만 쉬고 하루 23시간 열려요."
   },
   {
-   "q": "일자리가 줄었는데도 실업률이 내릴 수 있는 이유는?",
+   "q": "이번 야간거래 시작으로 바뀌지 않은 것은?",
    "options": [
-    "일자리를 찾던 사람이 줄어서",
-    "모든 회사가 사람을 뽑아서",
-    "실업률은 일자리 수와 아무 상관 없어서",
-    "보고서가 틀려서"
+    "정규장 시간",
+    "거래 가능한 총 시간",
+    "한국 낮 거래 가능 여부",
+    "거래소 운영 시간"
    ],
    "answer": 0,
-   "explain": "실업률은 일하려는 사람 중 일자리 없는 사람의 비율이라, 일하려는 사람이 줄면 내려갈 수 있어요."
+   "explain": "정규장(뉴욕 오전 9시 30분~오후 4시)은 그대로예요."
   },
   {
-   "q": "연준이 금리를 정할 때 함께 살피는 두 가지는?",
+   "q": "정규장 시간 밖에서 하는 거래를 뭐라고 부르나요?",
    "options": [
-    "일자리와 물가",
-    "환율과 유가",
-    "주가와 거래량",
-    "배당과 시가총액"
+    "시간외거래",
+    "배당거래",
+    "공시거래",
+    "합병거래"
    ],
    "answer": 0,
-   "explain": "연준의 두 목표는 최대한의 고용과 물가 안정이에요."
+   "explain": "프리마켓·애프터마켓처럼 정규장 밖 거래를 시간외거래라고 해요."
   }
  ],
- "stage": 3,
- "date": "2026-12-07",
- "news_url": "https://www.news1.kr/world/international-economy/6376993",
+ "stage": 2,
+ "date": "2026-12-08",
+ "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ENVVYOFotRF9ZVkdRVGFwc2NncXlXakhxZVVzOXBhYmxDMXV2WG5JaTR6QjRFa3BtSWwyYXdKUVYxbTl0S2dQNldwczQ2d0w4a1VWcU1UeGRWTnc?oc=5",
  "verified": true,
  "sources": [
-  "https://www.bls.gov/news.release/empsit.htm",
-  "https://www.fnnews.com/news/202612042253266096",
-  "https://www.hankyung.com/article/2026120408851",
-  "https://www.federalreserve.gov/aboutthefed/fedexplained/monetary-policy.htm",
-  "https://www.stlouisfed.org/in-plain-english/the-fed-and-the-dual-mandate"
+  "https://hankyung.com/article/2026120748961",
+  "https://www.hankyung.com/article/2026120746127",
+  "https://m.news.nate.com/view/20261207n03278",
+  "https://www.etoday.co.kr/news/view/2657740"
  ]
 }

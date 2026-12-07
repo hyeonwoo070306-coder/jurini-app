@@ -1283,6 +1283,66 @@
     "https://www.federalreserve.gov/aboutthefed/fedexplained/monetary-policy.htm",
     "https://www.stlouisfed.org/in-plain-english/the-fed-and-the-dual-mandate"
    ]
+  },
+  {
+   "id": "ai-2026-12-08",
+   "title": "미국 주식을 낮에도 사고팔 수 있게 됐어요",
+   "terms": [
+    "trading_volume",
+    "extended_hours"
+   ],
+   "cards": [
+    "12월 7일 한국시간 오전 11시, 나스닥과 NYSE 아카가 야간거래를 시작해 하루 23시간 열려요.",
+    "정규장은 그대로예요. 한국시간 밤 11시 30분~오전 6시(서머타임엔 1시간 앞당겨져요).",
+    "정규장 밖에서 하는 거래를 시간외거래라고 해요. 프리마켓과 애프터마켓이 여기에 들어가요.",
+    "한국 낮에도 거래할 수 있어 미국 소식이 한국 증시에 더 빨리 전해질 수 있다고 해요.",
+    "다음에 이런 뉴스를 보면 거래 시간과 거래량이 어떻게 달라졌는지 함께 살펴봐요."
+   ],
+   "quiz": [
+    {
+     "q": "12월 7일부터 나스닥과 NYSE 아카가 하루 몇 시간 거래하나요?",
+     "options": [
+      "23시간",
+      "12시간",
+      "6시간",
+      "8시간"
+     ],
+     "answer": 0,
+     "explain": "한국시간 오전 10~11시만 쉬고 하루 23시간 열려요."
+    },
+    {
+     "q": "이번 야간거래 시작으로 바뀌지 않은 것은?",
+     "options": [
+      "정규장 시간",
+      "거래 가능한 총 시간",
+      "한국 낮 거래 가능 여부",
+      "거래소 운영 시간"
+     ],
+     "answer": 0,
+     "explain": "정규장(뉴욕 오전 9시 30분~오후 4시)은 그대로예요."
+    },
+    {
+     "q": "정규장 시간 밖에서 하는 거래를 뭐라고 부르나요?",
+     "options": [
+      "시간외거래",
+      "배당거래",
+      "공시거래",
+      "합병거래"
+     ],
+     "answer": 0,
+     "explain": "프리마켓·애프터마켓처럼 정규장 밖 거래를 시간외거래라고 해요."
+    }
+   ],
+   "stage": 2,
+   "date": "2026-12-08",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ENVVYOFotRF9ZVkdRVGFwc2NncXlXakhxZVVzOXBhYmxDMXV2WG5JaTR6QjRFa3BtSWwyYXdKUVYxbTl0S2dQNldwczQ2d0w4a1VWcU1UeGRWTnc?oc=5",
+   "verified": true,
+   "sources": [
+    "https://hankyung.com/article/2026120748961",
+    "https://www.hankyung.com/article/2026120746127",
+    "https://m.news.nate.com/view/20261207n03278",
+    "https://www.etoday.co.kr/news/view/2657740"
+   ]
   }
  ]
 }

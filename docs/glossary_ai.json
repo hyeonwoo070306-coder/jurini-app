@@ -90,6 +90,20 @@
     "https://regulation.krx.co.kr/contents/RGL/03/03020403/RGL03020403.jsp",
     "https://www.hankyung.com/article/2026101538397"
    ]
+  },
+  {
+   "id": "extended_hours",
+   "term": "시간외거래",
+   "definition": "정규 거래 시간이 아닌 때에 주식을 사고파는 거래예요. 프리마켓과 애프터마켓이 있어요.",
+   "example": "미국 정규장이 끝난 뒤 애프터마켓에서 거래할 수 있어요.",
+   "why": "정규장이 닫힌 사이 나온 소식에 시장이 먼저 반응하는 모습을 볼 수 있어요.",
+   "category": "주식 기본",
+   "verified": true,
+   "sources": [
+    "https://m.news.nate.com/view/20261207n03278",
+    "https://www.etoday.co.kr/news/view/2657740",
+    "https://hankyung.com/article/2026120748961"
+   ]
   }
  ]
 }
