@@ -2,34 +2,6 @@
  "note": "회사 IR 보도자료로 확인한 실적 발표일. date는 한국 날짜(미국 장 마감 뒤 발표면 다음 날). 예약 작업이 채운다.",
  "events": [
   {
-   "date": "2026-11-17",
-   "ticker": "HD",
-   "when": "before",
-   "source": "Home Depot IR",
-   "url": "https://ir.homedepot.com/news-releases/2026/11-03-2026-130236805"
-  },
-  {
-   "date": "2026-11-18",
-   "ticker": "NVDA",
-   "when": "after",
-   "source": "NVIDIA IR",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873"
-  },
-  {
-   "date": "2026-11-19",
-   "ticker": "WMT",
-   "when": "before",
-   "source": "Walmart IR",
-   "url": "https://corporate.walmart.com/news/2026/11/Walmart-To-Host-Q3-Earnings-Call-Nov-19-2026"
-  },
-  {
-   "date": "2026-11-19",
-   "ticker": "PANW",
-   "when": "after",
-   "source": "Palo Alto Networks IR",
-   "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-announce-fiscal-first-quarter-2027-financial"
-  },
-  {
    "date": "2026-12-10",
    "ticker": "AVGO",
    "when": "after",
@@ -42,6 +14,13 @@
    "when": "after",
    "source": "Costco IR",
    "url": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx"
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "ORCL",
+   "when": "after",
+   "source": "Oracle IR",
+   "url": "https://investor.oracle.com/events-and-presentations/default.aspx"
   },
   {
    "date": "2026-12-18",
