@@ -1343,6 +1343,66 @@
     "https://m.news.nate.com/view/20261207n03278",
     "https://www.etoday.co.kr/news/view/2657740"
    ]
+  },
+  {
+   "id": "ai-2026-12-09",
+   "title": "'주가 누르기 방지법', 무슨 법일까요",
+   "terms": [
+    "pbr",
+    "holding_company"
+   ],
+   "cards": [
+    "상속·증여세를 매길 때 상장주식은 평가 기준일 앞뒤 두 달의 평균 주가로 값을 정해 왔어요.",
+    "그래서 주가가 낮을수록 세금도 줄어드는 구조라, 일부러 주가를 낮게 둔다는 비판이 있었어요.",
+    "새 법은 PBR이 0.8배 밑인 회사를 '주가 누르기'가 의심되는 회사로 봐요. PBR은 주가를 순자산과 견준 값이에요.",
+    "문제없다고 입증하지 못하면 주가 대신 순자산과 이익으로 값을 매겨요. 2028년 1월 1일 이후 상속·증여분부터예요.",
+    "다음에 비슷한 뉴스를 보면 시행 시기와 예외 조건을 확인해요. 시장의 기대와 실제 효과는 달라질 수 있어요."
+   ],
+   "quiz": [
+    {
+     "q": "새 법에서 '주가 누르기'가 의심되는 회사의 기준은?",
+     "options": [
+      "PBR 0.8배 미만",
+      "PER 0.8배 미만",
+      "시가총액 1위",
+      "배당이 없는 회사"
+     ],
+     "answer": 0,
+     "explain": "PBR이 0.8배보다 낮은 상장사를 일단 의심 대상으로 봐요."
+    },
+    {
+     "q": "새 법은 언제부터 상속·증여되는 주식에 적용되나요?",
+     "options": [
+      "2026년 12월 9일부터",
+      "2027년 1월 1일부터",
+      "2028년 1월 1일 이후 상속·증여분부터",
+      "2030년 이후"
+     ],
+     "answer": 2,
+     "explain": "시행은 2028년 1월 1일 이후 상속·증여분부터예요."
+    },
+    {
+     "q": "지금까지 상속·증여세를 매길 때 상장주식의 값은 어떻게 정했나요?",
+     "options": [
+      "회사가 직접 정한 가격",
+      "작년 매출액",
+      "직원 수",
+      "평가 기준일 앞뒤 두 달의 평균 주가"
+     ],
+     "answer": 3,
+     "explain": "앞뒤 각 2개월, 모두 4개월의 평균 주가를 기준으로 삼아 왔어요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-09",
+   "news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YUHNBX1BKWHU4NzhyQU94eFljWXVsZ3RkZV9CUnljdHZyMEVUdVRIMU03Qy1mMDIzcVc0X0VINVR1RktBWFVfRUJFNmJudmt2WUE?oc=5",
+   "verified": true,
+   "sources": [
+    "https://www.news1.kr/politics/assembly/6374045",
+    "https://www.hankyung.com/article/2026113099291",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749849",
+    "https://www.dt.co.kr/article/12098836"
+   ]
   }
  ]
 }

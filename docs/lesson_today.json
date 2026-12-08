@@ -1,60 +1,60 @@
 {
- "id": "ai-2026-12-08",
- "title": "미국 주식을 낮에도 사고팔 수 있게 됐어요",
+ "id": "ai-2026-12-09",
+ "title": "'주가 누르기 방지법', 무슨 법일까요",
  "terms": [
-  "trading_volume",
-  "extended_hours"
+  "pbr",
+  "holding_company"
  ],
  "cards": [
-  "12월 7일 한국시간 오전 11시, 나스닥과 NYSE 아카가 야간거래를 시작해 하루 23시간 열려요.",
-  "정규장은 그대로예요. 한국시간 밤 11시 30분~오전 6시(서머타임엔 1시간 앞당겨져요).",
-  "정규장 밖에서 하는 거래를 시간외거래라고 해요. 프리마켓과 애프터마켓이 여기에 들어가요.",
-  "한국 낮에도 거래할 수 있어 미국 소식이 한국 증시에 더 빨리 전해질 수 있다고 해요.",
-  "다음에 이런 뉴스를 보면 거래 시간과 거래량이 어떻게 달라졌는지 함께 살펴봐요."
+  "상속·증여세를 매길 때 상장주식은 평가 기준일 앞뒤 두 달의 평균 주가로 값을 정해 왔어요.",
+  "그래서 주가가 낮을수록 세금도 줄어드는 구조라, 일부러 주가를 낮게 둔다는 비판이 있었어요.",
+  "새 법은 PBR이 0.8배 밑인 회사를 '주가 누르기'가 의심되는 회사로 봐요. PBR은 주가를 순자산과 견준 값이에요.",
+  "문제없다고 입증하지 못하면 주가 대신 순자산과 이익으로 값을 매겨요. 2028년 1월 1일 이후 상속·증여분부터예요.",
+  "다음에 비슷한 뉴스를 보면 시행 시기와 예외 조건을 확인해요. 시장의 기대와 실제 효과는 달라질 수 있어요."
  ],
  "quiz": [
   {
-   "q": "12월 7일부터 나스닥과 NYSE 아카가 하루 몇 시간 거래하나요?",
+   "q": "새 법에서 '주가 누르기'가 의심되는 회사의 기준은?",
    "options": [
-    "23시간",
-    "12시간",
-    "6시간",
-    "8시간"
+    "PBR 0.8배 미만",
+    "PER 0.8배 미만",
+    "시가총액 1위",
+    "배당이 없는 회사"
    ],
    "answer": 0,
-   "explain": "한국시간 오전 10~11시만 쉬고 하루 23시간 열려요."
+   "explain": "PBR이 0.8배보다 낮은 상장사를 일단 의심 대상으로 봐요."
   },
   {
-   "q": "이번 야간거래 시작으로 바뀌지 않은 것은?",
+   "q": "새 법은 언제부터 상속·증여되는 주식에 적용되나요?",
    "options": [
-    "정규장 시간",
-    "거래 가능한 총 시간",
-    "한국 낮 거래 가능 여부",
-    "거래소 운영 시간"
+    "2026년 12월 9일부터",
+    "2027년 1월 1일부터",
+    "2028년 1월 1일 이후 상속·증여분부터",
+    "2030년 이후"
    ],
-   "answer": 0,
-   "explain": "정규장(뉴욕 오전 9시 30분~오후 4시)은 그대로예요."
+   "answer": 2,
+   "explain": "시행은 2028년 1월 1일 이후 상속·증여분부터예요."
   },
   {
-   "q": "정규장 시간 밖에서 하는 거래를 뭐라고 부르나요?",
+   "q": "지금까지 상속·증여세를 매길 때 상장주식의 값은 어떻게 정했나요?",
    "options": [
-    "시간외거래",
-    "배당거래",
-    "공시거래",
-    "합병거래"
+    "회사가 직접 정한 가격",
+    "작년 매출액",
+    "직원 수",
+    "평가 기준일 앞뒤 두 달의 평균 주가"
    ],
-   "answer": 0,
-   "explain": "프리마켓·애프터마켓처럼 정규장 밖 거래를 시간외거래라고 해요."
+   "answer": 3,
+   "explain": "앞뒤 각 2개월, 모두 4개월의 평균 주가를 기준으로 삼아 왔어요."
   }
  ],
- "stage": 2,
- "date": "2026-12-08",
- "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ENVVYOFotRF9ZVkdRVGFwc2NncXlXakhxZVVzOXBhYmxDMXV2WG5JaTR6QjRFa3BtSWwyYXdKUVYxbTl0S2dQNldwczQ2d0w4a1VWcU1UeGRWTnc?oc=5",
+ "stage": 3,
+ "date": "2026-12-09",
+ "news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YUHNBX1BKWHU4NzhyQU94eFljWXVsZ3RkZV9CUnljdHZyMEVUdVRIMU03Qy1mMDIzcVc0X0VINVR1RktBWFVfRUJFNmJudmt2WUE?oc=5",
  "verified": true,
  "sources": [
-  "https://hankyung.com/article/2026120748961",
-  "https://www.hankyung.com/article/2026120746127",
-  "https://m.news.nate.com/view/20261207n03278",
-  "https://www.etoday.co.kr/news/view/2657740"
+  "https://www.news1.kr/politics/assembly/6374045",
+  "https://www.hankyung.com/article/2026113099291",
+  "https://www.polinews.co.kr/news/articleView.html?idxno=749849",
+  "https://www.dt.co.kr/article/12098836"
  ]
 }
