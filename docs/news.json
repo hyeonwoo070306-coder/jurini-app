@@ -3,6 +3,32 @@
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
+   "date": "2026-12-08",
+   "type": "watch",
+   "title": "이번 주 미국 금리 결정, 엔비디아 분기보고서, 브로드컴 실적이 한꺼번에 몰려요",
+   "impact": "금리 결정과 AI 대표 기업 소식이 같은 주에 나와요. 시장은 결과를 기다리며 조심스럽게 움직일 수 있어요.",
+   "source": "베이비타임즈",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ockVqNGcydXoyTUJWWHpzbHFwclBhSkZLd3NYQVlJWmIyejNFOWtiSWVaRzdpeEhmb3VTYnpTTVZuelR6NEZ3ckRWWmhDOTNtWXVZa29jOG5udnRqTzc1R25Iby1nQmNWdkxCUA?oc=5",
+   "terms": [
+    "fed_fomc",
+    "interest_rate"
+   ],
+   "learn": "FOMC는 미국 금리를 정하는 회의예요. 금리가 바뀌면 기업 돈 빌리는 비용과 투자 분위기가 달라져요."
+  },
+  {
+   "date": "2026-12-08",
+   "type": "good",
+   "title": "일본 닛케이 지수가 사흘 만에 반등했어요. 엔비디아 우려가 조금 풀렸다는 해석이에요",
+   "impact": "엔비디아 걱정에 크게 내렸던 아시아 증시가 숨을 돌렸어요. 기술주 걱정이 다른 나라 증시로도 번졌다는 걸 보여줘요.",
+   "source": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RRGJ2dG9NTXpQdFU4Y1RFNVRyd19kazlUZ3hOMGduOENQSFQ5VHZid0pTYVJ1NzdiVnRDVVV1QVo2MUotSldBc09zZWd1LXVDcTB6QW82MXlGU0JP?oc=5",
+   "terms": [
+    "stock_index",
+    "semiconductor"
+   ],
+   "learn": "주가지수는 여러 회사 주식을 묶은 평균 점수예요. 큰 회사 소식 하나가 지수 전체를 흔들기도 해요."
+  },
+  {
    "date": "2026-12-07",
    "type": "bad",
    "title": "엔비디아發 불안에 미국 반도체 주식이 크게 내렸어요",
@@ -27,32 +53,6 @@
     "stock_index"
    ],
    "learn": "거래량은 주식이 거래된 양이에요. 거래 시간이 늘면 거래량도 늘 수 있어요."
-  },
-  {
-   "date": "2026-12-07",
-   "type": "bad",
-   "title": "한국 증시에서 삼성전자·SK하이닉스가 AI 성장 걱정에 이틀째 내렸어요",
-   "impact": "AI 투자가 둔해질까 하는 걱정에 반도체 대형주가 약했어요. 반도체 비중이 큰 한국 증시도 영향을 받아요.",
-   "source": "산경투데이",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0waWxNXzl3cmllQzhETE1HY1RTVTZOYUNLSGNRUk9XV0hMUVZ0X0R5aFMxTE1HZGl2d2tObUpscTZlNW54RG11Y1hpcTlseGs4aUhCZmk4dnZEMldYRzB2ZU5XYlZpOEZ6MFBwZVViNGnSAXRBVV95cUxQakN3QmxwU2NpQkM5a0FieXo5UTNfQThxQ2FubEdMc0VlMERxQmhtRjZfdjhHd29GeXpETFV6TzdFY0ItRzdFbGpkWndiTG11bGxtV0pzejUxelNWZkhEYlo0VlUxVDFmQTZDU3EySWJjSTQwZA?oc=5",
-   "terms": [
-    "semiconductor",
-    "kospi_kosdaq"
-   ],
-   "learn": "코스피는 한국 대형 회사들의 지수예요. 삼성전자 같은 큰 회사가 흔들리면 지수도 같이 움직여요."
-  },
-  {
-   "date": "2026-12-05",
-   "type": "bad",
-   "title": "엔비디아의 분기보고서 제출 지연 소식에 미국 증시가 크게 내렸어요",
-   "impact": "엔비디아가 회계 보고 체계에 문제가 있다며 분기보고서 제출을 미루겠다고 알렸어요. 오픈AI 매출 둔화 걱정까지 겹쳐 AI 관련 주식이 함께 팔리면서 나스닥이 크게 내렸어요.",
-   "source": "서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xNWYycTdZVEZBeGVLMXA1alM4VjRmZ3dFUWVKdGx4S1R3Rlc5dW1MVktJRjV5UC02UEFEYjhTWTk0clBKS0h5ZHNfS2ZwVnBZRGRxeEtUaTZ1cHFWZTV1bHczN1o?oc=5",
-   "terms": [
-    "disclosure",
-    "stock_index"
-   ],
-   "learn": "공시는 회사가 투자자에게 중요한 사실을 알리는 일이에요. 제때 못 내면 회사 숫자를 믿어도 될지 불안해져서 시장이 크게 흔들려요."
   }
  ],
  "companies": {
@@ -111,6 +111,31 @@
   ],
   "NVDA": [
    {
+    "date": "2026-12-08",
+    "type": "watch",
+    "title": "엔비디아 주주들이 젠슨 황과 이사회를 제소했다고 해요",
+    "impact": "주주들이 경영진의 결정에 책임을 묻고 있어요. 소송 결과는 아직 몰라서 지켜봐야 해요.",
+    "source": "AI타임스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRb2xEUXdFOTIxcmRYUm9ObGNxajl0Wl9FenY4Z1F4c21uVGRqWi1Cemx3NGQxdTkxdXJMVFJUVElRcVIyRl92dXY0RXJ6V1lzSWtlTlZiWXhXVTZtQVJRd2ZWOXA5LWJHQWc?oc=5",
+    "terms": [
+     "key_person_risk"
+    ],
+    "learn": "핵심 인물 리스크는 한 사람에게 회사가 크게 기대는 위험이에요."
+   },
+   {
+    "date": "2026-12-08",
+    "type": "bad",
+    "title": "엔비디아가 분기보고서 제출을 미루면서 추가 지연 가능성이 거론돼요",
+    "impact": "회사 조사 때문에 보고서 제출이 늦어지고 있어요. 숫자를 확인하기 전까지 불확실성이 남아 있다는 뜻이에요.",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrT1c3QkNZbnlHMVFVNHBHSTBUamNzXzZfUVNodXhuVzBCaGJIaWdwdThzelBuejFXUVVHUkYyTzhkSFJjRFI4eUFPeU9NWDlMeXM4TGUzYXd3QkJHZVhPYWl0NGxKSWlS0gFuQVVfeXFMTmxQb2NvdU9RSXBEWGdZRklmQWlpVUQ0WllnQnltR2ZuWWJwWS01UjRUZGdMZXZoYnBLMjdIYlJPeGZYWjZLcVQ4RDY5NlQ4ZzBZRDFsQVY3N1JLV0xwSGk0c3ozWUdtM29PV0hPWlE?oc=5",
+    "terms": [
+     "disclosure",
+     "annual_report"
+    ],
+    "learn": "분기보고서는 회사가 정해진 때 내는 성적표예요. 늦어지면 투자자가 확인할 정보가 줄어 걱정이 커져요."
+   },
+   {
     "date": "2026-12-07",
     "type": "bad",
     "title": "엔비디아 공시 문제 여파로 대만 증시가 크게 내렸어요",
@@ -135,32 +160,6 @@
      "stock"
     ],
     "learn": "거래량은 주식이 거래된 양이에요. 거래량이 많다는 건 사람들이 그 종목에 관심이 크다는 신호예요."
-   },
-   {
-    "date": "2026-12-06",
-    "type": "watch",
-    "title": "미국 법무장관이 엔비디아와 젠슨 황이 범죄를 저질렀다는 증거는 없다고 말했대요",
-    "impact": "아직 조사가 끝난 건 아니에요. 다만 큰 법적 문제로 번지지는 않을 수 있다는 말이라 시장이 지켜보고 있어요.",
-    "source": "연합인포맥스",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03QnZpc0FabW1HRndxZ3VlMlhoNnhLd2RrRnZ4bDFBSTU0YVVwZ21UWWM0MlJrbEJueTlYTEswWk1IMGpNVmltdEMzRnY2aHJnR3lOMkVPQVU5TVVYc210U0ZpZlZOWEc3OHhyeVRCcTA?oc=5",
-    "terms": [
-     "disclosure",
-     "key_person_risk"
-    ],
-    "learn": "공시는 회사가 투자자에게 중요한 사실을 알리는 일이에요. 보고서 제출이 늦어진 일과 조사 소식을 함께 보면 흐름이 보여요."
-   },
-   {
-    "date": "2026-12-05",
-    "type": "bad",
-    "title": "엔비디아가 CEO 조사 때문에 분기보고서 제출을 미루고 기존 공시도 다시 살펴본대요",
-    "impact": "보고서를 늦게 내면 회사 숫자를 믿을 수 있는지 걱정이 생겨요. 조사 결과가 나올 때까지 불확실성이 이어질 수 있어요.",
-    "source": "연합인포맥스",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxS1VTVHBvdHd1aGZFcnlfU1gzUVpGS05Gb3Uxb1BHcWRHc01GWnUxTFIxNEZXOXRURl8yaDBjNmNhYTdGYXJnamkwWmMyRk5DcG9wOVN4UGZjMzF4emJZejFLZ01KTW5pLVpzRDR3ZEQ?oc=5",
-    "terms": [
-     "disclosure",
-     "key_person_risk"
-    ],
-    "learn": "공시는 회사가 투자자에게 숫자를 알리는 공식 보고서예요. 이게 늦어지면 투자자가 정확한 정보를 얻기 어려워요."
    }
   ],
   "MSFT": [
@@ -269,6 +268,19 @@
   ],
   "AMZN": [
    {
+    "date": "2026-12-08",
+    "type": "good",
+    "title": "아모레퍼시픽이 미국 아마존 블랙프라이데이 행사에서 역대 최대 매출을 냈어요",
+    "impact": "아마존에서 한국 화장품이 잘 팔렸다는 뜻이에요. 아마존 장터에 물건을 파는 회사가 많아지면 아마존 사업에도 도움이 돼요.",
+    "source": "비즈트리뷴",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tVmtQSXJVMXhRdHpFSVN1anpkcXh0cVM2ekJXZEFuWDN2dmprNEhWdXZEUzl3TXRkX0lPeGZ2N1VFaUJ1dWtwYTJycDZpVHQ5Y2dkYTE2N1pvdTFxVE5DemQyMGxNbFA3akt6UkNMNEk?oc=5",
+    "terms": [
+     "ecommerce",
+     "revenue"
+    ],
+    "learn": "이커머스는 인터넷으로 물건을 사고파는 사업이에요. 장터에 판매자가 많을수록 아마존이 커져요."
+   },
+   {
     "date": "2026-12-06",
     "type": "good",
     "title": "한국 화장품(K-뷰티)이 아마존에서 잘 팔리고 있대요",
@@ -305,22 +317,22 @@
      "net_debt"
     ],
     "learn": "전환사채는 나중에 주식으로 바꿀 수 있는 빚이에요. 빚이 늘면 이자 부담도 함께 늘어요."
-   },
-   {
-    "date": "2026-11-30",
-    "type": "watch",
-    "title": "아마존이 자체 AI 칩을 외부에 판매할 준비를 하고 있어요",
-    "impact": "자기 칩을 다른 회사에도 팔면 클라우드 말고 새 수입원이 생길 수 있어요. 다만 아직 준비 단계예요.",
-    "source": "이코노미블록",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9malBmbUVHQXA3US1LTkhUYVVwT1ZqM3BTRWVtalFVcGc0VU1HOXhXRy1IODJzSFZyZjlaUWxiaWhpaE5oNWRkak40ZUQ?oc=5",
-    "terms": [
-     "asic",
-     "cloud"
-    ],
-    "learn": "ASIC은 특정 일을 잘하게 만든 맞춤 칩이에요. 아마존은 이걸 직접 만들어 쓰고 있어요."
    }
   ],
   "SPCX": [
+   {
+    "date": "2026-12-08",
+    "type": "watch",
+    "title": "스페이스X, 테슬라와의 합병 논의 중단… AI 투자 자금 마련이 과제로 떠올랐어요",
+    "impact": "합병이 무산되면서 스페이스X는 AI 투자에 쓸 돈을 다른 방법으로 구해야 할 수 있어요.",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VazA2V0tsTzlPZHBkNk9VczZXOUFfeGVSbkZ6OURRVzFNMzcxNlJob1N5Sjd4YW1VbkRoNnBBY2V5Tkl1aF9TX2hlZ0NLWlB3aF9wMUJJbl8tWjZ0ZmfSAWNBVV95cUxNX1o0NmVuU3hnZldERm45WGpHWjNCa0RJc0J4aUhwZFJXOEJxQUY2VERINUlodlJvOUpPVlhZQW1BNXVkaVFkeGJmQm5HU05Jano4bXBmMmhTbFB6Sm9vVFZIS0E?oc=5",
+    "terms": [
+     "merger",
+     "capex"
+    ],
+    "learn": "설비투자는 미래를 위해 쓰는 큰 돈이에요. 큰 투자를 하려면 돈을 어디서 구하는지가 중요해요."
+   },
    {
     "date": "2026-12-07",
     "type": "watch",
@@ -359,19 +371,6 @@
      "mna"
     ],
     "learn": "합병은 회사 둘이 하나가 되는 거예요. 주주가 받는 주식 비율이 어떻게 정해지는지가 핵심이에요."
-   },
-   {
-    "date": "2026-12-04",
-    "type": "watch",
-    "title": "스페이스X·앤트로픽 등의 락업이 풀려 시장이 어떻게 받아들일지 주목받아요",
-    "impact": "락업이 풀리면 기존 주주가 주식을 팔 수 있게 돼서 시장에 나오는 주식 수가 늘 수 있어요. 실제로 얼마나 팔릴지는 몰라요.",
-    "source": "CME Group",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbXFDa2pDNmJYdnR6ZGg3Qy1uMW84bGJkdXJRWjNGWjhBanQ3UEMwanRiS252bDRhSENQXzB4R3RKeWhpNGcwdUphbzlrSGY4UUhhcmFiYllJNm1HdERlMEc3UE5FTHllNWxzWlpMdVEyMXFnQWdVSmlSdEJ3N1E4Q2pRbFZLS28?oc=5",
-    "terms": [
-     "lockup",
-     "ipo"
-    ],
-    "learn": "락업은 상장 직후 일정 기간 큰 주주가 주식을 팔지 못하게 묶는 약속이에요."
    }
   ],
   "META": [
@@ -427,6 +426,19 @@
   ],
   "AVGO": [
    {
+    "date": "2026-12-08",
+    "type": "watch",
+    "title": "브로드컴이 9일 실적을 발표해요. AI 투자 분위기를 가늠할 행사로 꼽혀요",
+    "impact": "실적이 좋으면 AI 반도체 수요가 이어진다는 신호로, 나쁘면 걱정이 커질 수 있어요. 결과는 아직 몰라요.",
+    "source": "한국정경신문",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKaDdOWnVvN1NYUU1PMHVfMjlFS1lad3B2OTBOTzFkUkI3Ni13VHRCQ3VMeW5leUhBZTZtTmJxdHFVNlkxdGdzSTdCakc4QjYxaGc?oc=5",
+    "terms": [
+     "earnings_surprise",
+     "consensus"
+    ],
+    "learn": "컨센서스는 증권사 예상 평균이에요. 실제 실적이 예상보다 좋은지 나쁜지가 중요해요."
+   },
+   {
     "date": "2026-12-09",
     "type": "watch",
     "title": "12월 9일 4분기·연간 실적 발표",
@@ -459,22 +471,22 @@
      "gpu"
     ],
     "learn": "GPU는 범용 AI 칩, ASIC은 맞춤 칩이에요. 브로드컴은 맞춤 칩을 만들어 줘요."
-   },
-   {
-    "date": "2026-11-25",
-    "type": "bad",
-    "title": "미국 반도체주가 크게 내리며 브로드컴도 함께 흔들렸어요",
-    "impact": "같은 업종 회사들은 한 덩어리처럼 움직일 때가 많아요. AI 투자 속도에 대한 걱정이 영향을 줬어요.",
-    "source": "초이스경제",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PcUhNSzVWQTdpYzdRb3ppSXJib3FvcVFwVWxwZnVDSGFoZHdRcEdyX0hsU3gtazdBaTVjcWVJVGNuTmxCcHZlS0M0N2hsLU43UTVxWWNJeHVnemlKZFBzWmdyclp4REhIcFo1bEd4dm5oV1XSAXNBVV95cUxOT3FITUs1VkE3aWM3UW96aUlyYm9xb3FRcFVscGZ1Q0hhaGR3UXBHcl9IbFN4LWs3QWk1Y3FlSVRjbk5sQnB2ZUtDNDdobC1ON1E1cVljSXh1Z3ppSmRQc1pncnJaeERISHBaNWxHeHZuaFdV?oc=5",
-    "terms": [
-     "semiconductor",
-     "stock_index"
-    ],
-    "learn": "반도체 지수가 크게 빠지면 업종 안 회사들이 함께 내리는 경우가 많아요."
    }
   ],
   "TSLA": [
+   {
+    "date": "2026-12-08",
+    "type": "bad",
+    "title": "테슬라와 스페이스X의 합병 논의가 주식 교환 비율 이견으로 중단됐어요",
+    "impact": "두 회사를 합치려던 계획이 멈췄어요. 합병으로 생길 변화를 기대하던 흐름은 사라졌고, 각 회사는 따로 가요.",
+    "source": "서울이코노미뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTXdsekJnREtQeEpia3BhRjhpcy15YTNrLWk0dV9KeVgxLXpaODZ5U3kxN3FrSjRmR0NZb28tQnFaVTdwY2RUejNwSXdzYnYzTkxDR2FTTFU1ZlZtdUF2b0NCQzJoYXhkcnhkVGd3?oc=5",
+    "terms": [
+     "merger",
+     "mna"
+    ],
+    "learn": "합병은 두 회사를 하나로 합치는 거예요. 주식을 맞바꿀 때 비율에 합의하지 못하면 무산될 수 있어요."
+   },
    {
     "date": "2026-12-05",
     "type": "watch",
@@ -513,22 +525,22 @@
      "ev"
     ],
     "learn": "전년 대비 증가는 작년 같은 달과 비교한 거예요. 계절 영향을 빼고 흐름을 볼 수 있어요."
-   },
-   {
-    "date": "2026-12-02",
-    "type": "watch",
-    "title": "테슬라와 스페이스X 합병설이 초대형 거래로 떠올랐어요",
-    "impact": "합병이 되면 주식 교환 비율이 가장 큰 쟁점이에요. 테슬라 주주에게 어떤 영향이 갈지 아직 확정되지 않았어요.",
-    "source": "kmjournal",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11bTVVUnhJMXpQLTJZMlE4ZmI0cEZaem5HN0VRQ0FsaVBEOXhpeGthZkhFai1ZYjd6a3ZvalNqLXFzNzFNRnY3R1Z3REg0OWYxQU1ybzJKN0FmZGxHQUNzU0pxM2w1c0Jvc1B3?oc=5",
-    "terms": [
-     "merger",
-     "dilution"
-    ],
-    "learn": "합병하면 주식 교환 비율에 따라 기존 주주 몫이 달라져요. 아직 확정된 게 없어요."
    }
   ],
   "LLY": [
+   {
+    "date": "2026-12-07",
+    "type": "good",
+    "title": "일라이 릴리가 차세대 비만약 3상 결과를 공개했어요",
+    "impact": "비만약은 릴리의 큰 사업이에요. 새 약의 임상 결과가 좋게 나왔다는 내용이지만, 허가와 판매는 아직 남았어요.",
+    "source": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LaUtZOVRqZHNSYTVEekZXdXQ3MUdEY3hSN3pxZ0ttQktlOTdTNmVkbHVGMXB1UFN1S0V2TjZDVVdZcXI1RnoxbE1FR3pSekRoSUU3NEhoN0JfbGY1NFNROE1aQ3IyN1VuYzRxcTRsNTnSAXRBVV95cUxQU29pLVIyUG5lN1NfSk5BRkJZb2VobTZ4Tk5mOTJYZ0NZNE5pUFJISXFoZi0xOUFEQ3FyTVpOWWE1Tkk0ZjhxcTJVN1U4WTdZVTJCbVRMbk1SZllvVnlqbG1YUVJNeXk1NzlWblJfT01GSXFJaw?oc=5",
+    "terms": [
+     "glp1",
+     "pipeline"
+    ],
+    "learn": "파이프라인은 개발 중인 신약 목록이에요. 3상은 마지막 큰 시험 단계예요."
+   },
    {
     "date": "2026-12-05",
     "type": "watch",
@@ -567,19 +579,6 @@
      "glp1"
     ],
     "learn": "파이프라인은 개발 중인 약 목록이에요. 다양할수록 한 약이 부진해도 버틸 힘이 생겨요."
-   },
-   {
-    "date": "2026-11-25",
-    "type": "watch",
-    "title": "한국 식약처가 위고비·마운자로 등 의약품 특허 정보를 공개했어요",
-    "impact": "특허가 언제 끝나는지 알 수 있게 됐어요. 복제약이 나올 시기를 가늠하는 자료가 돼요.",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BYlVQY0w3MlRTdFgxWThsZU1fM1VsMnNQRkhld0ZYclNnbDJNZ1M2eDEybFpIRzBfVE5YYkRTWi1lNTdaeHgxZ3FnTG13UmZnaDhCdTB0RV9aVVNYX2lPQtIBYEFVX3lxTE1BYlVQY0w3MlRTdFgxWThsZU1fM1VsMnNQRkhld0ZYclNnbDJNZ1M2eDEybFpIRzBfVE5YYkRTWi1lNTdaeHgxZ3FnTG13UmZnaDhCdTB0RV9aVVNYX2lPQg?oc=5",
-    "terms": [
-     "glp1",
-     "patent"
-    ],
-    "learn": "GLP-1은 살 빼는 약에 쓰이는 성분이에요. 특허가 끝나면 비슷한 약이 나올 수 있어요."
    }
   ],
   "BRK.B": [
@@ -689,6 +688,19 @@
   ],
   "JPM": [
    {
+    "date": "2026-12-08",
+    "type": "good",
+    "title": "JP모건이 올해 세계 M&A 시장이 2021년 이후 가장 컸다고 밝혔어요",
+    "impact": "기업 인수합병이 늘면 투자은행은 자문 수수료를 더 벌어요. JP모건 같은 투자은행에 도움이 되는 소식이에요.",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04ekRSbzlIejFpNzkwbFBjMU9zVzdiWmhLeTZoVU4zTDE3ek9fc2N3VElfU2pwcjBUZm5wd0FidHFEZ3pJZW1VcjRNdXlySlJjbnc?oc=5",
+    "terms": [
+     "investment_bank",
+     "mna"
+    ],
+    "learn": "투자은행은 기업의 인수합병과 주식 발행을 도와주고 수수료를 받아요."
+   },
+   {
     "date": "2026-11-27",
     "type": "watch",
     "title": "JP모건이 비트코인 관련 사업에 큰 돈을 쓸 거라는 추정이 나왔어요",
@@ -725,21 +737,22 @@
      "cybersecurity"
     ],
     "learn": "결제 회사는 믿음이 생명이에요. 보안 사고가 나면 고객이 불안해할 수 있어요."
-   },
-   {
-    "date": "2026-11-17",
-    "type": "watch",
-    "title": "JP모건이 차기 최고재무책임자(CFO)로 브레게 드 베스트를 선임했어요",
-    "impact": "CFO는 회사의 돈 관리를 이끄는 자리예요. 큰 방향이 바뀐다는 뜻은 아니지만 경영진 교체 소식이에요.",
-    "source": "Investing.com 한국어",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ocjFuRGhCNlkzRGFINkxxZ19nMzlscFdkQlFURnFCbTNBSWRwRnBUZlRMRTFEZmE4cU1NNHB5ZlhCcEhNMjB6NzluLWpCMi04d1VUajIyZ0x4eFQ5bERFakFrWU9Cd240M1EtdE5ydG0?oc=5",
-    "terms": [
-     "key_person_risk"
-    ],
-    "learn": "경영진이 바뀌면 회사 운영 방식이 달라질 수 있어요. 사람에 기대는 정도를 함께 봐요."
    }
   ],
   "AMD": [
+   {
+    "date": "2026-12-07",
+    "type": "watch",
+    "title": "AMD의 중국 매출 비중이 커 미국 수출 규제 영향을 받을 수 있다는 분석이 나왔어요",
+    "impact": "월가는 AMD가 엔비디아와는 다르다고 선을 그었지만, 규제가 강해지면 중국 판매가 줄 수 있어요.",
+    "source": "https://www.the-today.com/",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LeHBqQ01LeFJIUWFYZHMwMkdXLTAzMk1MT0tTdWpJYUxXdHdQXzQzM0ZYbG8tM2I2Mm11cnZNZ3dLaVlwa3ZvckJxbWFlSk1CTVZJdldRWmtKNFgxQjRmcnIyUWRYN3hWaVhB?oc=5",
+    "terms": [
+     "export_control",
+     "revenue"
+    ],
+    "learn": "수출 통제는 나라가 특정 기술 제품을 못 팔게 막는 거예요. 중국 매출이 클수록 영향도 커요."
+   },
    {
     "date": "2026-12-07",
     "type": "watch",
@@ -778,19 +791,6 @@
      "gpu"
     ],
     "learn": "가이던스는 회사 스스로 내놓는 전망이에요. 실제 결과와 달라질 수 있어서 비교해 봐야 해요."
-   },
-   {
-    "date": "2026-12-02",
-    "type": "good",
-    "title": "웨이모가 로보택시 연산에 AMD 칩을 쓰는 다년 계약을 맺었어요",
-    "impact": "자율주행 분야에서 AMD 칩 고객이 늘어요. 긴 계약이라 꾸준한 주문을 기대할 수 있어요.",
-    "source": "AI 매터스",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tUjEwUUhJN2RDRVhma3ZqYW9lMzhZNFY1S01IN3RwQ3MzLS1TenBrNDlTUEF4b1BUdHp3b2lLVS14ZGRqODhTMU5iTi1qUHQwdHZTQQ?oc=5",
-    "terms": [
-     "gpu",
-     "backlog"
-    ],
-    "learn": "여러 해에 걸친 계약은 앞으로의 매출을 어느 정도 믿을 수 있게 해 줘요."
    }
   ],
   "MU": [
