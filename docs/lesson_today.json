@@ -1,60 +1,61 @@
 {
- "id": "ai-2026-12-09",
- "title": "'주가 누르기 방지법', 무슨 법일까요",
+ "id": "ai-2026-12-10",
+ "title": "마이크론의 자사주 매입 족쇄가 풀렸어요",
  "terms": [
-  "pbr",
-  "holding_company"
+  "buyback",
+  "eps",
+  "semiconductor"
  ],
  "cards": [
-  "상속·증여세를 매길 때 상장주식은 평가 기준일 앞뒤 두 달의 평균 주가로 값을 정해 왔어요.",
-  "그래서 주가가 낮을수록 세금도 줄어드는 구조라, 일부러 주가를 낮게 둔다는 비판이 있었어요.",
-  "새 법은 PBR이 0.8배 밑인 회사를 '주가 누르기'가 의심되는 회사로 봐요. PBR은 주가를 순자산과 견준 값이에요.",
-  "문제없다고 입증하지 못하면 주가 대신 순자산과 이익으로 값을 매겨요. 2028년 1월 1일 이후 상속·증여분부터예요.",
-  "다음에 비슷한 뉴스를 보면 시행 시기와 예외 조건을 확인해요. 시장의 기대와 실제 효과는 달라질 수 있어요."
+  "미국 반도체 기업 마이크론이 자기 주식을 사들이지 못하게 한 제한이 12월 9일 끝났어요.",
+  "미국 반도체법 지원금(약 62억 달러) 계약에 붙은 제한이었어요. 제한이 끝나 매입을 시작할 수 있어요.",
+  "자사주 매입은 회사가 자기 주식을 사는 일이에요. 주식 수가 줄면 1주가 번 돈, 곧 EPS가 커질 수 있어요.",
+  "회사 이사회는 10월에 매입 한도를 350억 달러 넘게 늘렸어요. 다만 실제 매입은 시장 상황과 회사 결정에 달려 있어요.",
+  "다음에 비슷한 뉴스를 보면 한도와 실제 매입은 다르다는 점, 그리고 매입 돈의 출처를 함께 봐요."
  ],
  "quiz": [
   {
-   "q": "새 법에서 '주가 누르기'가 의심되는 회사의 기준은?",
+   "q": "마이크론의 자사주 매입 제한은 무엇과 관련이 있었나요?",
    "options": [
-    "PBR 0.8배 미만",
-    "PER 0.8배 미만",
-    "시가총액 1위",
-    "배당이 없는 회사"
+    "미국 반도체법 지원금 계약",
+    "한국 거래소의 거래 정지",
+    "회사의 배당 정책",
+    "환율 변동"
    ],
    "answer": 0,
-   "explain": "PBR이 0.8배보다 낮은 상장사를 일단 의심 대상으로 봐요."
+   "explain": "반도체법 지원금 계약에 붙은 제한이 12월 9일에 끝났어요."
   },
   {
-   "q": "새 법은 언제부터 상속·증여되는 주식에 적용되나요?",
+   "q": "순이익이 그대로여도 자사주 매입으로 주식 수가 줄면 EPS는 어떻게 될 수 있나요?",
    "options": [
-    "2026년 12월 9일부터",
-    "2027년 1월 1일부터",
-    "2028년 1월 1일 이후 상속·증여분부터",
-    "2030년 이후"
+    "작아질 수 있어요",
+    "커질 수 있어요",
+    "항상 0이 돼요",
+    "주식 수와 상관없어요"
+   ],
+   "answer": 1,
+   "explain": "EPS는 순이익을 주식 수로 나눈 값이라, 주식 수가 줄면 몫이 커질 수 있어요."
+  },
+  {
+   "q": "'매입 한도가 늘었다'는 뉴스에서 꼭 기억할 점은?",
+   "options": [
+    "한도만큼 반드시 바로 사요",
+    "한도가 곧 실제 매입액이에요",
+    "한도는 쓸 수 있는 최대치이고 실제 매입은 회사가 정해요",
+    "한도가 늘면 배당이 사라져요"
    ],
    "answer": 2,
-   "explain": "시행은 2028년 1월 1일 이후 상속·증여분부터예요."
-  },
-  {
-   "q": "지금까지 상속·증여세를 매길 때 상장주식의 값은 어떻게 정했나요?",
-   "options": [
-    "회사가 직접 정한 가격",
-    "작년 매출액",
-    "직원 수",
-    "평가 기준일 앞뒤 두 달의 평균 주가"
-   ],
-   "answer": 3,
-   "explain": "앞뒤 각 2개월, 모두 4개월의 평균 주가를 기준으로 삼아 왔어요."
+   "explain": "한도는 쓸 수 있는 최대치일 뿐이고, 실제 매입은 시장 상황과 회사의 결정에 달려 있어요."
   }
  ],
  "stage": 3,
- "date": "2026-12-09",
- "news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YUHNBX1BKWHU4NzhyQU94eFljWXVsZ3RkZV9CUnljdHZyMEVUdVRIMU03Qy1mMDIzcVc0X0VINVR1RktBWFVfRUJFNmJudmt2WUE?oc=5",
+ "date": "2026-12-10",
+ "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdExKUW1oZjlBTkRudThwTnZEQWJaVmg5Wm1FM3pFd3p4SU9CRWZwYmp4dUVYUllxVlhQdXF1V2JpWU54dGtHc1NhTnNDX1VfeEFhN1psZVJCMm5rS0JrSk9Kclp3NnM?oc=5",
  "verified": true,
  "sources": [
-  "https://www.news1.kr/politics/assembly/6374045",
-  "https://www.hankyung.com/article/2026113099291",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=749849",
-  "https://www.dt.co.kr/article/12098836"
+  "https://www.investing.com/news/stock-market-news/micron-jumps-10-as-35-billion-buyback-authorization-becomes-available-5077113",
+  "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html",
+  "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000037/a202610karscopy.pdf",
+  "https://kr.investing.com/news/stock-market-news/article-2204998"
  ]
 }
