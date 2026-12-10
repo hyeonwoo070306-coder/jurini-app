@@ -1,23 +1,7 @@
 {
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "note": "경제 지표는 각 기관 공식 일정, 실적 발표일은 회사가 공식 발표한 날짜예요. 시각은 한국 시간.",
  "events": [
-  {
-   "date": "2026-11-25",
-   "kst": "2026-11-25 22:30",
-   "type": "macro",
-   "kind": "us_pce",
-   "title": "미국 PCE 물가",
-   "source": "미국 경제분석국(BEA)",
-   "url": "https://www.bea.gov/news/schedule",
-   "id": "2026-11-25:us_pce",
-   "result": {
-    "summary": "10월 PCE 물가는 한 달 전보다 0.3%, 1년 전보다 3.8% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 3.3% 올랐어요.",
-    "impact": "PCE는 미국 중앙은행이 물가를 볼 때 즐겨 쓰는 지표예요. 1년 전보다 3.8% 오른 건 아직 물가 오름세가 높다는 뜻이라, 금리를 정할 때 참고돼요.",
-    "source": "미국 경제분석국(BEA)",
-    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
-   }
-  },
   {
    "date": "2026-11-26",
    "kst": null,
@@ -364,6 +348,16 @@
    "source": "미국 노동통계국(BLS)",
    "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
    "id": "2027-04-02:us_jobs"
+  },
+  {
+   "date": "2027-04-09",
+   "kst": null,
+   "type": "macro",
+   "kind": "bok_rate",
+   "title": "한국 기준금리 결정(금통위)",
+   "source": "한국은행",
+   "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11066075&menuNo=201265",
+   "id": "2027-04-09:bok_rate"
   }
  ]
 }
