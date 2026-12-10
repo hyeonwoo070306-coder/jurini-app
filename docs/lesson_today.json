@@ -1,61 +1,62 @@
 {
- "id": "ai-2026-12-10",
- "title": "마이크론의 자사주 매입 족쇄가 풀렸어요",
+ "id": "ai-2026-12-11",
+ "title": "연준의 점도표, 앞날을 알려 줄까요",
  "terms": [
-  "buyback",
-  "eps",
-  "semiconductor"
+  "fed_fomc",
+  "rate_hike",
+  "interest_rate",
+  "dot_plot"
  ],
  "cards": [
-  "미국 반도체 기업 마이크론이 자기 주식을 사들이지 못하게 한 제한이 12월 9일 끝났어요.",
-  "미국 반도체법 지원금(약 62억 달러) 계약에 붙은 제한이었어요. 제한이 끝나 매입을 시작할 수 있어요.",
-  "자사주 매입은 회사가 자기 주식을 사는 일이에요. 주식 수가 줄면 1주가 번 돈, 곧 EPS가 커질 수 있어요.",
-  "회사 이사회는 10월에 매입 한도를 350억 달러 넘게 늘렸어요. 다만 실제 매입은 시장 상황과 회사 결정에 달려 있어요.",
-  "다음에 비슷한 뉴스를 보면 한도와 실제 매입은 다르다는 점, 그리고 매입 돈의 출처를 함께 봐요."
+  "미국 연준이 12월 9일 기준금리를 0.25%p 올려 4.00~4.25%로 정했어요.",
+  "이날 점도표도 나왔어요. 위원들이 앞으로의 금리를 각자 예상해 점으로 찍은 표예요.",
+  "2027년 말 금리 예상 중간값은 4.6%예요. 지금보다 0.25%p씩 두 번 더 올리는 것과 비슷해요.",
+  "다만 점도표는 약속이 아니라 예상이라서, 경제 상황이 달라지면 바뀔 수 있어요.",
+  "다음에는 점도표가 지난번보다 높아졌는지 낮아졌는지 비교해 봐요."
  ],
  "quiz": [
   {
-   "q": "마이크론의 자사주 매입 제한은 무엇과 관련이 있었나요?",
+   "q": "점도표는 무엇을 보여 주나요?",
    "options": [
-    "미국 반도체법 지원금 계약",
-    "한국 거래소의 거래 정지",
-    "회사의 배당 정책",
-    "환율 변동"
+    "위원들이 예상하는 앞으로의 기준금리",
+    "회사들의 주식 거래량",
+    "나라별 환율",
+    "은행의 대출 신청 건수"
    ],
    "answer": 0,
-   "explain": "반도체법 지원금 계약에 붙은 제한이 12월 9일에 끝났어요."
+   "explain": "점도표는 위원 한 명 한 명이 예상하는 앞으로의 기준금리를 점으로 찍은 표예요."
   },
   {
-   "q": "순이익이 그대로여도 자사주 매입으로 주식 수가 줄면 EPS는 어떻게 될 수 있나요?",
+   "q": "12월 9일 연준이 정한 기준금리 목표 범위는?",
    "options": [
-    "작아질 수 있어요",
-    "커질 수 있어요",
-    "항상 0이 돼요",
-    "주식 수와 상관없어요"
+    "3.75~4.00%",
+    "4.00~4.25%",
+    "4.25~4.50%",
+    "4.50~4.75%"
    ],
    "answer": 1,
-   "explain": "EPS는 순이익을 주식 수로 나눈 값이라, 주식 수가 줄면 몫이 커질 수 있어요."
+   "explain": "연준은 0.25%p를 올려 4.00~4.25%로 정했어요."
   },
   {
-   "q": "'매입 한도가 늘었다'는 뉴스에서 꼭 기억할 점은?",
+   "q": "점도표를 읽을 때 알맞은 태도는?",
    "options": [
-    "한도만큼 반드시 바로 사요",
-    "한도가 곧 실제 매입액이에요",
-    "한도는 쓸 수 있는 최대치이고 실제 매입은 회사가 정해요",
-    "한도가 늘면 배당이 사라져요"
+    "꼭 그대로 된다는 약속으로 본다",
+    "위원 전체가 투표로 정한 금리로 본다",
+    "예상일 뿐이라 상황에 따라 바뀔 수 있다고 본다",
+    "금리 결정 날짜를 알려 주는 표로 본다"
    ],
    "answer": 2,
-   "explain": "한도는 쓸 수 있는 최대치일 뿐이고, 실제 매입은 시장 상황과 회사의 결정에 달려 있어요."
+   "explain": "점도표는 약속이 아니라 예상이고, 결정 시점도 알려 주지 않아요."
   }
  ],
  "stage": 3,
- "date": "2026-12-10",
- "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdExKUW1oZjlBTkRudThwTnZEQWJaVmg5Wm1FM3pFd3p4SU9CRWZwYmp4dUVYUllxVlhQdXF1V2JpWU54dGtHc1NhTnNDX1VfeEFhN1psZVJCMm5rS0JrSk9Kclp3NnM?oc=5",
+ "date": "2026-12-11",
+ "news_url": "https://www.blockmedia.co.kr/archives/1177169",
  "verified": true,
  "sources": [
-  "https://www.investing.com/news/stock-market-news/micron-jumps-10-as-35-billion-buyback-authorization-becomes-available-5077113",
-  "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html",
-  "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000037/a202610karscopy.pdf",
-  "https://kr.investing.com/news/stock-market-news/article-2204998"
+  "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+  "https://www.fidelity.com/learning-center/trading-investing/federal-reserve-dot-plot",
+  "https://m.news.nate.com/view/20261210n00896",
+  "https://www.blockmedia.co.kr/archives/1177169"
  ]
 }

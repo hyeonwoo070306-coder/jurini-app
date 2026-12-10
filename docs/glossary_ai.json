@@ -104,6 +104,19 @@
     "https://www.etoday.co.kr/news/view/2657740",
     "https://hankyung.com/article/2026120748961"
    ]
+  },
+  {
+   "id": "dot_plot",
+   "term": "점도표",
+   "definition": "연준 위원들이 앞으로 기준금리가 어디쯤일지 각자 예상해 점으로 찍은 표예요. 해마다 네 번 나와요.",
+   "example": "점이 지난번보다 위쪽에 모이면, 위원들이 금리를 더 높게 본다는 뜻이에요.",
+   "why": "앞으로 금리가 어디로 갈지 가늠하는 단서라서 시장이 크게 주목해요. 다만 약속이 아니라 예상이에요.",
+   "category": "금리·물가·경기 (시장 흐름)",
+   "verified": true,
+   "sources": [
+    "https://www.fidelity.com/learning-center/trading-investing/federal-reserve-dot-plot",
+    "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+   ]
   }
  ]
 }

@@ -1464,6 +1464,68 @@
     "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000037/a202610karscopy.pdf",
     "https://kr.investing.com/news/stock-market-news/article-2204998"
    ]
+  },
+  {
+   "id": "ai-2026-12-11",
+   "title": "연준의 점도표, 앞날을 알려 줄까요",
+   "terms": [
+    "fed_fomc",
+    "rate_hike",
+    "interest_rate",
+    "dot_plot"
+   ],
+   "cards": [
+    "미국 연준이 12월 9일 기준금리를 0.25%p 올려 4.00~4.25%로 정했어요.",
+    "이날 점도표도 나왔어요. 위원들이 앞으로의 금리를 각자 예상해 점으로 찍은 표예요.",
+    "2027년 말 금리 예상 중간값은 4.6%예요. 지금보다 0.25%p씩 두 번 더 올리는 것과 비슷해요.",
+    "다만 점도표는 약속이 아니라 예상이라서, 경제 상황이 달라지면 바뀔 수 있어요.",
+    "다음에는 점도표가 지난번보다 높아졌는지 낮아졌는지 비교해 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "점도표는 무엇을 보여 주나요?",
+     "options": [
+      "위원들이 예상하는 앞으로의 기준금리",
+      "회사들의 주식 거래량",
+      "나라별 환율",
+      "은행의 대출 신청 건수"
+     ],
+     "answer": 0,
+     "explain": "점도표는 위원 한 명 한 명이 예상하는 앞으로의 기준금리를 점으로 찍은 표예요."
+    },
+    {
+     "q": "12월 9일 연준이 정한 기준금리 목표 범위는?",
+     "options": [
+      "3.75~4.00%",
+      "4.00~4.25%",
+      "4.25~4.50%",
+      "4.50~4.75%"
+     ],
+     "answer": 1,
+     "explain": "연준은 0.25%p를 올려 4.00~4.25%로 정했어요."
+    },
+    {
+     "q": "점도표를 읽을 때 알맞은 태도는?",
+     "options": [
+      "꼭 그대로 된다는 약속으로 본다",
+      "위원 전체가 투표로 정한 금리로 본다",
+      "예상일 뿐이라 상황에 따라 바뀔 수 있다고 본다",
+      "금리 결정 날짜를 알려 주는 표로 본다"
+     ],
+     "answer": 2,
+     "explain": "점도표는 약속이 아니라 예상이고, 결정 시점도 알려 주지 않아요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-11",
+   "news_url": "https://www.blockmedia.co.kr/archives/1177169",
+   "verified": true,
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "https://www.fidelity.com/learning-center/trading-investing/federal-reserve-dot-plot",
+    "https://m.news.nate.com/view/20261210n00896",
+    "https://www.blockmedia.co.kr/archives/1177169"
+   ]
   }
  ]
 }
