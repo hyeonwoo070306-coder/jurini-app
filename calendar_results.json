@@ -47,5 +47,24 @@
   "impact": "새 일자리가 더 늘지 않고 멈춘 모습이에요. 일자리가 약해지면 경기가 식는다는 신호로 보고, 중앙은행이 금리를 정할 때 참고하는 자료예요.",
   "source": "미국 노동통계국(BLS)",
   "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+ },
+ "2026-12-10:fomc": {
+  "summary": "연준이 기준금리를 0.25%p 올려 연 4.00~4.25%로 정했어요. 위원 12명 모두 찬성했어요.",
+  "impact": "기준금리가 오르면 대출 이자 부담이 커지고 예금 이자는 늘 수 있어요. 연준은 물가가 아직 높다고 보고, 물가를 목표(2%)로 되돌리려고 올렸다고 밝혔어요.",
+  "source": "연준(Federal Reserve)",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "vs": "hike"
+ },
+ "2026-12-10:us_cpi": {
+  "summary": "11월 미국 소비자물가는 한 달 전보다 0.1% 내렸고, 1년 전보다 3.7% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 2.9% 올랐어요.",
+  "impact": "한 달 전보다는 휘발유값이 내려 물가가 조금 내렸지만, 1년 전과 비교하면 아직 많이 오른 상태예요. 중앙은행이 금리를 정할 때 참고하는 중요한 자료예요.",
+  "source": "미국 노동통계국(BLS)",
+  "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+ },
+ "2026-12-10:AVGO": {
+  "summary": "브로드컴 4분기 매출 354억 달러로 작년 같은 분기보다 97% 늘었어요. 다음 분기 매출 전망은 약 387억 달러예요.",
+  "impact": "AI 반도체와 네트워크 장비를 파는 회사의 매출이 작년의 거의 두 배로 늘었어요. 회사는 배당금도 11% 올렸고, 다음 분기도 크게 늘 것으로 내다봤어요.",
+  "source": "Broadcom IR",
+  "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
  }
 }
