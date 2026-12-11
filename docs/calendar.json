@@ -1,24 +1,7 @@
 {
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "note": "경제 지표는 각 기관 공식 일정, 실적 발표일은 회사가 공식 발표한 날짜예요. 시각은 한국 시간.",
  "events": [
-  {
-   "date": "2026-11-26",
-   "kst": null,
-   "type": "macro",
-   "kind": "bok_rate",
-   "title": "한국 기준금리 결정(금통위)",
-   "source": "한국은행",
-   "url": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A",
-   "id": "2026-11-26:bok_rate",
-   "result": {
-    "summary": "한국은행이 기준금리를 연 3.00%에서 3.25%로 0.25%p 올렸어요. 금통위원 7명 중 5명이 찬성했어요.",
-    "impact": "기준금리가 오르면 대출 이자 부담이 커지고 예금 이자는 늘 수 있어요. 한국은행은 성장세가 강해지고 물가가 한동안 목표보다 높을 걸로 봤어요.",
-    "source": "한국은행",
-    "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y",
-    "vs": "hike"
-   }
-  },
   {
    "date": "2026-12-02",
    "kst": "2026-12-02 08:00",
