@@ -95,7 +95,13 @@
    "title": "코스트코 실적 발표",
    "source": "Costco IR",
    "url": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx",
-   "id": "2026-12-11:COST"
+   "id": "2026-12-11:COST",
+   "result": {
+    "summary": "코스트코 1분기(12주) 매출 743.6억 달러로 작년 같은 분기보다 12.7% 늘고, 순이익은 25.1억 달러(작년 20.0억)였어요.",
+    "impact": "회원제 대형마트의 매출과 이익이 작년보다 늘었어요. 순이익에는 관세 환급금 효과(주당 0.26달러)가 한 번 들어가 있어서, 평소 실력과는 조금 다를 수 있어요.",
+    "source": "Costco IR",
+    "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+   }
   },
   {
    "date": "2026-12-15",

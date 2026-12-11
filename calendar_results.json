@@ -1,70 +1,76 @@
 {
- "2026-11-17:HD": {
-  "summary": "홈디포 3분기 매출 434억 달러로 작년 같은 분기보다 4.9% 늘고, 순이익은 주당 3.72달러로 늘었어요.",
-  "impact": "집 고치는 물건을 파는 회사의 매출과 이익이 작년보다 늘었어요. 다만 회사는 올해 전망을 조금 고쳤고, 같은 매장 매출 성장은 약 1.4%로 느린 편이에요.",
-  "source": "Home Depot IR",
-  "url": "https://ir.homedepot.com/news-releases/2026/11-17-2026-110221331"
- },
- "2026-11-18:NVDA": {
-  "summary": "엔비디아 3분기 매출 1158억 달러로 작년 같은 분기보다 103% 늘었고, 데이터센터 매출은 110% 늘었어요.",
-  "impact": "AI 반도체를 파는 회사의 매출이 작년의 두 배 넘게 늘었어요. 회사는 앞으로 전망에 중국 데이터센터 매출을 넣지 않았다고 밝혔어요.",
-  "source": "NVIDIA 보도자료",
-  "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
- },
- "2026-11-19:WMT": {
-  "summary": "월마트 3분기 전체 매출이 환율 영향을 뺀 기준으로 4.4% 늘어, 회사가 말한 전망(3.0~3.75%)보다 높았어요.",
-  "impact": "전 세계 매장과 온라인 판매가 회사 예상보다 잘 늘었다는 뜻이에요. 광고와 온라인 장터 사업도 크게 커졌고, 관세 환급금으로 가격 인하에 쓴 점도 밝혔어요.",
-  "source": "Walmart IR",
-  "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings"
- },
- "2026-11-19:PANW": {
-  "summary": "팔로알토 네트웍스 회계연도 1분기 매출 34.4억 달러로 작년 같은 분기보다 39% 늘고, 순이익은 4.82억 달러(작년 3.34억)였어요.",
-  "impact": "보안 소프트웨어를 파는 회사의 매출과 이익이 작년보다 늘었어요. 회사는 올해 전체 전망(가이던스)도 크게 올려 잡았다고 밝혔어요.",
-  "source": "Palo Alto Networks IR",
-  "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
- },
- "2026-11-25:us_pce": {
-  "summary": "10월 PCE 물가는 한 달 전보다 0.3%, 1년 전보다 3.8% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 3.3% 올랐어요.",
-  "impact": "PCE는 미국 중앙은행이 물가를 볼 때 즐겨 쓰는 지표예요. 1년 전보다 3.8% 오른 건 아직 물가 오름세가 높다는 뜻이라, 금리를 정할 때 참고돼요.",
-  "source": "미국 경제분석국(BEA)",
-  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
- },
- "2026-11-26:bok_rate": {
-  "summary": "한국은행이 기준금리를 연 3.00%에서 3.25%로 0.25%p 올렸어요. 금통위원 7명 중 5명이 찬성했어요.",
-  "impact": "기준금리가 오르면 대출 이자 부담이 커지고 예금 이자는 늘 수 있어요. 한국은행은 성장세가 강해지고 물가가 한동안 목표보다 높을 걸로 봤어요.",
-  "source": "한국은행",
-  "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y",
-  "vs": "hike"
- },
- "2026-12-02:kr_cpi": {
-  "summary": "11월 소비자물가는 한 달 전보다 0.3% 내렸고, 1년 전보다 2.7% 올랐어요.",
-  "impact": "물가가 1년 전보다 오른 폭은 10월(2.8%)보다 조금 줄었어요. 물건값 오름세가 살짝 느려졌다는 뜻이라, 한국은행이 금리를 정할 때 참고해요.",
-  "source": "국가데이터처",
-  "url": "https://www.mods.go.kr/menu.es?mid=b70203020000"
- },
- "2026-12-04:us_jobs": {
-  "summary": "11월 미국 일자리는 6,000개 줄어 거의 변동이 없었고, 실업률은 4.0%였어요. 9월 일자리 증가는 5.7만 개 낮춰 고쳤어요.",
-  "impact": "새 일자리가 더 늘지 않고 멈춘 모습이에요. 일자리가 약해지면 경기가 식는다는 신호로 보고, 중앙은행이 금리를 정할 때 참고하는 자료예요.",
-  "source": "미국 노동통계국(BLS)",
-  "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
- },
- "2026-12-10:fomc": {
-  "summary": "연준이 기준금리를 0.25%p 올려 연 4.00~4.25%로 정했어요. 위원 12명 모두 찬성했어요.",
-  "impact": "기준금리가 오르면 대출 이자 부담이 커지고 예금 이자는 늘 수 있어요. 연준은 물가가 아직 높다고 보고, 물가를 목표(2%)로 되돌리려고 올렸다고 밝혔어요.",
-  "source": "연준(Federal Reserve)",
-  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-  "vs": "hike"
- },
- "2026-12-10:us_cpi": {
-  "summary": "11월 미국 소비자물가는 한 달 전보다 0.1% 내렸고, 1년 전보다 3.7% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 2.9% 올랐어요.",
-  "impact": "한 달 전보다는 휘발유값이 내려 물가가 조금 내렸지만, 1년 전과 비교하면 아직 많이 오른 상태예요. 중앙은행이 금리를 정할 때 참고하는 중요한 자료예요.",
-  "source": "미국 노동통계국(BLS)",
-  "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
- },
- "2026-12-10:AVGO": {
-  "summary": "브로드컴 4분기 매출 354억 달러로 작년 같은 분기보다 97% 늘었어요. 다음 분기 매출 전망은 약 387억 달러예요.",
-  "impact": "AI 반도체와 네트워크 장비를 파는 회사의 매출이 작년의 거의 두 배로 늘었어요. 회사는 배당금도 11% 올렸고, 다음 분기도 크게 늘 것으로 내다봤어요.",
-  "source": "Broadcom IR",
-  "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
- }
+  "2026-11-17:HD": {
+    "summary": "홈디포 3분기 매출 434억 달러로 작년 같은 분기보다 4.9% 늘고, 순이익은 주당 3.72달러로 늘었어요.",
+    "impact": "집 고치는 물건을 파는 회사의 매출과 이익이 작년보다 늘었어요. 다만 회사는 올해 전망을 조금 고쳤고, 같은 매장 매출 성장은 약 1.4%로 느린 편이에요.",
+    "source": "Home Depot IR",
+    "url": "https://ir.homedepot.com/news-releases/2026/11-17-2026-110221331"
+  },
+  "2026-11-18:NVDA": {
+    "summary": "엔비디아 3분기 매출 1158억 달러로 작년 같은 분기보다 103% 늘었고, 데이터센터 매출은 110% 늘었어요.",
+    "impact": "AI 반도체를 파는 회사의 매출이 작년의 두 배 넘게 늘었어요. 회사는 앞으로 전망에 중국 데이터센터 매출을 넣지 않았다고 밝혔어요.",
+    "source": "NVIDIA 보도자료",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+  },
+  "2026-11-19:WMT": {
+    "summary": "월마트 3분기 전체 매출이 환율 영향을 뺀 기준으로 4.4% 늘어, 회사가 말한 전망(3.0~3.75%)보다 높았어요.",
+    "impact": "전 세계 매장과 온라인 판매가 회사 예상보다 잘 늘었다는 뜻이에요. 광고와 온라인 장터 사업도 크게 커졌고, 관세 환급금으로 가격 인하에 쓴 점도 밝혔어요.",
+    "source": "Walmart IR",
+    "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings"
+  },
+  "2026-11-19:PANW": {
+    "summary": "팔로알토 네트웍스 회계연도 1분기 매출 34.4억 달러로 작년 같은 분기보다 39% 늘고, 순이익은 4.82억 달러(작년 3.34억)였어요.",
+    "impact": "보안 소프트웨어를 파는 회사의 매출과 이익이 작년보다 늘었어요. 회사는 올해 전체 전망(가이던스)도 크게 올려 잡았다고 밝혔어요.",
+    "source": "Palo Alto Networks IR",
+    "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
+  },
+  "2026-11-25:us_pce": {
+    "summary": "10월 PCE 물가는 한 달 전보다 0.3%, 1년 전보다 3.8% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 3.3% 올랐어요.",
+    "impact": "PCE는 미국 중앙은행이 물가를 볼 때 즐겨 쓰는 지표예요. 1년 전보다 3.8% 오른 건 아직 물가 오름세가 높다는 뜻이라, 금리를 정할 때 참고돼요.",
+    "source": "미국 경제분석국(BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+  },
+  "2026-11-26:bok_rate": {
+    "summary": "한국은행이 기준금리를 연 3.00%에서 3.25%로 0.25%p 올렸어요. 금통위원 7명 중 5명이 찬성했어요.",
+    "impact": "기준금리가 오르면 대출 이자 부담이 커지고 예금 이자는 늘 수 있어요. 한국은행은 성장세가 강해지고 물가가 한동안 목표보다 높을 걸로 봤어요.",
+    "source": "한국은행",
+    "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y",
+    "vs": "hike"
+  },
+  "2026-12-02:kr_cpi": {
+    "summary": "11월 소비자물가는 한 달 전보다 0.3% 내렸고, 1년 전보다 2.7% 올랐어요.",
+    "impact": "물가가 1년 전보다 오른 폭은 10월(2.8%)보다 조금 줄었어요. 물건값 오름세가 살짝 느려졌다는 뜻이라, 한국은행이 금리를 정할 때 참고해요.",
+    "source": "국가데이터처",
+    "url": "https://www.mods.go.kr/menu.es?mid=b70203020000"
+  },
+  "2026-12-04:us_jobs": {
+    "summary": "11월 미국 일자리는 6,000개 줄어 거의 변동이 없었고, 실업률은 4.0%였어요. 9월 일자리 증가는 5.7만 개 낮춰 고쳤어요.",
+    "impact": "새 일자리가 더 늘지 않고 멈춘 모습이에요. 일자리가 약해지면 경기가 식는다는 신호로 보고, 중앙은행이 금리를 정할 때 참고하는 자료예요.",
+    "source": "미국 노동통계국(BLS)",
+    "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+  },
+  "2026-12-10:fomc": {
+    "summary": "연준이 기준금리를 0.25%p 올려 연 4.00~4.25%로 정했어요. 위원 12명 모두 찬성했어요.",
+    "impact": "기준금리가 오르면 대출 이자 부담이 커지고 예금 이자는 늘 수 있어요. 연준은 물가가 아직 높다고 보고, 물가를 목표(2%)로 되돌리려고 올렸다고 밝혔어요.",
+    "source": "연준(Federal Reserve)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "vs": "hike"
+  },
+  "2026-12-10:us_cpi": {
+    "summary": "11월 미국 소비자물가는 한 달 전보다 0.1% 내렸고, 1년 전보다 3.7% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 2.9% 올랐어요.",
+    "impact": "한 달 전보다는 휘발유값이 내려 물가가 조금 내렸지만, 1년 전과 비교하면 아직 많이 오른 상태예요. 중앙은행이 금리를 정할 때 참고하는 중요한 자료예요.",
+    "source": "미국 노동통계국(BLS)",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  "2026-12-10:AVGO": {
+    "summary": "브로드컴 4분기 매출 354억 달러로 작년 같은 분기보다 97% 늘었어요. 다음 분기 매출 전망은 약 387억 달러예요.",
+    "impact": "AI 반도체와 네트워크 장비를 파는 회사의 매출이 작년의 거의 두 배로 늘었어요. 회사는 배당금도 11% 올렸고, 다음 분기도 크게 늘 것으로 내다봤어요.",
+    "source": "Broadcom IR",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+  },
+  "2026-12-11:COST": {
+    "summary": "코스트코 1분기(12주) 매출 743.6억 달러로 작년 같은 분기보다 12.7% 늘고, 순이익은 25.1억 달러(작년 20.0억)였어요.",
+    "impact": "회원제 대형마트의 매출과 이익이 작년보다 늘었어요. 순이익에는 관세 환급금 효과(주당 0.26달러)가 한 번 들어가 있어서, 평소 실력과는 조금 다를 수 있어요.",
+    "source": "Costco IR",
+    "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+  }
 }
