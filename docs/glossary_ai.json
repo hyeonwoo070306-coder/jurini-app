@@ -117,6 +117,18 @@
     "https://www.fidelity.com/learning-center/trading-investing/federal-reserve-dot-plot",
     "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
    ]
+  },
+  {
+   "id": "funding_raise",
+   "term": "자금 조달",
+   "definition": "회사가 사업에 쓸 돈을 밖에서 마련하는 일이에요. 은행 대출, 채권 발행, 주식 발행이 대표적이에요.",
+   "example": "새 공장을 지으려고 은행에서 돈을 빌리거나 채권을 팔아 돈을 모아요.",
+   "why": "돈을 구하지 못하면 공사나 사업이 멈출 수 있어서, 회사의 앞날을 가늠하는 단서가 돼요.",
+   "category": "실적·재무",
+   "verified": true,
+   "sources": [
+    "https://sgsg.hankyung.com/article/2024041927081"
+   ]
   }
  ]
 }
