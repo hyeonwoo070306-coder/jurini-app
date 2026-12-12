@@ -1,7 +1,20 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
+  {
+   "date": "2026-12-12",
+   "type": "bad",
+   "title": "지난주 미국 증시는 세 지수가 모두 내린 채 한 주를 끝냈어요",
+   "impact": "주 초반 AI 투자 자금 걱정과 금리 인상 소식으로 크게 내렸고, 금요일에 유가가 내리며 반도체주가 반등했지만 주간으로는 다 내렸어요.",
+   "source": "네이트 뉴스",
+   "url": "https://m.news.nate.com/view/20261212n01320",
+   "terms": [
+    "stock_index",
+    "interest_rate"
+   ],
+   "learn": "일주일 단위로 보면 하루하루 움직임보다 큰 흐름이 보여요. 세 지수가 함께 내리면 시장 전체가 조심스러웠다는 뜻이에요."
+  },
   {
    "date": "2026-12-11",
    "type": "good",
@@ -40,19 +53,6 @@
     "stock_index"
    ],
    "learn": "주가지수는 여러 종목을 묶어 시장 전체 흐름을 보여 줘요. 세 지수가 함께 내리면 시장 전체가 불안하다는 뜻이에요."
-  },
-  {
-   "date": "2026-12-09",
-   "type": "bad",
-   "title": "미국 연준이 기준금리를 올렸어요. 내년에도 더 올릴 수 있다고 했어요",
-   "impact": "금리를 올리면 돈을 빌리는 값이 비싸져 기업과 투자자의 부담이 커져요. 발표 직후 증시가 크게 흔들렸다가 장 막판에 대부분 되돌렸어요.",
-   "source": "블록미디어",
-   "url": "https://www.blockmedia.co.kr/archives/1177169",
-   "terms": [
-    "rate_hike",
-    "fed_fomc"
-   ],
-   "learn": "금리 인상은 물가를 잡으려고 돈의 값을 올리는 일이에요. 앞으로 더 올린다는 신호가 시장을 놀라게 해요."
   }
  ],
  "companies": {
@@ -368,6 +368,19 @@
   ],
   "META": [
    {
+    "date": "2026-12-11",
+    "type": "good",
+    "title": "메타의 AI 서비스 뮤즈가 유럽 27개국 아이폰 무료 앱 1위에 올랐어요",
+    "impact": "이용자가 많아지면 AI 서비스에 대한 기대가 커져요. 돈을 어떻게 벌지는 아직 더 봐야 해요.",
+    "source": "데일리바이트",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVVRNOWFEWmZlQVdvRVRza3hqTFZ3Q0tCZFJ3UTc4cTkyd1k1bnpTZkJaaXhkTkIySE15VXNxbjNWRDgzYXMxZ0ktWm85cmljd2hhYTdGeGVrY21JbjNBV1dER1ZNSHA1b0d4ZlpWSkhyclVqZElQQW5GVk9yVE9SS09IVFk3d0hCMUdibHVvckQ2SHc?oc=5",
+    "terms": [
+     "subscription",
+     "advertising_revenue"
+    ],
+    "learn": "앱 순위는 얼마나 많이 내려받는지를 보여 줘요. 이용자가 늘어도 매출로 이어져야 의미가 커요."
+   },
+   {
     "date": "2026-12-08",
     "type": "watch",
     "title": "프랑스 대통령이 미국 빅테크를 쪼개야 할 수도 있다고 말했어요",
@@ -404,19 +417,6 @@
      "advertising_revenue"
     ],
     "learn": "광고 매출은 이용자가 많고 오래 머물수록 늘어요. 이용자 규제는 이 부분에 영향을 줄 수 있어요."
-   },
-   {
-    "date": "2026-12-02",
-    "type": "good",
-    "title": "메타가 AI 서비스 '뮤즈'를 핵심으로 꼽으며 시장의 기대를 받고 있어요",
-    "impact": "AI 서비스가 광고와 이용자를 늘려 줄지가 중요해요. 투자 비용이 큰 만큼 성과가 나와야 해요.",
-    "source": "KB Think",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lcUdubFQ5TFFIcjdPYjdaUnhmZmNhOFlnYjRaOEExM21rQ2VyR0l4cFI5a0Nldl9lZU1Kbm5oeFUyaEtvb09OelVyU0JEejdERnltc1M1X3pJU0dfX1hxdW1Cd2dnSGFKV3dFNGhvQms1QQ?oc=5",
-    "terms": [
-     "capex",
-     "advertising_revenue"
-    ],
-    "learn": "광고 회사는 이용자가 많고 오래 머물수록 유리해요. AI 투자가 그걸 키워 주는지가 핵심이에요."
    }
   ],
   "AVGO": [
@@ -526,6 +526,19 @@
   ],
   "LLY": [
    {
+    "date": "2026-12-12",
+    "type": "good",
+    "title": "미국 FDA가 일라이 릴리의 파운다요를 제2형 당뇨병 치료제로 승인했어요",
+    "impact": "정부 허가를 받아 환자에게 팔 수 있게 됐어요. 실제로 얼마나 팔릴지는 더 지켜봐야 해요.",
+    "source": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQzFYWjB5RGxQck4zNnh5YmhNbGVrTy1xdnRRWTFOU2dZbEwwXzZINUx2cS1GY3BNb0lxTWY5dms0MEZidXNSYnV6UWtDc0NVSEdQSkdIZzRhYlF4dkHSAV5BVV95cUxNLUMxWFoweURsUHJOMzZ4eWJoTWxla08tcXZ0UVkxTlNnWWxMMF82SDVMdnEtRmNwTW9JcU1mOXZrNDBGYnVzUmJ1elFrQ3NDVUhHUEpHSGc0YWJReHZB?oc=5",
+    "terms": [
+     "pipeline",
+     "patent"
+    ],
+    "learn": "신약은 임상시험을 거쳐 정부 허가를 받아야 팔 수 있어요. 허가는 그 마지막 큰 문턱이에요."
+   },
+   {
     "date": "2026-12-10",
     "type": "good",
     "title": "일라이 릴리가 배당을 올리고 자사주도 사들이기로 했어요",
@@ -562,19 +575,6 @@
      "pipeline"
     ],
     "learn": "협력은 신약 개발에서 다른 회사의 기술을 빌려 쓰는 방식이에요."
-   },
-   {
-    "date": "2026-12-09",
-    "type": "good",
-    "title": "일라이 릴리가 비만 등 약 45개 신약 개발을 이어가고 있어요",
-    "impact": "여러 신약을 동시에 개발하면 한 가지가 실패해도 부담이 줄어요. 다만 허가를 받아야 팔 수 있어요.",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXJDUDZRbXFLcXFTV1oydl9TbEt1SGxTeWNtVi1TX2FJX1ktT0hEQWYtMERUbWN2SFZiUFk1b0FRMG9FYXc1c2Z5Yzh2NjVzNnpDOWFZOWwwVFNYMGVRLWdHbktvcUJIWXRBYjRtT0NwcktMRVQ0dVNkdHEtMjhrUQ?oc=5",
-    "terms": [
-     "pipeline",
-     "glp1"
-    ],
-    "learn": "파이프라인은 개발 중인 신약 목록이에요. 많을수록 가능성은 넓지만 성공은 별개예요."
    }
   ],
   "BRK.B": [
@@ -736,6 +736,19 @@
   ],
   "AMD": [
    {
+    "date": "2026-12-11",
+    "type": "watch",
+    "title": "미국 로펌들이 AMD의 증권법 위반 가능성을 조사한다고 알렸어요",
+    "impact": "조사 시작 단계라 실제 문제가 있는지는 아직 몰라요. 소송으로 이어질지 지켜봐야 해요.",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iVnVIODVJTUZVQmhGZEFCWXpWakpUUnN6WHBsQ1VyamtwZTM2UE5CY3ZsbGRsMUQzQ1BRU2J0bTk3UUl0aWZHZ05OSHFDVEsxem94aFdfbzJnMUlPN01LQzFGUDZSZDA?oc=5",
+    "terms": [
+     "disclosure",
+     "antitrust"
+    ],
+    "learn": "로펌의 조사는 문제가 있다고 확정된 게 아니에요. 회사가 공시로 알리는 내용을 함께 보세요."
+   },
+   {
     "date": "2026-12-08",
     "type": "bad",
     "title": "AMD가 중국으로 AI 반도체를 수출하는 규제가 부담이라는 얘기가 나와요",
@@ -772,22 +785,22 @@
      "fabless"
     ],
     "learn": "파운드리는 남의 설계대로 칩을 대신 만드는 공장이에요. AMD는 설계만 하는 팹리스 회사예요."
-   },
-   {
-    "date": "2026-12-04",
-    "type": "bad",
-    "title": "오픈AI 매출 둔화 보도로 AMD도 AI 투자 걱정에 크게 내렸어요",
-    "impact": "AMD도 AI 반도체를 파는 회사라 AI 업계 돈줄 걱정이 생기면 같이 영향을 받아요. 보도가 사실로 이어질지는 더 지켜봐야 해요.",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUxTNnFQbmJxQzB2UURWNDdjeFBxU3M5LWJhYTc5R2RvckZuRkJuZ1BucFJUdG1EWTZiOWZydzFRU2pGT3JTRzZrYzl1bC1vbGxzaFhaUlo2NHhyaXhjdVpKQ1piU1J6UHEydFdYVzJtNlhGOXQyRVVvUXhYQlppT0pWdnpWQmVMNWlkeHFnNFBwSTRha2Y3Q1Q0MUlINmFaclc4?oc=5",
-    "terms": [
-     "gpu",
-     "data_center"
-    ],
-    "learn": "GPU는 AI를 계산하는 칩이에요. AI 회사가 돈을 덜 쓰면 이 칩을 사는 양도 줄 수 있어요."
    }
   ],
   "MU": [
+   {
+    "date": "2026-12-12",
+    "type": "good",
+    "title": "마이크론이 로봇 같은 피지컬 AI용 D램 샘플을 내보내기 시작했어요",
+    "impact": "새 분야에 쓰이는 메모리를 먼저 선보였다는 뜻이에요. 실제 주문과 매출로 이어질지는 더 봐야 해요.",
+    "source": "자본시장뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pd3FzcGcxS1VQM0dnZ2lMR0U1YkxOV2Y5enI5RllOc0V0YVFQTFdRTXQyZXVsRWZGaTR1R085TW1iUE5KbklMNTZDS2JSdHFOS3BEZzJnVXhZQlNxSm1wLW9Xd0d5QXM?oc=5",
+    "terms": [
+     "memory",
+     "semiconductor"
+    ],
+    "learn": "샘플은 고객이 시험해 보도록 먼저 보내는 제품이에요. 시험을 통과해야 대량 주문이 와요."
+   },
    {
     "date": "2026-12-11",
     "type": "good",
@@ -826,19 +839,6 @@
      "semiconductor"
     ],
     "learn": "자사주 매입은 회사가 자기 주식을 사는 일이에요. 주주에게 돈을 돌려주는 방법 중 하나예요."
-   },
-   {
-    "date": "2026-12-09",
-    "type": "good",
-    "title": "마이크론이 미국 반도체법의 자사주 매입 제한이 풀린다는 소식에 크게 올랐어요",
-    "impact": "자사주 매입은 회사가 자기 주식을 사들이는 일이에요. 제한이 풀리면 주주에게 돈을 돌려줄 길이 넓어져요.",
-    "source": "연합인포맥스",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoQU1PX19uRUVTQ2lqWmlJTHhEYnJFRENlM0Y2eTRrcFJWNWdPQ1M2bFdyaVJOTkdLbjBIZUFIMFFFMk9ESmFtdUpQMnlISHJ5RjRYYVg4a1g2WFd0MzJfamxEYTNPTVRtTE5oVFdYNlRDcWtr?oc=5",
-    "terms": [
-     "buyback",
-     "semiconductor"
-    ],
-    "learn": "자사주 매입은 주주환원 방법이에요. 다만 실제로 얼마나 할지는 회사가 정해요."
    }
   ],
   "V": [
@@ -1097,6 +1097,19 @@
    {
     "date": "2026-12-11",
     "type": "good",
+    "title": "코스트코가 낸 관세 약 4억 8,900만 달러를 돌려받는다고 해요",
+    "impact": "돌려받은 돈은 회사에 이익이 되고, 일부 상품 가격 인하에 쓰인다고 해요. 앞으로 관세 방향은 더 봐야 해요.",
+    "source": "SeattleN",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wcnB5cnZScFRJZ0JwRlZXX1EyMENoNUppR0ZZYXRqaDFQNE9ZZHZ2NXdUQW9GbmM1a0Z3QzVkSkxaN3A2ZVdwMDVR?oc=5",
+    "terms": [
+     "gross_margin",
+     "pricing_power"
+    ],
+    "learn": "관세는 수입품에 붙는 세금이라 원가를 올려요. 돌려받으면 남는 돈이 늘 수 있어요."
+   },
+   {
+    "date": "2026-12-11",
+    "type": "good",
     "title": "코스트코 1분기 매출과 순이익이 시장 예상을 넘었어요",
     "impact": "기존 매장 매출이 크게 늘어서 사람들이 많이 찾았다는 뜻이에요.",
     "source": "Benzinga",
@@ -1132,19 +1145,6 @@
      "membership"
     ],
     "learn": "매출은 물건을 팔아 받은 돈 전체예요. 작년 같은 때와 비교하면 성장이 보여요."
-   },
-   {
-    "date": "2026-12-09",
-    "type": "watch",
-    "title": "코스트코가 한국 의정부에서 이마트 트레이더스와 경쟁하게 됐어요",
-    "impact": "같은 동네에서 고객을 두고 겨루게 돼요. 회원제 코스트코와 무료 개방 트레이더스의 차이가 시험대에 올라요.",
-    "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05Yl90TFU3dHhYYzNWS252dnUwbG5hTnBNZWU2cTYtNVZjWEw1U09hUUJWcFB2c2NRVXRoU3pKQ21wRzhqV0dnLVhhQVBNUl83WERoZnVWMEd2OWxr?oc=5",
-    "terms": [
-     "membership",
-     "market_share"
-    ],
-    "learn": "회원제는 연회비를 내는 고객이 꾸준히 와요. 무료 매장과 경쟁할 때 이 충성도가 중요해요."
    }
   ],
   "CVX": [
@@ -1202,6 +1202,19 @@
   ],
   "KO": [
    {
+    "date": "2026-12-12",
+    "type": "watch",
+    "title": "롯데칠성·코카콜라 등 음료 회사들이 희망퇴직을 받는다고 해요",
+    "impact": "소비가 얼어붙어 비용을 줄이려는 움직임으로 보여요. 코카콜라 전체 실적에 주는 영향은 아직 몰라요.",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdzVBbW9VSGVBdDQwUTVWbk5lblFqYWNNNFFsVG1iRVk5Z2Y1NDJvRS1zZkZxZFRkYnRySzA5MENqWmZieXNEcVZ5WGlBclRqRGNoREczcnBGdml0aXBkRtIBeEFVX3lxTE1sVjdkbmVDRkc3NGhIWEVRT0dCRVdxaVFaczNJcGVhQVdIOS1jMHdSc3R6blVUU0t4cF9OZkNRb0dXbFAxSUs1Q2VFQjVlTVhIYmtHdzhILTZwZ1VZUlNsMnQ3VWRaTXhfblVJbDFoV0ZTY0lzTHZONg?oc=5",
+    "terms": [
+     "one_time_cost",
+     "consumer_staples"
+    ],
+    "learn": "희망퇴직은 회사를 떠나길 원하는 직원에게 보상금을 주는 제도예요. 당장은 비용이 들어요."
+   },
+   {
     "date": "2026-12-10",
     "type": "good",
     "title": "코카콜라가 가격을 올리지 않고 더 많이 팔아서 성장하고 있어요",
@@ -1238,19 +1251,6 @@
      "dividend_yield"
     ],
     "learn": "코카콜라는 꾸준한 배당으로 알려져 있어요. 오래 가진 주주가 많다는 건 안정적이라는 뜻이에요."
-   },
-   {
-    "date": "2026-11-27",
-    "type": "watch",
-    "title": "코카콜라HBC가 코카콜라 아프리카 병입사(CCBA) 지분 75% 인수를 마쳤다는 보도가 나왔어요",
-    "impact": "코카콜라 음료를 병에 담아 파는 큰 협력사가 아프리카로 영역을 넓혔어요. 코카콜라 본사가 직접 산 것은 아니라서 본사에 주는 영향은 간접적이에요.",
-    "source": "비건뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkZHpJTUQ0NGFQS2tpbVV4VGEzQnJWaG44ejNoaVFwTVBpSHhQUVMzN3B0b3ZYdjZ3UUxMRUxiZTdUZ3dRM1pRclZVLUlRNG5JOGtMeGJVclJWSzR2aGxVNlB5a3JVUQ?oc=5",
-    "terms": [
-     "mna",
-     "consumer_staples"
-    ],
-    "learn": "인수합병(M&A)은 회사가 다른 회사를 사서 커지는 거예요. 누가 샀는지 확인하면 영향의 크기를 가늠할 수 있어요."
    }
   ],
   "PLTR": [
@@ -1356,6 +1356,19 @@
   "CSCO": [
    {
     "date": "2026-12-11",
+    "type": "bad",
+    "title": "시스코 이메일 장비의 보안 구멍을 이용한 해킹 공격이 이미 일어났다고 해요",
+    "impact": "고객 회사가 피해를 볼 수 있어서 시스코가 얼마나 빨리 고치는지가 중요해요. 신뢰에 영향을 줄 수 있어요.",
+    "source": "CEO Economy",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelBLTG96T3FVanZ6WGtSak1qc2tFZ29JZG9zSVFQVndhYjJOOFE2LXZRVHNSeXBhb1c3NElMdDNzdDZGU2YwTGRuN1lidDFPZkhndHloNzhIdkFXeFFadzM1X0ZPQm81Tll0X0hZaUxZZ2p2RUNORmFGaGhpblFiWTVad0xUN3Jyc3RsR3k5WE9EOG9FSlh4N1JzQVUzVEpWOUZISUZpdWJYa3pPaW9wUXpn?oc=5",
+    "terms": [
+     "cybersecurity",
+     "supply_chain"
+    ],
+    "learn": "보안 구멍은 해커가 몰래 들어오는 틈이에요. 이미 공격이 있었다면 빨리 막아야 해요."
+   },
+   {
+    "date": "2026-12-11",
     "type": "good",
     "title": "시스코 분기 실적이 시장 예상을 넘었고 장비 교체 수요가 늘 거라고 해요",
     "impact": "낡은 네트워크 장비를 새것으로 바꾸는 주문이 늘고 있다는 뜻이에요.",
@@ -1390,21 +1403,22 @@
      "cybersecurity"
     ],
     "learn": "사이버보안은 해킹에서 회사를 지키는 사업이에요. 해킹 뉴스가 늘면 관심이 커지는 편이에요."
-   },
-   {
-    "date": "2026-12-08",
-    "type": "good",
-    "title": "시스코, 양자컴퓨터 시대 대비 암호 기술 기대감이 커졌어요",
-    "impact": "양자컴퓨터가 지금의 암호를 풀 수 있다는 걱정 때문에 새 보안 기술이 주목받고 있어요. 실제 매출로 이어질지는 지켜봐야 해요.",
-    "source": "데일리바이트",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTkdvT0I0X3pFM2g3YThLZHZyZU1ZcEc3OFdnSEVBTUhZNW1DdUpGSThJU1RvLWxiUGdVYXdtSWlXdVlsTGhNSXJDczZ5UzQwY0VkTU9JY3BqakVKbUZtbGVSaXJSR3J6N2RSZUlVR2lYVGp6UTFpYnJOZV9VTUpkb2ZxZkpMUW0tcUxJNkw3Skx0b2M?oc=5",
-    "terms": [
-     "cybersecurity"
-    ],
-    "learn": "사이버보안은 해킹에서 정보를 지키는 일이에요. 새 위협이 알려지면 관련 회사에 관심이 모여요."
    }
   ],
   "MRK": [
+   {
+    "date": "2026-12-12",
+    "type": "good",
+    "title": "머크의 먹는 콜레스테롤약이 유럽에서 승인 권고를 받았어요",
+    "impact": "유럽 전문 위원회가 승인하라고 권했어요. 최종 승인은 따로 나와야 해서 결과를 더 봐야 해요.",
+    "source": "데일리바이트(DAILY BYTE)",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2NucFlWMllyR1laX29ZZTRnbVNsUzZKX2xqMDFWb25HSFh1U2NUbTBhbk1BcFlXLThtX2JGU3pZUElmZ1RmSnhlTEUyclBsVEk5UHBLSEY2UHcyWDN3N0g0eEVlVUZ6Mm14eFdJOXlyc2dVQkRJQlBOYUJzZmxZWEdsTGdvNlAwV0RlRmJWMTNfUQ?oc=5",
+    "terms": [
+     "pipeline",
+     "revenue"
+    ],
+    "learn": "신약이 팔리려면 나라마다 허가가 필요해요. 권고는 허가 직전 단계라 곧 결과가 나올 수 있어요."
+   },
    {
     "date": "2026-12-11",
     "type": "good",
@@ -1440,18 +1454,6 @@
      "patent"
     ],
     "learn": "판매 계약은 만든 회사 대신 다른 회사가 파는 약속이에요. 파는 곳이 바뀌어도 약은 같아요."
-   },
-   {
-    "date": "2026-12-04",
-    "type": "watch",
-    "title": "머크 이사 한 명이 퇴임한다고 알렸어요",
-    "impact": "회사는 의견 충돌 때문이 아니라고 밝혔어요. 사업에 바로 영향을 주는 일은 아니에요.",
-    "source": "데이터투자",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51aGxabHpmU005aFpaVGk4cWtLXzNta05EbC1xT0JBOUFMdWI0NXZtVUoyb05Oc2JDOHVTWGFlTWxtNjhhaGJmRzdmMXdqVXpKc25sbXFlWlVHaVdRR2JlQVdWWkhlVEZQT253dmVaM05OMXc?oc=5",
-    "terms": [
-     "disclosure"
-    ],
-    "learn": "공시는 회사가 중요한 일을 공개로 알리는 일이에요. 이사 변동도 여기에 들어가요."
    }
   ],
   "ORCL": [
@@ -1714,6 +1716,19 @@
   ],
   "INTC": [
    {
+    "date": "2026-12-12",
+    "type": "good",
+    "title": "인텔이 마이크로소프트의 반도체 패키징 고객을 확보했다고 해요",
+    "impact": "칩을 위탁 생산하는 사업에 큰 고객이 생기면 일감이 늘 수 있어요. 규모는 아직 자세히 알려지지 않았어요.",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzVS1aa1E0QVg0MXNzcUVhNTdTZWVvWVhZUmhIU2RSWUx6M0theUVPTDllckpxdktLb09YVWJyQnJLN2I5UTlzMWlVNmlaaEw4bTRLbGViX0NCdjMzakNQcGg3b0dpQTQ?oc=5",
+    "terms": [
+     "foundry",
+     "customer_concentration"
+    ],
+    "learn": "파운드리는 남의 칩을 대신 만들어 주는 사업이에요. 큰 고객이 늘면 일감이 안정돼요."
+   },
+   {
     "date": "2026-12-11",
     "type": "good",
     "title": "인텔 차세대 공정(14A)의 결함이 줄었다고 해요",
@@ -1749,18 +1764,6 @@
      "supply_chain"
     ],
     "learn": "공급이 모자라면 팔 수 있는 양도 줄어요."
-   },
-   {
-    "date": "2026-12-08",
-    "type": "watch",
-    "title": "인텔 가치를 둘러싼 평가가 엇갈리고 있어요",
-    "impact": "공장 사업의 미래를 어떻게 보느냐에 따라 평가가 달라진다는 분석이에요. 결과는 앞으로 실적으로 확인돼요.",
-    "source": "Simply Wall St",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1ZsMVhzdE9xdklSTHlpRFNNMXZKU0RnWUh5RWVmNW1UdktRRjBRdjRlMW1SdFFycVZmb1pZSTc1RG5ON2dvcXAwbFNVSEQ4TUs5MFlzT1lOX2g2bXl6cjNLNDlyZmZYU2Q5M3pzc1o0cjE4YW1DZURSRU5qeDN2b2NEV0k4dGQ0YWlKeE5PelBoTGfSAZgBQVVfeXFMUEwweDlfeWFBQUdub3dmSzJvMFNCT3BsdExkS09XS3paNmxZYjNuRkoybi0yYVV3U09DVnA3T1o1UTlLRUdKSDB1YjF3M1llN2pwMnZYLVozd0ZUWEl3ZHNaRFp6eHBVNExtdEJzay1BRkF3azUtX2JMODZkcHNmTnhKdTNhTTF3LTB3elBPcjFiUnUyVkZzYVo?oc=5",
-    "terms": [
-     "foundry"
-    ],
-    "learn": "파운드리는 남의 반도체를 대신 만들어 주는 사업이에요. 고객을 얼마나 모으는지가 중요해요."
    }
   ],
   "PM": [
