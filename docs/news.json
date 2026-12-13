@@ -111,6 +111,18 @@
   ],
   "NVDA": [
    {
+    "date": "2026-12-13",
+    "type": "watch",
+    "title": "엔비디아가 신입사원에게 주식을 더 주기로 했다고 해요",
+    "impact": "일할 사람이 회사를 떠나지 않게 붙잡으려는 조치로 보도됐어요. 인재가 빠지면 연구와 제품 개발에 어려움이 생길 수 있어서 회사에는 중요한 일이에요.",
+    "source": "서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16NzYxcHVPb3VOZE5sbWUxVXRvX2ZMQVkxTGdnMUJmNnhheF9odHhVdUFvTzNXZ3VaREEwTUsyM3NDaThDZ1JPS3lMbU9Xdl9ZSXh4ZWhwZ0RTLWpCdkNUOWMtZFU?oc=5",
+    "terms": [
+     "stock"
+    ],
+    "learn": "주식 보상은 월급 대신 회사 주식을 나눠 주는 방식이에요. 직원이 회사와 오래 함께하게 하려는 뜻이 있어요."
+   },
+   {
     "date": "2026-12-11",
     "type": "watch",
     "title": "젠슨 황 CEO가 연봉을 아주 적게 받고 주식·현금 보상은 없다고 해요",
@@ -146,18 +158,6 @@
      "annual_report"
     ],
     "learn": "공시는 회사가 투자자에게 알려야 하는 정보예요. 늦어지면 불안이 커질 수 있어요."
-   },
-   {
-    "date": "2026-12-09",
-    "type": "bad",
-    "title": "엔비디아 주주들이 젠슨 황 복귀를 결정한 이사회를 제소했다고 해요",
-    "impact": "경영진 문제로 주주와 회사가 다투는 일이에요. 결과가 어떻게 될지는 아직 몰라요.",
-    "source": "연합뉴스TV",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ISFVUMlRMSVJMYS1lYmN3QjZLSXAyMEV4bWtySnBsdFBmVlQ0NmVlMWxEb0tBZjhlSFdsUmhoaExEVnd4bWV2VmFwZmY1TEc5OEw0VHpjVU5lNHNmTDJSQTEtYnRuYjg?oc=5",
-    "terms": [
-     "key_person_risk"
-    ],
-    "learn": "핵심 인물 의존 위험은 한 사람에게 회사가 크게 기대는 거예요. 그 사람 문제가 회사 문제가 될 수 있어요."
    }
   ],
   "MSFT": [
@@ -421,6 +421,19 @@
   ],
   "AVGO": [
    {
+    "date": "2026-12-12",
+    "type": "good",
+    "title": "브로드컴이 16년 연속으로 배당을 늘린다고 해요",
+    "impact": "번 돈의 일부를 주주에게 나눠 주는 금액을 또 늘리기로 했어요. 꾸준히 돈을 벌고 있다는 신호로 볼 수 있어요.",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmQVFudUNnZ3pYNGY4QUtFMTJHRHlaemphcWdGVGQ3UVZBQmFvd2Rub056VDAtZGdLZk1ZMkt6TkZPcUdNM3NHQWg5U3RzWW8xQU1VSUE3V3lBd0t5cHhsUV9keWM5Z1E?oc=5",
+    "terms": [
+     "dividend_growth_stock",
+     "dividend_yield"
+    ],
+    "learn": "배당은 회사가 번 돈을 주주에게 나눠 주는 거예요. 몇 해 연속 늘렸는지는 회사의 꾸준함을 보여 줘요."
+   },
+   {
     "date": "2026-12-11",
     "type": "good",
     "title": "브로드컴 분기 실적이 시장 예상을 넘었고 AI 매출 전망도 올렸어요",
@@ -457,19 +470,6 @@
      "guidance"
     ],
     "learn": "가이던스는 회사가 말하는 앞으로의 실적 전망이에요. 이 전망이 좋으면 투자자들이 기대를 걸어요."
-   },
-   {
-    "date": "2026-12-09",
-    "type": "watch",
-    "title": "브로드컴이 곧 실적을 발표해요. AI 투자가 느려질까 걱정도 있어요",
-    "impact": "AI 칩을 파는 회사라 AI 투자 흐름이 중요해요. 발표 내용에 따라 분위기가 달라질 수 있어요.",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHQtNFpZUDJGRWJrSHlvVXVySlpOdWtob2FFUVlxZE55MXZ0NDhxSVhpcUNxUXhGVXdQbnA1NHN4Yl8yamNDcVNoUHlmeTZ3bGtHak9tQkZqXzhHYUQ1c0xiT0ZwRzFHemFSX2hUdXhKTkcydEJGZ0VTaVZJR1FIZQ?oc=5",
-    "terms": [
-     "guidance",
-     "earnings_surprise"
-    ],
-    "learn": "가이던스는 회사가 말하는 앞으로의 전망이에요. 예상보다 좋은지 나쁜지가 중요해요."
    }
   ],
   "TSLA": [
