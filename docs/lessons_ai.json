@@ -1652,6 +1652,68 @@
     "https://www.eia.gov/todayinenergy/detail.php?id=67024",
     "https://www.federalreserve.gov/econres/notes/feds-notes/second-round-effects-of-oil-prices-on-inflation-in-the-advanced-foreign-economies-20231215.html"
    ]
+  },
+  {
+   "id": "ai-2026-12-14",
+   "title": "실적 발표 주간, 예상치와 비교해 읽어요",
+   "terms": [
+    "consensus",
+    "earnings_surprise",
+    "guidance",
+    "eps"
+   ],
+   "cards": [
+    "이번 주 오라클(한국 시간 15일)과 마이크론(18일)이 분기 실적을 발표해요.",
+    "발표 전에 증권사들이 '이 정도 벌 것'이라고 예상해요. 그 평균이 컨센서스예요.",
+    "시장은 숫자 자체보다 예상보다 좋은지를 봐요. 예상보다 좋으면 어닝 서프라이즈, 나쁘면 어닝 쇼크예요.",
+    "회사가 직접 말하는 다음 분기 전망이 가이던스예요. 이번 주는 AI 투자 자금 걱정 때문에 더 주목받아요.",
+    "다음에 실적 뉴스를 보면 예상치와 비교하고, 앞으로의 전망도 함께 확인해 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "컨센서스는 무엇을 뜻하나요?",
+     "options": [
+      "증권사 예상의 평균",
+      "회사가 낸 실제 이익",
+      "정부가 정한 기준 금리",
+      "주식을 사는 사람의 수"
+     ],
+     "answer": 0,
+     "explain": "컨센서스는 여러 증권사가 내놓은 실적 예상을 평균 낸 값이에요."
+    },
+    {
+     "q": "실제 실적이 컨센서스보다 좋게 나오면 부르는 말은?",
+     "options": [
+      "어닝 쇼크",
+      "어닝 서프라이즈",
+      "사이드카",
+      "점도표"
+     ],
+     "answer": 1,
+     "explain": "예상보다 좋은 실적은 어닝 서프라이즈, 나쁜 실적은 어닝 쇼크라고 해요."
+    },
+    {
+     "q": "가이던스는 누가 내놓는 전망인가요?",
+     "options": [
+      "증권사",
+      "정부",
+      "회사 자신",
+      "신문사"
+     ],
+     "answer": 2,
+     "explain": "가이던스는 회사가 직접 밝히는 앞으로의 실적 전망이에요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-14",
+   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUFVoUXJNSVFTcldzdVQ5aFdfUzBYMFEtcHEtUGlDQ3FYUnJVRXFLU3lLWllMRlVlSVlNeTlKU2U4N1pkQ29NZ2lYZk1VU0pMcldEOWZR?oc=5",
+   "verified": true,
+   "sources": [
+    "https://www.morningstar.com/news/pr-newswire/20261207sf12731/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement",
+    "https://investors.micron.com/events-and-presentations/",
+    "https://www.hankyung.com/article/2026121368041",
+    "https://en.wikipedia.org/wiki/Earnings_guidance"
+   ]
   }
  ]
 }
