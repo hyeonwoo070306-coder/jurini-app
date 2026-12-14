@@ -1714,6 +1714,67 @@
     "https://www.hankyung.com/article/2026121368041",
     "https://en.wikipedia.org/wiki/Earnings_guidance"
    ]
+  },
+  {
+   "id": "ai-2026-12-15",
+   "title": "외국인이 팔았는데 코스피는 왜 올랐을까요",
+   "terms": [
+    "kospi_kosdaq",
+    "supply_demand",
+    "stock_index"
+   ],
+   "cards": [
+    "코스피가 지난 금요일 크게 내린 뒤 월요일에 다시 올랐어요. 이런 움직임을 반등이라고 해요.",
+    "그런데 외국인은 이날도 산 돈보다 판 돈이 많았어요. 이런 흐름이 며칠째 이어졌어요.",
+    "같은 날 기관은 판 돈보다 산 돈이 더 많았어요. 외국인이 판 주식을 다른 투자자가 받아 줬어요.",
+    "주식을 사려는 힘과 팔려는 힘의 균형을 수급이라고 해요. 한쪽이 팔아도 다른 쪽이 사면 오를 수 있어요.",
+    "다음에 증시 뉴스를 보면 외국인·기관 중 누가 샀고 팔았는지, 며칠째인지 함께 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "큰 하락 뒤 지수가 다시 오르는 것을 무엇이라고 하나요?",
+     "options": [
+      "상장",
+      "분할",
+      "반등",
+      "공시"
+     ],
+     "answer": 2,
+     "explain": "크게 내린 뒤 다시 오르는 것을 반등이라고 해요."
+    },
+    {
+     "q": "수급은 무엇의 균형을 말하나요?",
+     "options": [
+      "사려는 힘과 팔려는 힘",
+      "회사의 빚과 재산",
+      "수입과 수출",
+      "금리와 물가"
+     ],
+     "answer": 0,
+     "explain": "수급은 주식을 사려는 힘(수요)과 팔려는 힘(공급)의 균형이에요."
+    },
+    {
+     "q": "외국인이 판 날에도 지수가 오를 수 있는 까닭은?",
+     "options": [
+      "외국인은 시장에 영향이 없어서",
+      "다른 투자자가 더 많이 사 줘서",
+      "그날 거래가 멈춰서",
+      "회사가 새로 생겨서"
+     ],
+     "answer": 1,
+     "explain": "한쪽이 팔아도 기관 같은 다른 쪽이 더 많이 사면 지수는 오를 수 있어요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-15",
+   "news_url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=203488",
+   "verified": true,
+   "sources": [
+    "https://www.newspim.com/news/view/20261214001063",
+    "https://biz.heraldcorp.com/article/10968985",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734527",
+    "https://www.3o3campus.co.kr/hub/supply-demand"
+   ]
   }
  ]
 }

@@ -1,62 +1,61 @@
 {
- "id": "ai-2026-12-14",
- "title": "실적 발표 주간, 예상치와 비교해 읽어요",
+ "id": "ai-2026-12-15",
+ "title": "외국인이 팔았는데 코스피는 왜 올랐을까요",
  "terms": [
-  "consensus",
-  "earnings_surprise",
-  "guidance",
-  "eps"
+  "kospi_kosdaq",
+  "supply_demand",
+  "stock_index"
  ],
  "cards": [
-  "이번 주 오라클(한국 시간 15일)과 마이크론(18일)이 분기 실적을 발표해요.",
-  "발표 전에 증권사들이 '이 정도 벌 것'이라고 예상해요. 그 평균이 컨센서스예요.",
-  "시장은 숫자 자체보다 예상보다 좋은지를 봐요. 예상보다 좋으면 어닝 서프라이즈, 나쁘면 어닝 쇼크예요.",
-  "회사가 직접 말하는 다음 분기 전망이 가이던스예요. 이번 주는 AI 투자 자금 걱정 때문에 더 주목받아요.",
-  "다음에 실적 뉴스를 보면 예상치와 비교하고, 앞으로의 전망도 함께 확인해 봐요."
+  "코스피가 지난 금요일 크게 내린 뒤 월요일에 다시 올랐어요. 이런 움직임을 반등이라고 해요.",
+  "그런데 외국인은 이날도 산 돈보다 판 돈이 많았어요. 이런 흐름이 며칠째 이어졌어요.",
+  "같은 날 기관은 판 돈보다 산 돈이 더 많았어요. 외국인이 판 주식을 다른 투자자가 받아 줬어요.",
+  "주식을 사려는 힘과 팔려는 힘의 균형을 수급이라고 해요. 한쪽이 팔아도 다른 쪽이 사면 오를 수 있어요.",
+  "다음에 증시 뉴스를 보면 외국인·기관 중 누가 샀고 팔았는지, 며칠째인지 함께 봐요."
  ],
  "quiz": [
   {
-   "q": "컨센서스는 무엇을 뜻하나요?",
+   "q": "큰 하락 뒤 지수가 다시 오르는 것을 무엇이라고 하나요?",
    "options": [
-    "증권사 예상의 평균",
-    "회사가 낸 실제 이익",
-    "정부가 정한 기준 금리",
-    "주식을 사는 사람의 수"
-   ],
-   "answer": 0,
-   "explain": "컨센서스는 여러 증권사가 내놓은 실적 예상을 평균 낸 값이에요."
-  },
-  {
-   "q": "실제 실적이 컨센서스보다 좋게 나오면 부르는 말은?",
-   "options": [
-    "어닝 쇼크",
-    "어닝 서프라이즈",
-    "사이드카",
-    "점도표"
-   ],
-   "answer": 1,
-   "explain": "예상보다 좋은 실적은 어닝 서프라이즈, 나쁜 실적은 어닝 쇼크라고 해요."
-  },
-  {
-   "q": "가이던스는 누가 내놓는 전망인가요?",
-   "options": [
-    "증권사",
-    "정부",
-    "회사 자신",
-    "신문사"
+    "상장",
+    "분할",
+    "반등",
+    "공시"
    ],
    "answer": 2,
-   "explain": "가이던스는 회사가 직접 밝히는 앞으로의 실적 전망이에요."
+   "explain": "크게 내린 뒤 다시 오르는 것을 반등이라고 해요."
+  },
+  {
+   "q": "수급은 무엇의 균형을 말하나요?",
+   "options": [
+    "사려는 힘과 팔려는 힘",
+    "회사의 빚과 재산",
+    "수입과 수출",
+    "금리와 물가"
+   ],
+   "answer": 0,
+   "explain": "수급은 주식을 사려는 힘(수요)과 팔려는 힘(공급)의 균형이에요."
+  },
+  {
+   "q": "외국인이 판 날에도 지수가 오를 수 있는 까닭은?",
+   "options": [
+    "외국인은 시장에 영향이 없어서",
+    "다른 투자자가 더 많이 사 줘서",
+    "그날 거래가 멈춰서",
+    "회사가 새로 생겨서"
+   ],
+   "answer": 1,
+   "explain": "한쪽이 팔아도 기관 같은 다른 쪽이 더 많이 사면 지수는 오를 수 있어요."
   }
  ],
  "stage": 3,
- "date": "2026-12-14",
- "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUFVoUXJNSVFTcldzdVQ5aFdfUzBYMFEtcHEtUGlDQ3FYUnJVRXFLU3lLWllMRlVlSVlNeTlKU2U4N1pkQ29NZ2lYZk1VU0pMcldEOWZR?oc=5",
+ "date": "2026-12-15",
+ "news_url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=203488",
  "verified": true,
  "sources": [
-  "https://www.morningstar.com/news/pr-newswire/20261207sf12731/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement",
-  "https://investors.micron.com/events-and-presentations/",
-  "https://www.hankyung.com/article/2026121368041",
-  "https://en.wikipedia.org/wiki/Earnings_guidance"
+  "https://www.newspim.com/news/view/20261214001063",
+  "https://biz.heraldcorp.com/article/10968985",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734527",
+  "https://www.3o3campus.co.kr/hub/supply-demand"
  ]
 }
