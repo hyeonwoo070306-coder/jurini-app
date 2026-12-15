@@ -1,61 +1,63 @@
 {
- "id": "ai-2026-12-15",
- "title": "외국인이 팔았는데 코스피는 왜 올랐을까요",
+ "id": "ai-2026-12-16",
+ "title": "물가가 내렸는데 핵심 물가는 왜 걱정일까요",
  "terms": [
-  "kospi_kosdaq",
-  "supply_demand",
-  "stock_index"
+  "ppi",
+  "core_inflation",
+  "inflation",
+  "interest_rate"
  ],
  "cards": [
-  "코스피가 지난 금요일 크게 내린 뒤 월요일에 다시 올랐어요. 이런 움직임을 반등이라고 해요.",
-  "그런데 외국인은 이날도 산 돈보다 판 돈이 많았어요. 이런 흐름이 며칠째 이어졌어요.",
-  "같은 날 기관은 판 돈보다 산 돈이 더 많았어요. 외국인이 판 주식을 다른 투자자가 받아 줬어요.",
-  "주식을 사려는 힘과 팔려는 힘의 균형을 수급이라고 해요. 한쪽이 팔아도 다른 쪽이 사면 오를 수 있어요.",
-  "다음에 증시 뉴스를 보면 외국인·기관 중 누가 샀고 팔았는지, 며칠째인지 함께 봐요."
+  "미국에서 11월 생산자물가(PPI)가 발표됐어요. 전체는 내렸지만 핵심 지수는 예상보다 높았어요.",
+  "생산자물가는 회사가 물건과 서비스를 팔 때 받는 가격의 변화예요. 소비자가 내는 가격과는 달라요.",
+  "핵심 물가는 값이 크게 출렁이는 식품과 에너지를 빼고 본 숫자예요. 물가의 큰 흐름을 보려고 써요.",
+  "핵심 물가가 높게 나오면 금리가 더 오를 수 있다는 걱정이 커져요. 이날 미국 증시도 내렸어요.",
+  "다음에 물가 뉴스를 보면 전체와 핵심이 어떻게 달랐는지, 예상과 비교해 어땠는지 함께 봐요."
  ],
  "quiz": [
   {
-   "q": "큰 하락 뒤 지수가 다시 오르는 것을 무엇이라고 하나요?",
+   "q": "생산자물가(PPI)는 무엇의 가격 변화를 보여 주나요?",
    "options": [
-    "상장",
-    "분할",
-    "반등",
-    "공시"
-   ],
-   "answer": 2,
-   "explain": "크게 내린 뒤 다시 오르는 것을 반등이라고 해요."
-  },
-  {
-   "q": "수급은 무엇의 균형을 말하나요?",
-   "options": [
-    "사려는 힘과 팔려는 힘",
-    "회사의 빚과 재산",
-    "수입과 수출",
-    "금리와 물가"
+    "회사가 물건을 팔 때 받는 가격",
+    "주식을 살 때 내는 수수료",
+    "집값의 전국 평균",
+    "직장인 월급의 평균"
    ],
    "answer": 0,
-   "explain": "수급은 주식을 사려는 힘(수요)과 팔려는 힘(공급)의 균형이에요."
+   "explain": "생산자물가는 회사가 만든 물건·서비스를 팔 때 받는 가격의 변화예요."
   },
   {
-   "q": "외국인이 판 날에도 지수가 오를 수 있는 까닭은?",
+   "q": "핵심 물가는 어떤 것들을 빼고 계산하나요?",
    "options": [
-    "외국인은 시장에 영향이 없어서",
-    "다른 투자자가 더 많이 사 줘서",
-    "그날 거래가 멈춰서",
-    "회사가 새로 생겨서"
+    "집값과 월세",
+    "식품과 에너지",
+    "옷과 신발",
+    "교육비와 병원비"
    ],
    "answer": 1,
-   "explain": "한쪽이 팔아도 기관 같은 다른 쪽이 더 많이 사면 지수는 오를 수 있어요."
+   "explain": "핵심 물가는 값이 크게 출렁이는 식품과 에너지를 뺀 숫자예요."
+  },
+  {
+   "q": "핵심 물가가 예상보다 높게 나오면 시장에서 커지는 걱정은?",
+   "options": [
+    "회사가 모두 사라진다는 걱정",
+    "거래소가 문을 닫는다는 걱정",
+    "금리가 더 오를 수 있다는 걱정",
+    "환율이 고정된다는 걱정"
+   ],
+   "answer": 2,
+   "explain": "물가가 높게 나오면 중앙은행이 금리를 더 올릴 수 있다는 걱정이 커져요."
   }
  ],
  "stage": 3,
- "date": "2026-12-15",
- "news_url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=203488",
+ "date": "2026-12-16",
+ "news_url": "https://www.etoday.co.kr/news/view/2661349",
  "verified": true,
  "sources": [
-  "https://www.newspim.com/news/view/20261214001063",
-  "https://biz.heraldcorp.com/article/10968985",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734527",
-  "https://www.3o3campus.co.kr/hub/supply-demand"
+  "https://www.bls.gov/news.release/ppi.htm",
+  "https://www.washingtontimes.com/news/2026/dec/15/wholesale-prices-ease-november-though-core-inflation-pressures-remain/",
+  "https://fredblog.stlouisfed.org/2026/06/why-exclude-food-and-energy-from-inflation-measures/",
+  "https://www.federalreserve.gov/faqs/economy_14419.htm",
+  "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/"
  ]
 }

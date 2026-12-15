@@ -129,6 +129,32 @@
    "sources": [
     "https://sgsg.hankyung.com/article/2024041927081"
    ]
+  },
+  {
+   "id": "ppi",
+   "term": "생산자물가지수(PPI)",
+   "definition": "회사가 만든 물건과 서비스를 팔 때 받는 가격이 얼마나 변했는지 보여 주는 숫자예요.",
+   "example": "공장에서 부품을 파는 값이 올랐다면 생산자물가가 오른 거예요.",
+   "why": "소비자 물가에 앞서 물가 흐름을 보여 주는 지표로 불려서, 금리 전망과 시장 분위기에 영향을 줘요.",
+   "category": "금리·물가·경기 (시장 흐름)",
+   "verified": true,
+   "sources": [
+    "https://fredblog.stlouisfed.org/2026/06/why-exclude-food-and-energy-from-inflation-measures/",
+    "https://www.bls.gov/news.release/ppi.htm"
+   ]
+  },
+  {
+   "id": "core_inflation",
+   "term": "핵심 물가",
+   "definition": "값이 크게 출렁이는 식품과 에너지를 뺀 물가예요. 물가의 큰 흐름을 보려고 써요.",
+   "example": "기름값이 갑자기 내려도 핵심 물가는 그대로일 수 있어요.",
+   "why": "중앙은행이 물가의 기본 흐름을 볼 때 참고해서, 금리 전망에 영향을 줘요.",
+   "category": "금리·물가·경기 (시장 흐름)",
+   "verified": true,
+   "sources": [
+    "https://fredblog.stlouisfed.org/2026/06/why-exclude-food-and-energy-from-inflation-measures/",
+    "https://www.federalreserve.gov/faqs/economy_14419.htm"
+   ]
   }
  ]
 }

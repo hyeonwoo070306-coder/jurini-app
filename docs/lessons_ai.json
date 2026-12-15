@@ -1775,6 +1775,69 @@
     "https://www.ebn.co.kr/news/articleView.html?idxno=1734527",
     "https://www.3o3campus.co.kr/hub/supply-demand"
    ]
+  },
+  {
+   "id": "ai-2026-12-16",
+   "title": "물가가 내렸는데 핵심 물가는 왜 걱정일까요",
+   "terms": [
+    "ppi",
+    "core_inflation",
+    "inflation",
+    "interest_rate"
+   ],
+   "cards": [
+    "미국에서 11월 생산자물가(PPI)가 발표됐어요. 전체는 내렸지만 핵심 지수는 예상보다 높았어요.",
+    "생산자물가는 회사가 물건과 서비스를 팔 때 받는 가격의 변화예요. 소비자가 내는 가격과는 달라요.",
+    "핵심 물가는 값이 크게 출렁이는 식품과 에너지를 빼고 본 숫자예요. 물가의 큰 흐름을 보려고 써요.",
+    "핵심 물가가 높게 나오면 금리가 더 오를 수 있다는 걱정이 커져요. 이날 미국 증시도 내렸어요.",
+    "다음에 물가 뉴스를 보면 전체와 핵심이 어떻게 달랐는지, 예상과 비교해 어땠는지 함께 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "생산자물가(PPI)는 무엇의 가격 변화를 보여 주나요?",
+     "options": [
+      "회사가 물건을 팔 때 받는 가격",
+      "주식을 살 때 내는 수수료",
+      "집값의 전국 평균",
+      "직장인 월급의 평균"
+     ],
+     "answer": 0,
+     "explain": "생산자물가는 회사가 만든 물건·서비스를 팔 때 받는 가격의 변화예요."
+    },
+    {
+     "q": "핵심 물가는 어떤 것들을 빼고 계산하나요?",
+     "options": [
+      "집값과 월세",
+      "식품과 에너지",
+      "옷과 신발",
+      "교육비와 병원비"
+     ],
+     "answer": 1,
+     "explain": "핵심 물가는 값이 크게 출렁이는 식품과 에너지를 뺀 숫자예요."
+    },
+    {
+     "q": "핵심 물가가 예상보다 높게 나오면 시장에서 커지는 걱정은?",
+     "options": [
+      "회사가 모두 사라진다는 걱정",
+      "거래소가 문을 닫는다는 걱정",
+      "금리가 더 오를 수 있다는 걱정",
+      "환율이 고정된다는 걱정"
+     ],
+     "answer": 2,
+     "explain": "물가가 높게 나오면 중앙은행이 금리를 더 올릴 수 있다는 걱정이 커져요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-16",
+   "news_url": "https://www.etoday.co.kr/news/view/2661349",
+   "verified": true,
+   "sources": [
+    "https://www.bls.gov/news.release/ppi.htm",
+    "https://www.washingtontimes.com/news/2026/dec/15/wholesale-prices-ease-november-though-core-inflation-pressures-remain/",
+    "https://fredblog.stlouisfed.org/2026/06/why-exclude-food-and-energy-from-inflation-measures/",
+    "https://www.federalreserve.gov/faqs/economy_14419.htm",
+    "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/"
+   ]
   }
  ]
 }
