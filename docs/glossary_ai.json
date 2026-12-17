@@ -155,6 +155,19 @@
     "https://fredblog.stlouisfed.org/2026/06/why-exclude-food-and-energy-from-inflation-measures/",
     "https://www.federalreserve.gov/faqs/economy_14419.htm"
    ]
+  },
+  {
+   "id": "nego",
+   "term": "네고(수출 회사가 파는 달러)",
+   "definition": "수출 회사가 수출로 번 달러를 원화로 바꾸려고 외환시장에 파는 거래예요.",
+   "example": "수출 회사가 받은 달러를 팔면 시장에 달러가 늘어 환율이 내리기 쉬워요.",
+   "why": "달러 공급이 늘면 환율이 내려가 원화 가치가 오르고, 수입 값과 해외 투자 환산액에 영향을 줘요.",
+   "category": "금리·물가·경기 (시장 흐름)",
+   "verified": true,
+   "sources": [
+    "https://biz.sbs.co.kr/article/20000353500",
+    "https://www.seoulfn.com/news/articleView.html?idxno=644846"
+   ]
   }
  ]
 }
