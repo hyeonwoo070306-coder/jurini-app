@@ -1958,6 +1958,68 @@
     "https://www.betanews.net/article/view/beta202612170173",
     "https://www.bok.or.kr/portal/main/contents.do?menuNo=200289"
    ]
+  },
+  {
+   "id": "ai-2026-12-19",
+   "title": "'네 마녀의 날'에는 왜 거래가 몰릴까요",
+   "terms": [
+    "quadruple_witching",
+    "trading_volume",
+    "stock_index",
+    "guidance"
+   ],
+   "cards": [
+    "18일 미국 증시는 '네 마녀의 날'이었어요. 지수는 올랐지만 마이크론은 크게 내렸어요.",
+    "네 마녀의 날은 지수 선물·지수 옵션·개별 주식 옵션·선물이 같은 날 만기가 되는 날이에요.",
+    "3·6·9·12월 셋째 금요일에 와요. 만기 전에 계약을 정리하려는 거래가 몰려 거래량이 늘기 쉬워요.",
+    "거래량이 늘어도 가격이 꼭 크게 움직이진 않아요. 마이크론은 다음 전망 때문에 따로 움직였어요.",
+    "다음에 이런 날이면 지수만 보지 말고, 개별 회사의 실적과 전망 뉴스가 있었는지 같이 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "'네 마녀의 날'은 보통 언제일까요?",
+     "options": [
+      "3·6·9·12월 첫째 월요일",
+      "3·6·9·12월 셋째 금요일",
+      "매달 마지막 날",
+      "매년 1월 1일"
+     ],
+     "answer": 1,
+     "explain": "선물·옵션이 함께 만기되는 날로, 3·6·9·12월 셋째 금요일이에요."
+    },
+    {
+     "q": "네 마녀의 날에 대한 설명으로 맞는 것은?",
+     "options": [
+      "주식이 꼭 크게 올라요",
+      "거래소가 문을 닫아요",
+      "선물·옵션 만기가 겹쳐 거래가 늘기 쉬워요",
+      "배당금을 주는 날이에요"
+     ],
+     "answer": 2,
+     "explain": "여러 계약이 같은 날 만기라 정리 거래가 몰려 거래량이 늘기 쉬워요. 가격 방향은 정해져 있지 않아요."
+    },
+    {
+     "q": "지수가 오른 날 한 회사만 크게 내렸다면 어떻게 이해하면 좋을까요?",
+     "options": [
+      "지수와 개별 회사는 같은 방향이어야 해요",
+      "그 회사만의 실적·전망 이유가 있을 수 있어요",
+      "뉴스가 틀린 거예요",
+      "그 회사는 상장폐지돼요"
+     ],
+     "answer": 1,
+     "explain": "지수는 여러 회사를 묶은 숫자라 회사마다 실적과 전망에 따라 다르게 움직일 수 있어요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-19",
+   "news_url": "https://www.news1.kr/world/usa-canada/6392226",
+   "verified": true,
+   "sources": [
+    "https://www.stocktitan.net/articles/quadruple-witching-december-2026",
+    "https://www.sofi.com/learn/content/what-is-quadruple-witching/",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=98177",
+    "https://www.news1.kr/world/usa-canada/6392226"
+   ]
   }
  ]
 }
