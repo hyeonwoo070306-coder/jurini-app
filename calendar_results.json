@@ -49,21 +49,21 @@
     "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
   },
   "2026-12-10:fomc": {
-    "summary": "연준이 기준금리를 0.25%p 올려 연 4.00~4.25%로 정했어요. 위원 12명 모두 찬성했어요.",
-    "impact": "기준금리가 오르면 대출 이자 부담이 커지고 예금 이자는 늘 수 있어요. 연준은 물가가 아직 높다고 보고, 물가를 목표(2%)로 되돌리려고 올렸다고 밝혔어요.",
-    "source": "연준(Federal Reserve)",
+    "summary": "연준이 기준금리를 0.25%포인트 올려 4~4.25%로 정했어요(12명 전원 찬성).",
+    "impact": "금리가 오르면 대출 이자가 늘고 기업이 돈을 빌리기 어려워져요. 물가를 잡으려는 결정이라 주식시장에는 부담이 될 수도 있고 안심이 될 수도 있어서, 앞으로 발표를 계속 지켜봐요.",
+    "source": "연준 통화정책 성명",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "vs": "hike"
   },
   "2026-12-10:us_cpi": {
-    "summary": "11월 미국 소비자물가는 한 달 전보다 0.1% 내렸고, 1년 전보다 3.7% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 2.9% 올랐어요.",
-    "impact": "한 달 전보다는 휘발유값이 내려 물가가 조금 내렸지만, 1년 전과 비교하면 아직 많이 오른 상태예요. 중앙은행이 금리를 정할 때 참고하는 중요한 자료예요.",
+    "summary": "11월 소비자물가는 1년 전보다 3.7% 올랐고, 한 달 전보다는 0.1% 내렸어요. 식품·에너지를 뺀 물가는 2.9% 올랐어요.",
+    "impact": "물건값이 1년 전보다 아직 꽤 비싸다는 뜻이에요. 특히 에너지 가격이 13.9% 올랐어요. 물가가 높으면 연준이 금리를 낮추기 어려워져요.",
     "source": "미국 노동통계국(BLS)",
-    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
   },
   "2026-12-10:AVGO": {
-    "summary": "브로드컴 4분기 매출 354억 달러로 작년 같은 분기보다 97% 늘었어요. 다음 분기 매출 전망은 약 387억 달러예요.",
-    "impact": "AI 반도체와 네트워크 장비를 파는 회사의 매출이 작년의 거의 두 배로 늘었어요. 회사는 배당금도 11% 올렸고, 다음 분기도 크게 늘 것으로 내다봤어요.",
+    "summary": "브로드컴 4분기 매출 354억 달러로 작년 같은 분기보다 97% 늘었고, 2026 회계연도 매출은 1065억 달러로 67% 늘었어요.",
+    "impact": "AI 반도체 등을 파는 회사의 매출이 작년의 거의 두 배가 됐어요. 현금도 분기 말 286억 달러로 늘었어요. 회사는 배당도 계속 주기로 했어요.",
     "source": "Broadcom IR",
     "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
   },
@@ -75,9 +75,9 @@
   },
   "2026-12-15:ORCL": {
     "summary": "오라클 2분기 매출 221억 달러로 작년 같은 분기보다 38% 늘었고, 클라우드 인프라 매출은 146% 늘었어요.",
-    "impact": "기업에 컴퓨터 서버를 빌려주는 사업이 크게 커졌어요. 회사는 올해 전체 매출 전망(900억 달러 이상)을 그대로 유지했고, 앞으로 받을 계약 잔액도 늘었다고 밝혔어요.",
+    "impact": "기업에 컴퓨터 서버를 빌려주는 사업이 아주 빠르게 커졌어요. 다만 설비에 큰돈을 써서 잉여현금흐름은 마이너스예요. 회사는 올해 매출 전망(900억 달러 이상)을 유지했어요.",
     "source": "Oracle IR",
-    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion"
   },
   "2026-12-18:MU": {
     "summary": "마이크론 2027회계연도 1분기 매출 636억 달러로 작년 같은 분기(136억 달러)보다 크게 늘었고, 순이익도 크게 늘었어요.",
