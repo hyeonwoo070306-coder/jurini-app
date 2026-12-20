@@ -2081,6 +2081,66 @@
     "https://www.stlouisfed.org/publications/regional-economist/2022/sep/making-sense-inflation-measures",
     "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
    ]
+  },
+  {
+   "id": "ai-2026-12-21",
+   "title": "유조선이 공격받으면 왜 물가가 걱정일까요",
+   "terms": [
+    "oil_price",
+    "inflation",
+    "interest_rate"
+   ],
+   "cards": [
+    "18일 뉴스예요. 중동 유조선 공격 걱정에 국제 유가가 한 주 동안 5% 넘게 올랐어요.",
+    "호르무즈 해협은 세계 석유의 약 5분의 1이 지나는 바닷길이에요. 여기가 위험하면 공급이 줄까 걱정돼요.",
+    "공급이 줄 것 같으면 유가가 먼저 올라요. 기름값은 운송비와 제품값에 들어가서 물가를 밀어 올릴 수 있어요.",
+    "물가 오름세가 오래가면 중앙은행이 기준금리를 높게 유지할 거란 걱정도 커져요.",
+    "다음에 비슷한 뉴스를 보면 실제로 기름이 못 오는지, 걱정만 커진 건지 나눠서 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "호르무즈 해협이 시장에서 자주 언급되는 이유는?",
+     "options": [
+      "세계 석유가 많이 지나가는 길이라서",
+      "세계 최대 주식시장이 있어서",
+      "환율을 정하는 곳이라서",
+      "반도체 공장이 모여 있어서"
+     ],
+     "answer": 0,
+     "explain": "세계 석유 소비량의 약 5분의 1이 이 해협을 지나가서, 여기가 위험해지면 공급 걱정이 커져요."
+    },
+    {
+     "q": "유가가 오르면 가장 먼저 커지기 쉬운 걱정은?",
+     "options": [
+      "물가가 오르는 것",
+      "실업률이 내리는 것",
+      "예금 이자가 없어지는 것",
+      "환전이 막히는 것"
+     ],
+     "answer": 0,
+     "explain": "기름값은 운송비와 제품값에 들어가서, 오르면 물가를 밀어 올릴 수 있어요."
+    },
+    {
+     "q": "유조선 공격 뉴스를 볼 때 함께 확인하면 좋은 것은?",
+     "options": [
+      "실제로 석유 수송이 막혔는지",
+      "회사 로고 색깔",
+      "주식시장 개장 시각",
+      "배당 지급일"
+     ],
+     "answer": 0,
+     "explain": "기사에서도 실제 수송은 비교적 안정적이라고 했어요. 걱정과 실제 차질은 나눠서 봐요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-21",
+   "news_url": "https://www.news1.kr/world/international-economy/6390945",
+   "verified": true,
+   "sources": [
+    "https://www.news1.kr/world/international-economy/6392230",
+    "https://www.eia.gov/todayinenergy/detail.php?id=4430",
+    "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/navigating-the-fog-of-war/"
+   ]
   }
  ]
 }
