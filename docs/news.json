@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
@@ -30,16 +30,16 @@
   },
   {
    "date": "2026-12-18",
-   "type": "good",
-   "title": "미국 증시 3대 지수가 사흘째 올랐지만 마이크론만 크게 내렸어요",
-   "impact": "대형주가 오르며 지수는 올랐어요. 반면 마이크론은 실적은 좋았지만 다음 전망이 아쉬워 팔자가 몰렸어요. 이날은 '네 마녀의 날'이라 거래도 많았어요.",
+   "type": "watch",
+   "title": "중동 유조선 공격 우려로 국제 유가가 한 주 동안 크게 올랐어요",
+   "impact": "배가 공격받으면 원유가 제때 오지 못할까 걱정이 커져 가격이 올라요. 기름값이 오르면 물가 부담이 커질 수 있어서 증시에도 지켜볼 일이에요.",
    "source": "뉴스1",
-   "url": "https://www.news1.kr/world/usa-canada/6392226",
+   "url": "https://www.news1.kr/world/international-economy/6390945",
    "terms": [
-    "stock_index",
-    "guidance"
+    "oil_price",
+    "inflation"
    ],
-   "learn": "지수는 여러 회사 주식을 묶은 숫자예요. 지수가 올라도 회사마다 전망에 따라 주가는 다르게 움직여요."
+   "learn": "유가는 원유 가격이에요. 기름은 운송비와 제품값에 들어가서 오르면 물가도 따라 오르기 쉬워요."
   },
   {
    "date": "2026-12-18",
@@ -530,6 +530,19 @@
   "LLY": [
    {
     "date": "2026-12-18",
+    "type": "good",
+    "title": "일라이 릴리가 먹는 비만약을 유럽 30개국에서 이달부터 내놓기 시작해요",
+    "impact": "주사 대신 알약으로 먹는 비만약을 팔 수 있는 나라가 크게 늘어요. 다만 나라마다 가격과 보험 적용이 달라서 실제 판매 결과는 지켜봐야 해요.",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPVUFwbWkxbUx4OEs5a3JVWkh5b1V3S2pqU3VIWnpiQ2R2MC0wRnVVdkxrVVlCeFBzT0ZLLURuSDJCelM2Q254ZHNQVlFfZ3lYWjhZUWNYZ0FSRHN2?oc=5",
+    "terms": [
+     "glp1",
+     "pipeline"
+    ],
+    "learn": "GLP-1은 식욕을 줄여 주는 비만·당뇨 약의 성분 계열이에요. 알약은 주사보다 쓰기 편해 더 많은 사람이 쓸 수 있어요."
+   },
+   {
+    "date": "2026-12-18",
     "type": "bad",
     "title": "경쟁사 노보 노디스크의 위고비 후속 비만약이 미국 FDA 승인을 받았어요",
     "impact": "일라이 릴리와 비만약 경쟁이 더 치열해졌어요. 환자를 두고 다투는 회사가 늘어난다는 뜻이에요.",
@@ -564,18 +577,6 @@
      "pipeline"
     ],
     "learn": "제약회사는 여러 신약 후보를 동시에 연구해요. 일부를 접는 일은 흔하지만 어떤 후보인지가 중요해요."
-   },
-   {
-    "date": "2026-12-16",
-    "type": "watch",
-    "title": "일라이 릴리가 먹는 비만약 EU 승인을 발표했다가 1시간여 만에 철회했어요",
-    "impact": "승인 소식이 사실인지 헷갈리게 돼 정확한 결과를 더 지켜봐야 해요. 먹는 비만약은 회사의 큰 기대 상품이에요.",
-    "source": "중앙일보",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBRW1NbWhlZFY5dzlVTlJ2a0ZRQ0x0c2JuXzlTbG5BcEVyeHNIWmtKdW5LRVVVWDhveU5CRVpkTmZ5RTFBYmJUVDdMck8tV3g4MWtaRkkwMDZ3YUE?oc=5",
-    "terms": [
-     "glp1"
-    ],
-    "learn": "GLP-1은 식욕을 줄여 주는 비만약 계열이에요. 먹는 약이 승인되면 더 많은 사람이 쓸 수 있어요."
    }
   ],
   "BRK.B": [
@@ -2961,6 +2962,19 @@
   ],
   "066570": [
    {
+    "date": "2026-12-19",
+    "type": "good",
+    "title": "LG전자의 신용등급 전망이 국내 신용평가 3사에서 모두 '긍정적'으로 올랐어요",
+    "impact": "회사가 빚을 잘 갚을 힘이 좋아질 거라고 본다는 뜻이에요. 돈을 빌릴 때 이자 부담이 줄어들 수 있어요.",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtNzFJRFYxMERtbkVNYTQzdC1ER2JmQkRvekxiZVQ2TFpieUpLRzFwaVhCTFc1VnczcGk3Z1JTYjJFYVRRZFNyb21NckJkMEdveGtqZ2lQSDFjTlpwNTBKM2hxeWk2ckU?oc=5",
+    "terms": [
+     "debt_ratio",
+     "interest_coverage"
+    ],
+    "learn": "이자보상배율은 번 돈으로 이자를 몇 번 낼 수 있는지 보여요. 높을수록 빚 갚을 힘이 든든해요."
+   },
+   {
     "date": "2026-12-18",
     "type": "watch",
     "title": "LG전자가 내년 전략 화두로 수익성 방어와 로봇 육성을 꼽았어요",
@@ -2997,22 +3011,22 @@
      "backlog"
     ],
     "learn": "수주잔고는 받아 놓았지만 아직 매출로 잡지 않은 일감이에요. 시간이 지나며 매출이 돼요."
-   },
-   {
-    "date": "2026-12-18",
-    "type": "good",
-    "title": "LG전자가 AI 데이터센터 냉각 수주 3조 원을 넘겼다는 분석이 나왔어요",
-    "impact": "AI 서버는 열이 많이 나서 식히는 장비가 꼭 필요해요. 가전 말고 새 먹거리가 커지고 있다는 뜻이에요.",
-    "source": "네이버 프리미엄콘텐츠",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGdBYm96cTdtWkgxQnFVUHhBczcyTndRRm4xRVZIbTNyS0FybTBTSHJGUzR6MWdZTDk3RDFlWHk2QUxyczNZSmc4dXp6RVR5eHpiOUQ0TGN4LWxIXzRidjF0dHhRSWtySVRLUW1EeE1WVlB0bnc4NmxLUW83RkpfRUFGZEhsOVBp?oc=5",
-    "terms": [
-     "data_center",
-     "backlog"
-    ],
-    "learn": "데이터센터는 서버가 모인 큰 건물이에요. 열을 식히는 장비 수요가 같이 늘어요."
    }
   ],
   "096770": [
+   {
+    "date": "2026-12-18",
+    "type": "watch",
+    "title": "SK이노베이션이 인천석화 지분 절반을 원유 거래 회사 비톨에 팔기로 했어요",
+    "impact": "지분을 팔아 돈이 들어오면 빚을 줄이는 데 도움이 돼요. 반면 정유 사업의 일부를 넘기는 거라 앞으로 사업 구조가 어떻게 바뀔지 지켜봐야 해요.",
+    "source": "더퍼블릭",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fNmRhd2ZKOWdSYTFCVi1ya21uMzJoVk4tNWFiNzVtSl9tbGFBZ2tYTWRpZWdOeWxuZ084RWVTc0RuYzMzeTIyRkh2ZzJYOVBhdklNQmVoRWlnOWNRNU1waXJja01kejNEZHpv0gFvQVVfeXFMTmN0SzBjSjFQWjBlR2FRcXZJdTlXMWY2UXo3R09IeTJWcHo1Qjh3eVUtU0lZd3lTUWFFTVlxbEg4NU9DOHBBT2kyckh0NTlZZWdGZzFreUNNdTA2ZkZkclpzLTZKUzR3Q0RlY1F2bnN3?oc=5",
+    "terms": [
+     "debt_ratio",
+     "refining"
+    ],
+    "learn": "부채비율은 갚아야 할 빚이 내 돈의 몇 배인지 보여요. 자산을 팔아 빚을 줄이면 이 숫자가 좋아질 수 있어요."
+   },
    {
     "date": "2026-12-18",
     "type": "watch",
@@ -3050,18 +3064,6 @@
      "merger"
     ],
     "learn": "합병은 주주들의 찬성이 필요해요. 큰 투자자가 반대하면 일정이 바뀔 수 있어요."
-   },
-   {
-    "date": "2026-12-17",
-    "type": "watch",
-    "title": "SK이노베이션이 인천석화 지분 절반을 비톨에 9200억 원에 팔고 함께 경영해요",
-    "impact": "돈을 확보하고 중동 의존을 줄이려는 결정이에요. 석유화학 경기가 좋아질지는 아직 몰라요.",
-    "source": "파이낸셜뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0WEZQX3ZNRkZBS1RVb2FtMlpodGd3LVhfUWNLcXc3TVpZUVdpcFRPZHBxQzB4MzdfU3JwUFZ1RUI1a1R0cGpPYzJDYmxLVEloM2o0UXdKZU1Edw?oc=5",
-    "terms": [
-     "mna"
-    ],
-    "learn": "지분 매각은 회사 일부를 파는 일이에요. 받은 돈을 어디에 쓰는지가 중요해요."
    }
   ],
   "000880": [
@@ -3222,6 +3224,19 @@
   "012330": [
    {
     "date": "2026-12-18",
+    "type": "watch",
+    "title": "현대모비스가 램프사업 분할을 예정대로 진행하고, 반대 주주 주식을 사서 대부분 없애기로 했어요",
+    "impact": "분할에 반대한 주주들이 주식을 사 달라고 해서 약 1.6조 원이 들어가요. 사 온 주식을 없애면 남은 주주의 몫이 커지지만, 큰돈이 나가는 점은 지켜봐야 해요.",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGSWEwTmRoYjgtMFdVd1ZNblBWdUF0U0s0cklQaW1MUXJ2dENPdlVqbDlUMGZlUEtXN3RqOUtuVFNzd21fOFVBMjI4NHNsMWlKRXcxRDRUdzJfTFZicUwxdkRjRDBSX3lQQ1NMQ9IBckFVX3lxTFBWdFNReVFFN2tQNmJOX09nY0E4Umg4bTdQSDY3aTlhaUxwWm9XVnliSGtaMWpVRWpKOTRIVTlpTTdCMmtyU3VCcDFZRWxNaEZFTFZjVml5TmNyZ2VLal9MUS1PVGtzZlE4SGw1V2dGaDE2dw?oc=5",
+    "terms": [
+     "share_cancellation",
+     "buyback"
+    ],
+    "learn": "주식을 없애는 소각은 전체 주식 수를 줄여요. 이익을 나눌 주식이 줄어 한 주당 몫이 커질 수 있어요."
+   },
+   {
+    "date": "2026-12-18",
     "type": "good",
     "title": "현대모비스가 램프 사업 분할을 예정대로 추진하고 1.6조 원 자사주를 소각할 계획이에요",
     "impact": "자사주를 없애면 남은 주식의 몫이 커져요. 사업 분할로 회사가 더 집중할 수 있어요.",
@@ -3257,18 +3272,6 @@
      "key_person_risk"
     ],
     "learn": "핵심 인물 리스크는 중요한 사람이 바뀔 때 생기는 불확실성이에요."
-   },
-   {
-    "date": "2026-12-11",
-    "type": "watch",
-    "title": "증권가가 현대모비스의 내년 영업이익을 4조 원 정도로 내다봤어요",
-    "impact": "전동화 회복과 로봇 부품이 성장을 이끈다는 전망이에요.",
-    "source": "중기이코노미",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lQ1BTS0FJWXQtb2pUeTVrTW1heTl1Ykc2dTdxSEFvOHhoOWpBelJvQnpOVEYyWG0wdmFyWW5QU1Z5SjkzS0EybTFYTHdsVGZkVnI1Y0M2SW9GYjR5WlpCQUZxSmZYcmFqWmc?oc=5",
-    "terms": [
-     "operating_income"
-    ],
-    "learn": "전망은 예측이라 실제 결과와 다를 수 있어요."
    }
   ],
   "051910": [
