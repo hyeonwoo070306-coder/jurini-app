@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
@@ -581,6 +581,19 @@
   ],
   "BRK.B": [
    {
+    "date": "2026-12-20",
+    "type": "watch",
+    "title": "버크셔 해서웨이가 델타항공 지분을 약 10.6%까지 늘렸어요",
+    "impact": "버크셔가 델타항공 주식을 또 사서 지분이 10%를 넘었어요. 10%가 넘으면 지분 변동을 더 빨리 공시해야 해서, 앞으로 버크셔의 움직임이 빨리 알려져요.",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQWUd1LTlnMGJyWUNoUGh5Zlg0U1VQY1NoeGNoZm5pVlk0OHE2Ym80d1FrSzdINFcyQ0RTMF8ydTRpNVZJVFY4RFRWcDdXeW1PY1hMRGQ1SGtwODFOakk0cVJLVUV5M1U?oc=5",
+    "terms": [
+     "disclosure",
+     "largest_shareholder"
+    ],
+    "learn": "공시는 회사나 큰 주주가 중요한 일을 투자자에게 알리는 거예요. 큰 주주가 지분을 늘리면 그 회사를 좋게 본다는 뜻일 수 있지만, 그 자체가 정답은 아니에요."
+   },
+   {
     "date": "2026-12-18",
     "type": "watch",
     "title": "버크셔 해서웨이가 자사주 매입과 주택 건설업체 인수에 나섰다는 소식이 나왔어요",
@@ -618,19 +631,6 @@
      "holding_company"
     ],
     "learn": "한 사람의 이름값이 큰 회사는 그 사람이 떠날 때 흔들릴 수 있어요. 이걸 핵심 인물 위험이라고 해요."
-   },
-   {
-    "date": "2026-11-28",
-    "type": "watch",
-    "title": "버크셔가 약 13조 원어치 자사주를 사들였고, 보험 이익은 크게 줄었어요",
-    "impact": "자기 회사 주식을 사면 남은 주식의 몫이 커져요. 다만 보험 쪽 이익이 줄어든 점은 지켜봐야 해요.",
-    "source": "코인리더스",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE04YXhkU1FzNTRpejdPWnBHUUJPOHMydGI5aWlvbHdEY1d1aVFTdGoxZ2QzN0dVbVpjZU0xbmF3YWU1QTVMMjdacTd3?oc=5",
-    "terms": [
-     "buyback",
-     "insurance_float"
-    ],
-    "learn": "자사주 매입은 회사가 자기 주식을 다시 사는 거예요. 보험 이익은 버크셔가 투자에 쓰는 돈의 바탕이에요."
    }
   ],
   "WMT": [
@@ -2651,6 +2651,19 @@
   ],
   "005930": [
    {
+    "date": "2026-12-20",
+    "type": "good",
+    "title": "삼성전자가 CES 2027에서 '비스포크 AI 콤보' 신모델을 공개해요",
+    "impact": "삼성전자는 가전도 많이 팔아요. 새 AI 가전을 내놓으면 가전 사업의 경쟁력을 보여줄 수 있어요. 다만 이 회사 이익은 아직 반도체 영향이 훨씬 커요.",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xWTRfelhoTllkNGFVTkNhRkhPQ251SmhtbHpFNWhTa0N4QkUtSjdCNWlJcHZkNWpjbU1VMkZQNTVTa0RSNE15QWpveGpSM09ZX1dDQUNja185MlVT?oc=5",
+    "terms": [
+     "revenue",
+     "market_share"
+    ],
+    "learn": "매출은 물건을 팔아 번 돈 전체예요. 신제품이 잘 팔려야 매출이 늘어요."
+   },
+   {
     "date": "2026-12-18",
     "type": "watch",
     "title": "삼성전자가 큰 이익을 냈는데 임원 연봉은 동결한다는 보도가 나왔어요",
@@ -2685,19 +2698,6 @@
      "moat"
     ],
     "learn": "해자는 경쟁사가 따라오기 어려운 회사의 강점이에요. 기밀이 새면 이 강점이 약해질 수 있어요."
-   },
-   {
-    "date": "2026-12-18",
-    "type": "bad",
-    "title": "삼성전자 임원실에서 기밀을 빼낸 직원 등 12명이 기소됐어요",
-    "impact": "회사 기술 정보가 새는 일은 경쟁력에 큰 위협이에요. 내부 통제를 어떻게 강화할지가 숙제예요.",
-    "source": "ESG경제",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KVkp3RzBRMkZQZWY5NGp5dk1IdktWRWlLeExUWkI1Y3JXdHM2eWptTnlXZEpXZzlMMFFkcjVTZkxsTm9tcG9XRWtGNFQxM1FIaEpoektFeGFiZzllLThYYzZLa0VFXzA1QmxQSA?oc=5",
-    "terms": [
-     "moat",
-     "disclosure"
-    ],
-    "learn": "해자는 경쟁사가 쉽게 따라오지 못하게 막는 장점이에요. 기술 기밀이 새면 이 장점이 약해질 수 있어요."
    }
   ],
   "005380": [
@@ -2805,6 +2805,19 @@
   ],
   "000270": [
    {
+    "date": "2026-12-20",
+    "type": "good",
+    "title": "기아 스포티지가 미국에서 올해 20만 대 판매를 눈앞에 뒀어요",
+    "impact": "한 차종이 미국에서 1년에 20만 대 가까이 팔렸다는 건 인기가 높다는 뜻이에요. 기아의 미국 매출을 받쳐 주는 힘이 돼요.",
+    "source": "매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaaGJJZVhlME9xVFFwQ1Z0OW9hVGUxZEFzUG9nSDhiWTIxNTBranhscmxOXzd1VkpyUXpmdmd1UEVENUtIRHNSUGQ5TW5JX1BOem1EM1d1QkRHQUt2dGtlUUpsZGo?oc=5",
+    "terms": [
+     "revenue",
+     "market_share"
+    ],
+    "learn": "시장점유율은 전체 판매 중 우리 회사 몫이에요. 한 차종이 많이 팔리면 점유율을 지키는 데 도움이 돼요."
+   },
+   {
     "date": "2026-12-18",
     "type": "watch",
     "title": "EU가 한국산 자동차 부품 관련 통상 문제를 다시 꺼내 정부 대응이 시험대에 올랐어요",
@@ -2841,18 +2854,6 @@
      "dividend_yield"
     ],
     "learn": "배당기준일은 이날 주주로 있어야 배당을 받는 날이에요. 날짜가 바뀌면 사는 시점도 달라져요."
-   },
-   {
-    "date": "2026-12-13",
-    "type": "watch",
-    "title": "현대차·기아 '셔클'이 상암 자율주행택시의 호출·관제를 맡아요",
-    "impact": "자율주행 서비스를 직접 운영해 보며 경험을 쌓는 일이에요. 수익이 날지는 더 봐야 해요.",
-    "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PeEVUcmkxaURicy1ZMmlubUZETUJQbG90OVo4RDlLWGhLbmZpZkxQS1J4ajdMTHlvNVZ6YlhycUw3RnJFZC1sWGhUWENOSUhyMTJ0LVNvVHN1b3hV?oc=5",
-    "terms": [
-     "tam"
-    ],
-    "learn": "새 시장은 커 보여도 돈이 되려면 시간이 걸려요."
    }
   ],
   "015760": [
