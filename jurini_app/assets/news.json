@@ -3,6 +3,19 @@
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
+   "date": "2026-12-21",
+   "type": "good",
+   "title": "코스피가 크게 올랐어요. 현대차가 15% 넘게 뛰고 기관이 사들였지만 외국인은 12일째 팔았어요",
+   "impact": "현대차그룹의 로봇 사업 기대가 커져 자동차주가 크게 올랐고, 기관 투자자가 많이 사서 지수를 끌어올렸어요. 외국인은 계속 팔고 있어서 다음에도 이어질지는 지켜볼 일이에요.",
+   "source": "알파경제",
+   "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=204820",
+   "terms": [
+    "kospi_kosdaq",
+    "stock_index"
+   ],
+   "learn": "코스피는 한국을 대표하는 큰 회사들의 주식 시장이에요. 한 회사가 크게 오르면 지수 전체도 같이 움직여요."
+  },
+  {
    "date": "2026-12-18",
    "type": "good",
    "title": "미국 증시가 사흘 연속 올라 한 주 동안 나스닥이 크게 올랐어요",
@@ -40,19 +53,6 @@
     "inflation"
    ],
    "learn": "유가는 원유 가격이에요. 기름은 운송비와 제품값에 들어가서 오르면 물가도 따라 오르기 쉬워요."
-  },
-  {
-   "date": "2026-12-18",
-   "type": "watch",
-   "title": "코스피는 거의 제자리, 외국인은 11거래일째 팔고 조선·자동차가 올랐어요",
-   "impact": "반도체가 쉬는 동안 조선·자동차로 돈이 옮겨 갔어요. 외국인이 계속 팔아 지수는 크게 오르지 못했어요.",
-   "source": "뉴스핌",
-   "url": "https://www.newspim.com/news/view/20261218000950",
-   "terms": [
-    "kospi_kosdaq",
-    "sector_rotation"
-   ],
-   "learn": "순환매는 오르던 업종이 쉴 때 돈이 다른 업종으로 옮겨 가는 일이에요. 지수가 제자리여도 안에서는 큰 움직임이 있어요."
   }
  ],
  "companies": {
@@ -2651,6 +2651,19 @@
   ],
   "005930": [
    {
+    "type": "watch",
+    "title": "삼성전자와 SK하이닉스의 4분기 이익이 사상 최대일 것으로 전망되지만 수요 둔화가 변수예요",
+    "impact": "메모리 반도체 값이 올라 이익이 커질 것으로 보여요. 다만 스마트폰·PC 수요가 줄면 다음 해 실적이 달라질 수 있어요.",
+    "source": "디지털데일리",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05blZRU25wWENzOHMwSlFtRVRzVXpTWXBEeUgyaXJRYU9YeTZfUS1hdkNlMGNYQnRyY2pha3lIRmpXS3o1aHJla3JxcjVJSEtxTUFzVEw0SUJRR3FBTDcwMFJ3?oc=5",
+    "terms": [
+     "memory",
+     "consensus"
+    ],
+    "learn": "컨센서스는 증권사들의 예상 평균이에요. 실제 실적이 이보다 좋은지 나쁜지에 따라 시장 반응이 달라져요.",
+    "date": "2026-12-21"
+   },
+   {
     "date": "2026-12-20",
     "type": "good",
     "title": "삼성전자가 CES 2027에서 '비스포크 AI 콤보' 신모델을 공개해요",
@@ -2686,21 +2699,21 @@
      "supply_demand"
     ],
     "learn": "수급은 사려는 쪽과 팔려는 쪽의 힘이에요. 외국인이 계속 팔면 팔려는 쪽이 더 센 상태예요."
-   },
-   {
-    "date": "2026-12-18",
-    "type": "bad",
-    "title": "삼성전자 임원실에서 기밀을 빼낸 직원 등 12명이 재판에 넘겨졌어요",
-    "impact": "회사 기술 정보가 새는 일은 경쟁력에 해가 될 수 있어요. 내부 보안을 어떻게 고칠지가 중요해요.",
-    "source": "ESG경제",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KVkp3RzBRMkZQZWY5NGp5dk1IdktWRWlLeExUWkI1Y3JXdHM2eWptTnlXZEpXZzlMMFFkcjVTZkxsTm9tcG9XRWtGNFQxM1FIaEpoektFeGFiZzllLThYYzZLa0VFXzA1QmxQSA?oc=5",
-    "terms": [
-     "moat"
-    ],
-    "learn": "해자는 경쟁사가 따라오기 어려운 회사의 강점이에요. 기밀이 새면 이 강점이 약해질 수 있어요."
    }
   ],
   "005380": [
+   {
+    "type": "good",
+    "title": "로봇 사업 기대로 현대차 주식이 하루에 크게 올랐고 그룹주도 함께 올랐어요",
+    "impact": "로봇 사업이 새 성장 거리가 될 거라는 기대가 모였어요. 기대가 실제 실적으로 이어질지는 아직 알 수 없어요.",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LYUFvUWg2UnpGdF9ZQk4zRkFPdWpnZFJLMzF5N3FKZS1VNWdNWmQ1YkhuQ3JpZ3V4c3p2MFBWUlJRZXhyMC1za3d1eEpfRVhvMWc?oc=5",
+    "terms": [
+     "market_cap"
+    ],
+    "learn": "시가총액은 회사 전체의 주식 값이에요. 기대가 커지면 시가총액이 빠르게 늘기도 해요.",
+    "date": "2026-12-21"
+   },
    {
     "date": "2026-12-18",
     "type": "watch",
@@ -2737,18 +2750,6 @@
      "market_share"
     ],
     "learn": "점유율은 시장 전체 중 우리 회사가 파는 비율이에요. 큰 시장에서 늘면 매출이 커져요."
-   },
-   {
-    "date": "2026-12-10",
-    "type": "watch",
-    "title": "기아가 직원에게 40만 원을 주자 현대차 노조가 같은 지급을 요구했어요",
-    "impact": "노사 갈등이 커질 수 있어요.",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWpNSml4S1AwenJ6UnZxWWxta1ZjZElSUm1nc3pqMVo1aE1VRDl3RlVwejRuM011bFZGeTNUS25QMUNKeC1zQVlDWFVoWGE5bnBFSFdhQk9VT1RSUUZwdDBrdl85N2J2d1VIbm5kY0tmMmNDSzE4YlZ1dU1YQUo5Mg?oc=5",
-    "terms": [
-     "operating_income"
-    ],
-    "learn": "노조 요구는 인건비와 생산 일정에 영향을 줄 수 있어요."
    }
   ],
   "034730": [
@@ -2805,6 +2806,18 @@
   ],
   "000270": [
    {
+    "type": "good",
+    "title": "기아가 CES 2027에서 다목적 차량과 로봇을 합친 물류 로봇을 공개한다고 해요",
+    "impact": "자동차를 만드는 데서 로봇·물류 사업으로 영역을 넓히려는 시도예요. 실제로 돈이 되는지는 앞으로 지켜봐야 해요.",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCak9nWkFhN01WYkROVC1LQ1dMaGVnWnhvb0ZJcUVXc09hRHg4NzNNNkJKSUxiT3RXbXBJcTBrNkk2Q0VsWVNnTFBYR2Q5NjRXejU1RFJEVlJscktI?oc=5",
+    "terms": [
+     "tam"
+    ],
+    "learn": "TAM은 한 사업이 커질 수 있는 시장 크기예요. 새 시장에 들어가면 성장할 자리가 늘어나요.",
+    "date": "2026-12-21"
+   },
+   {
     "date": "2026-12-20",
     "type": "good",
     "title": "기아 스포티지가 미국에서 올해 20만 대 판매를 눈앞에 뒀어요",
@@ -2841,19 +2854,6 @@
      "market_share"
     ],
     "learn": "전년 대비 성장은 1년 전과 비교한 변화예요. 점유율이 늘면 경쟁사보다 잘 팔린다는 뜻이에요."
-   },
-   {
-    "date": "2026-12-15",
-    "type": "watch",
-    "title": "기아가 연말 배당 기준일을 정하는 방식을 바꿨어요",
-    "impact": "배당받을 사람을 정하는 날짜를 내년에 이사회가 정하기로 했다는 공시예요. 배당 금액이 바뀐다는 뜻은 아니에요.",
-    "source": "데이터투자",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ybGFNWXJYUlRtbEFHbEpoWkw3RFdMbzNWRzFTMTJXZDBzbXdWcXpiSWtKXzdyVDlNYzMyUTMyUHo0NXFrY2FHakJVNU5DR1hzQkR2T0VpV1JydWo3V3Utc2RXanJMNUpMMi0tOXppaWE2Vjg?oc=5",
-    "terms": [
-     "ex_dividend",
-     "dividend_yield"
-    ],
-    "learn": "배당기준일은 이날 주주로 있어야 배당을 받는 날이에요. 날짜가 바뀌면 사는 시점도 달라져요."
    }
   ],
   "015760": [
@@ -3069,6 +3069,19 @@
   ],
   "000880": [
    {
+    "type": "good",
+    "title": "한화에어로스페이스가 방위사업청에서 8611억 원 규모 수주를 공시했어요",
+    "impact": "정해진 기간 동안 일감이 확보돼 매출이 안정적으로 늘 수 있어요.",
+    "source": "세이프머니",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GSzdOY0IteElWSFNYZ3lVUzJJVURQWFQ4dXFRQ1N6dHAtOFRYdldpS2x6Zy1JNXJMWks5NnZtTEk2eGtSd3lGTzB2VUlpY3U0RVNOTllaV2syblI1MV9IbWVwZ3BXMV8tbV9tcDhB?oc=5",
+    "terms": [
+     "backlog",
+     "defense"
+    ],
+    "learn": "수주잔고는 앞으로 처리할 계약 물량이에요. 이게 많으면 앞으로의 매출을 어느 정도 예상할 수 있어요.",
+    "date": "2026-12-21"
+   },
+   {
     "date": "2026-12-18",
     "type": "watch",
     "title": "한화가 자사주를 소각하는 흐름 속에서도 다시 자사주를 사들이는 이유가 조명됐어요",
@@ -3105,18 +3118,6 @@
      "satellite_internet"
     ],
     "learn": "수주잔고는 계약은 했지만 아직 매출로 못 잡은 일감이에요. 새 수주는 잔고를 늘려 줘요."
-   },
-   {
-    "date": "2026-12-11",
-    "type": "watch",
-    "title": "한화갤러리아가 파이브가이즈 운영권을 넘기고 지분 9%만 남겨요",
-    "impact": "적자 사업을 정리하는 움직임이에요.",
-    "source": "자본시장뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yU3RyclllVVNOTFJpa2toWURfazJWNl95LVVfY2VGWGRPemNoc2lhLVBCSlFDUGlfeDhZNk56Q3Y0eng0b0NscWhhN2hKcGVjWnQ4SjJzV3hlczFjejNFSHU0SE5Yakk?oc=5",
-    "terms": [
-     "mna"
-    ],
-    "learn": "지분을 팔아 사업에서 빠지면 그 사업의 손익이 사라져요."
    }
   ],
   "267250": [
@@ -3639,6 +3640,18 @@
   ],
   "000720": [
    {
+    "type": "bad",
+    "title": "현대건설 부산 공사 현장에서 중대재해가 발생해 2명이 다쳤어요",
+    "impact": "사망자는 없지만 중대재해는 공사 중단·조사로 이어질 수 있어요. 안전 문제는 건설사 평판과 비용에 영향을 줘요.",
+    "source": "파이낸스투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fejU1UEhQeEtVRWZGNVhNNzJtNjlwTEJRTkpGZDZYaXhTSExnM3F0QllUVHFYd2pBVWdJMG5raF91WFpGdUszUEZQRDA1SFJjbGJZanFuQnM0cmhiTHctRHQwaFdoZW4zZ1JRVg?oc=5",
+    "terms": [
+     "sga"
+    ],
+    "learn": "사고 조사·보상에 드는 비용은 이익을 줄일 수 있어요. 건설사는 안전 관리가 중요해요.",
+    "date": "2026-12-21"
+   },
+   {
     "date": "2026-12-19",
     "type": "good",
     "title": "현대건설이 도시정비 수주 15조 원을 넘어 역대 최대를 기록했어요",
@@ -3674,19 +3687,6 @@
      "backlog"
     ],
     "learn": "수주잔고는 받아 놓은 일감이에요. 공사 회사는 이 일감이 매출로 바뀌어요."
-   },
-   {
-    "date": "2026-12-17",
-    "type": "good",
-    "title": "현대건설이 광역철도 공사 계약금액을 약 1조 1,435억 원으로 늘려 공시했어요",
-    "impact": "큰 공사를 맡아 매출이 늘어날 바탕이 생겼어요. 공사는 몇 년에 걸쳐 나누어 매출로 잡혀요.",
-    "source": "한국투데이",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kOFJJZkluNDJVMEh5N2kxRl9kV1NGcktIa3JuRDhWREpzdERlbEhiSEVlTy1LWFN2QXB4Y2NOR1ZWdklJMm9Bek1aLWFRQ3RqeGlibE44R1FHU3FxY0lJRTlWLTY3VklHVnc?oc=5",
-    "terms": [
-     "backlog",
-     "disclosure"
-    ],
-    "learn": "수주는 공사를 따내는 거예요. 한꺼번에 돈이 들어오지 않고 공사가 진행되면서 조금씩 매출이 돼요."
    }
   ],
   "009540": [
