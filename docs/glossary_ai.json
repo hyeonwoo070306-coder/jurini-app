@@ -182,6 +182,19 @@
     "https://www.sofi.com/learn/content/what-is-quadruple-witching/",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98177"
    ]
+  },
+  {
+   "id": "cap_weighted",
+   "term": "시가총액 가중 지수",
+   "definition": "회사의 시가총액이 클수록 지수에 더 크게 반영해서 계산하는 주가지수예요.",
+   "example": "S&P 500과 나스닥 종합지수는 큰 회사일수록 지수에 미치는 힘이 커요.",
+   "why": "큰 회사 몇 곳이 지수를 이끌면 지수가 올라도 다른 많은 종목은 그대로일 수 있어요.",
+   "category": "주식 기본",
+   "verified": true,
+   "sources": [
+    "https://www.spglobal.com/spdji/en/education/article/sp-500-equal-weight-index-faq/",
+    "https://indexes.nasdaqomx.com/docs/methodology_comp.pdf"
+   ]
   }
  ]
 }
