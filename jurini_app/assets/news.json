@@ -1,40 +1,28 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
-   "date": "2026-12-21",
-   "type": "good",
-   "title": "코스피가 크게 올랐어요. 현대차가 15% 넘게 뛰고 기관이 사들였지만 외국인은 12일째 팔았어요",
-   "impact": "현대차그룹의 로봇 사업 기대가 커져 자동차주가 크게 올랐고, 기관 투자자가 많이 사서 지수를 끌어올렸어요. 외국인은 계속 팔고 있어서 다음에도 이어질지는 지켜볼 일이에요.",
-   "source": "알파경제",
-   "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=204820",
+   "date": "2026-12-22",
+   "type": "bad",
+   "title": "미국 의회가 AI 칩 중국 수출통제를 강하게 하자 기술주와 반도체주가 크게 흔들렸어요",
+   "impact": "중국에 반도체와 장비를 못 팔게 될까 걱정이 커지자 엔비디아·AMD·램리서치 같은 반도체 회사가 많이 내렸어요. 대통령 서명이 남아 있어 결과를 지켜봐야 해요.",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92blBXdDIwT0xlQlhIN2dOUUZRUjNfLUNJbDRCLUgyYlR6Ui1tbzQwb08yYjdkcG1sN1dOYkxWQS0zZEpXME4zNV9KM19SMGc0QUFZc191YlJjWTg?oc=5",
    "terms": [
-    "kospi_kosdaq",
+    "export_control",
+    "semiconductor",
     "stock_index"
    ],
-   "learn": "코스피는 한국을 대표하는 큰 회사들의 주식 시장이에요. 한 회사가 크게 오르면 지수 전체도 같이 움직여요."
+   "learn": "지수는 큰 회사가 많이 내리면 같이 내려가요. 수출규제 같은 정책 뉴스는 한 업종을 한꺼번에 흔들어요."
   },
   {
-   "date": "2026-12-21",
-   "type": "good",
-   "title": "미국 증시가 나흘 연속 올랐어요. 구글·메타 같은 큰 기술주가 이끌었어요",
-   "impact": "큰 기술주가 오르며 지수를 끌어올렸지만 반도체주는 약했어요. 값이 많이 떨어진 종목이 더 많아 시장 속은 아직 약하다는 말도 나와요.",
-   "source": "이비엔(EBN)",
-   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734966",
-   "terms": [
-    "stock_index",
-    "semiconductor"
-   ],
-   "learn": "주가지수는 여러 주식의 평균 움직임이에요. 큰 회사가 오르면 지수가 올라도 다른 종목은 안 오를 수 있어요."
-  },
-  {
-   "date": "2026-12-19",
+   "date": "2026-12-22",
    "type": "watch",
-   "title": "나스닥이 일주일 크게 올랐는데 외국인은 삼성전자·SK하이닉스를 3.4조 원어치 팔았어요",
-   "impact": "미국 기술주는 올랐지만 한국 메모리 회사는 반대로 팔렸어요. 마이크론의 조심스러운 전망 때문에 메모리 쪽만 걱정이 커진 영향으로 보여요.",
-   "source": "녹색경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZGd3ODNJVUY3NWY1NXhaNlhfYi1qZzVTT2lGSWZUclFJTlI2VTlaSElnLWc5cWduLVNtOElORDFyVFBQRTh5bG9TV3NKbkMyTjdWYXQxbTcxMmlKX25LT3prZ3pleE9M?oc=5",
+   "title": "외국인이 삼성전자·SK하이닉스를 많이 팔아 한국 증시 반등이 숙제로 남았어요",
+   "impact": "반도체 실적이 정점이라는 걱정과 미국의 중국 규제 소식이 겹쳐 외국인이 팔았어요. 두 회사는 코스피에서 비중이 커서 지수에도 영향을 줘요.",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vNWI5aHBjOE9WalNxdGhyQXVXMnFVWmU3WDM4RjRhd1FIRkxiOElSYmRyOTREWFZCbzdPaHgwM3llWXVYUmpRMVdYMTNrekpma0lfN1FuSlNERkhXUW9FQdIBeEFVX3lxTE5yVGctWWJ0eVo5SXJ4Tk9DV3NJSHVkX0JTaTg5eldrNjRPeDNhQlltQU5yM0pxMXN3VjNyVVpZZF9FVWZGRERDeG5Uby1JOV9jV3ozM1FqVVVKU2J6VWVtaXpNUV9uaVdTOENiOGtxTXdRZ0pxYTdseA?oc=5",
    "terms": [
     "kospi_kosdaq",
     "memory"
@@ -42,17 +30,17 @@
    "learn": "외국인이 팔면 그 주식은 내려가기 쉬워요. 코스피는 국내 대표 회사들의 주가를 묶은 지수예요."
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-22",
    "type": "watch",
-   "title": "중동 유조선 공격 우려로 국제 유가가 한 주 동안 크게 올랐어요",
-   "impact": "배가 공격받으면 원유가 제때 오지 못할까 걱정이 커져 가격이 올라요. 기름값이 오르면 물가 부담이 커질 수 있어서 증시에도 지켜볼 일이에요.",
-   "source": "뉴스1",
-   "url": "https://www.news1.kr/world/international-economy/6390945",
+   "title": "중동 해협 긴장으로 국제 유가가 오르고 에너지 회사들이 강세였어요",
+   "impact": "배가 공격받아 원유 운송이 막힐까 걱정되면 기름값이 올라요. 기름값이 오르면 물가 부담이 커질 수 있어서 증시에도 지켜볼 일이에요.",
+   "source": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXJ4S0tpYVVFQ0hJdlU2UFdUTzlLMk51Y3h3OFQwLUhWWjRMZHJ0dGxtWDJWNllDcDVTdHhxTHBVVW1tQUFDYURSSVNzVThkLUZkTkctSVJZSkJ5dXJtQnRYT29ZSm41cnpCSXh0MWdVblFqWEtXXzZIOUl4SG9rbQ?oc=5",
    "terms": [
     "oil_price",
     "inflation"
    ],
-   "learn": "유가는 원유 가격이에요. 기름은 운송비와 제품값에 들어가서 오르면 물가도 따라 오르기 쉬워요."
+   "learn": "유가는 물가에 영향을 줘요. 기름값이 오르면 운송비와 생활비가 올라 금리 전망에도 영향을 줄 수 있어요."
   }
  ],
  "companies": {
@@ -111,6 +99,19 @@
   ],
   "NVDA": [
    {
+    "date": "2026-12-22",
+    "type": "bad",
+    "title": "미국 신용평가사 S&P가 엔비디아의 신용등급을 한 단계 낮췄어요",
+    "impact": "신용등급은 빚을 잘 갚을 수 있는지 매기는 점수예요. 등급이 내려가면 돈을 빌릴 때 이자를 더 낼 수 있어요. 중국 수출을 둘러싼 안보 위험이 이유로 알려졌어요.",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHcFJYZGJ0bWRHTW9EM1lGcXRDVGxad3g5d1JJTS1rNDE5VUh2TUd1Tlp2cmxqMTdXTVFHcnVSVF9ua1RBcEt3dTFHdHFseUFsb2NVZjQzQ0RCbXI4MDV1UdIBYEFVX3lxTFBHcFJYZGJ0bWRHTW9EM1lGcXRDVGxad3g5d1JJTS1rNDE5VUh2TUd1Tlp2cmxqMTdXTVFHcnVSVF9ua1RBcEt3dTFHdHFseUFsb2NVZjQzQ0RCbXI4MDV1UQ?oc=5",
+    "terms": [
+     "export_control",
+     "semiconductor"
+    ],
+    "learn": "수출규제는 특정 나라에 물건을 못 팔게 막는 규칙이에요. 중국 매출이 큰 회사는 규제가 강해지면 위험이 커져요."
+   },
+   {
     "date": "2026-12-21",
     "type": "watch",
     "title": "미국 상원이 반도체 수출 규제를 강화하는 법안을 통과시켰어요",
@@ -145,19 +146,6 @@
      "export_control"
     ],
     "learn": "수출 통제는 나라가 특정 기술이나 제품을 다른 나라에 팔지 못하게 막는 거예요. 엔비디아 같은 칩 회사에 영향이 커요."
-   },
-   {
-    "date": "2026-12-15",
-    "type": "bad",
-    "title": "엔비디아가 중국 고객에게 일부 AI 칩 공급을 멈추겠다고 알렸어요",
-    "impact": "중국에 팔던 AI 칩 일부가 멈추면 그 지역 매출이 줄 수 있어요. 회사는 이유와 기간을 공식 설명하지 않았어요.",
-    "source": "한국경제",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5WHpuYzUxOTBxMjFmRHgtSXlsa0VkRzNZOVllc0RnQ05zVkZSX0ZId3BNdDdUTktlT243RFdIQlFwZHNIV3YyUHJ5aTJDOEpDbWEtZ2RVQkRLZw?oc=5",
-    "terms": [
-     "export_control",
-     "gpu"
-    ],
-    "learn": "수출 규제는 나라가 특정 제품을 다른 나라에 팔지 못하게 막는 거예요. 큰 시장이 막히면 매출 걱정이 생겨요."
    }
   ],
   "MSFT": [
@@ -214,6 +202,19 @@
   ],
   "GOOGL": [
    {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "구글이 검색은 늘었지만 AI 답변으로 돈 버는 건 아직 적다고 인정했어요",
+    "impact": "AI가 답해 주는 검색이 늘어도 광고를 붙이는 방법이 아직 자리 잡지 않았다는 뜻이에요. 구글은 검색 광고로 큰돈을 벌어서 이 부분이 중요해요.",
+    "source": "네이버 프리미엄콘텐츠",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVpMMVZCMFg2LU9GU2pYemdYTnpINVQtc3IzZ3FYX3V1R3pSWUlLcDJzc21XNjFXUXExeHB2bGtOMnpfUHpRYnhqa3JaMGdhb3VSU0ctakt1Z2NWb3FNYlVyeWpqRFlUVnJYQmtFZ2stNnNQTzFzT3VGZm9ybEFvcTJhSW9ySVplbXpkS3JYdUtCZw?oc=5",
+    "terms": [
+     "advertising_revenue",
+     "revenue"
+    ],
+    "learn": "광고 매출은 광고를 보여 주고 받는 돈이에요. 검색 방식이 바뀌면 광고로 버는 돈도 달라질 수 있어요."
+   },
+   {
     "date": "2026-12-21",
     "type": "good",
     "title": "구글의 새 AI 모델 Gemini Helium이 낮은 비용으로 좋은 평가를 받았어요",
@@ -250,19 +251,6 @@
      "cloud"
     ],
     "learn": "R&D는 연구개발비예요. 새 AI 모델처럼 신제품은 이런 투자에서 나와요."
-   },
-   {
-    "date": "2026-12-17",
-    "type": "good",
-    "title": "알파벳이 기업용 AI 에이전트 제미나이 미니를 내놨어요",
-    "impact": "회사들이 일을 맡길 수 있는 AI 도구예요. 구글이 기업 고객을 더 많이 모으는 데 도움이 될 수 있어요.",
-    "source": "이코노미블록",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xcG5CVkIzbXluUEVnS3kyREFnVldWX0pOZ0hmQlpVYlFGYmhiVWlQc0J1bE94RkdRTjFlWmdDSkctVU1icTVMY1h2blM?oc=5",
-    "terms": [
-     "cloud",
-     "subscription"
-    ],
-    "learn": "구독은 매달 돈을 내고 쓰는 방식이에요. 기업용 AI가 구독으로 팔리면 꾸준한 매출이 생겨요."
    }
   ],
   "AMZN": [
@@ -320,6 +308,19 @@
   ],
   "SPCX": [
    {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "스페이스X가 스타십 16차 시험비행을 순조롭게 마쳤어요",
+    "impact": "스타십은 사람과 짐을 우주로 보낼 큰 로켓이에요. 시험이 잘될수록 실제 발사 서비스를 시작할 날이 가까워져요.",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1pMV2tNa0dPaWpqUDVuRTJEVHkxRlMxVWRjbXNPbkU5cWpNVm9NR3B6S2xhcTRZdFJYMkRNQnBlSmVZMUtvd1N5bEpPd1F5Z2x2Z0RZT0F3NnhkMVBVZ09ETGctZEF1dERORUFjUWE5NXBEc09GbzlGaXFIc1djQw?oc=5",
+    "terms": [
+     "satellite_internet",
+     "capex"
+    ],
+    "learn": "로켓은 시험비행을 여러 번 해서 안전을 확인해요. 시험이 성공하면 사업이 한 걸음 나아갔다는 뜻이에요."
+   },
+   {
     "date": "2026-12-21",
     "type": "watch",
     "title": "스페이스X가 스타십 16차 시험발사를 미뤘어요",
@@ -355,18 +356,6 @@
      "ipo"
     ],
     "learn": "락업이 풀리면 팔 수 있는 주식이 늘어요. 시장에 나오는 물량이 많아지면 주식을 사려는 사람과 팔려는 사람의 균형이 흔들릴 수 있어요."
-   },
-   {
-    "date": "2026-12-18",
-    "type": "watch",
-    "title": "스페이스X와 테슬라가 합병을 연내 합의하려 한다는 보도가 나왔어요",
-    "impact": "합병은 두 회사가 하나로 합쳐지는 일이에요. 아직 확정된 것이 아니라 보도 단계라 회사의 공식 발표를 지켜봐야 해요.",
-    "source": "SeattleN",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxbzFORl9tSUFROGZlM1VHVTN5U3p0ZVBDX09GdkZ4ZUpqWWVUZjJ0ZXNMQTZvUzlVNVp1UEtyR3gwaXkyYTExMl9EdVlxTEtqcUstakJXYXNuSGdwRGhIVEV5LVhsQnZxRDV6Y25nc0M?oc=5",
-    "terms": [
-     "merger"
-    ],
-    "learn": "합병은 회사 둘이 하나가 되는 일이에요. 보도만으로는 확정이 아니어서 공식 발표가 중요해요."
    }
   ],
   "META": [
@@ -478,6 +467,19 @@
   ],
   "TSLA": [
    {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "테슬라의 11월 유럽 등록 대수가 크게 늘었지만 유럽 밖 시장은 줄었어요",
+    "impact": "유럽에서 다시 잘 팔리는 건 좋은 소식이에요. 하지만 다른 지역 판매가 줄었다면 전체 판매가 늘었다고 보기는 일러요.",
+    "source": "위키트리",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CMFBvYW5raHNnMENYTUxDT2dPbDAxV1J5YWxJNlBWcU9YMHRicUtMeHRTRWkwT3Z0SDhidEJSd0Y3LVhWeFVKVldZWWhaUG5CYzVGVG5R?oc=5",
+    "terms": [
+     "ev",
+     "yoy_qoq"
+    ],
+    "learn": "전년 대비(YoY)는 작년 같은 달과 비교한 거예요. 한 지역만 늘었는지 전체가 늘었는지 나눠서 봐야 해요."
+   },
+   {
     "date": "2026-12-18",
     "type": "watch",
     "title": "테슬라와 스페이스X가 합병을 연내 합의하려 한다는 보도가 나왔어요",
@@ -513,18 +515,6 @@
      "merger"
     ],
     "learn": "합병은 두 회사가 하나로 합치는 일이에요. 보도만으로는 확정이 아니라서 공식 발표를 기다려야 해요."
-   },
-   {
-    "date": "2026-12-17",
-    "type": "watch",
-    "title": "테슬라가 로봇 옵티머스의 초기 생산을 시작했다고 알려졌어요",
-    "impact": "사람처럼 움직이는 로봇을 직접 만들기 시작했다는 소식이에요. 실제로 얼마나 팔릴지는 아직 알 수 없어요.",
-    "source": "초이스스탁US",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzVVp1R2lsbFNJSHR4UW9JLU9taVNXbmdvcGVNZnVhYmh0aEM3WU1USnpwLU55Q3F4c0psTlhaNWt5ZThfT2FpWmt2UHhNd0llRThkdDZWMm5HRURzX3lQQWY1Y1Q5ZUE?oc=5",
-    "terms": [
-     "ev"
-    ],
-    "learn": "새 사업은 처음에는 돈이 안 되고 많이 써야 해요. 회사가 정말 돈을 벌게 되는지는 시간이 지나야 보여요."
    }
   ],
   "LLY": [
@@ -735,6 +725,19 @@
   ],
   "AMD": [
    {
+    "date": "2026-12-22",
+    "type": "bad",
+    "title": "미국 하원이 중국 반도체 수출통제 법안을 통과시켜 AMD도 흔들렸어요",
+    "impact": "AMD도 AI 반도체를 중국에 팔아 왔기 때문에 수출을 더 엄격히 막는 법이 생기면 팔 수 있는 곳이 줄어들 수 있어요. 아직 대통령 서명이 남아 있어요.",
+    "source": "TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNURQQzE1LWtabzdQWFVwRlZDWWZIOGhYMzRUbkZkOUx0cENocTNyWnJQVklzdGRpNHh5UFZBUlM0dXNPVVJaVk5fV0Y4OWpiWjlVM2VTQjJBZ3R4bjlVODY1T1FrWTczN0FPUXQwdTlXVE1RS0swTjdmU0ZVMUJwUGs3djFtUGJYQy1PVGF2OHREM2NFSmNrLWtwLUYzTVpBX0J2LTlGa0o3WTF0cl9WMmhnaWdiVEhDMkNVUnc2TkdGWWVZZDZKZTN0Yw?oc=5",
+    "terms": [
+     "export_control",
+     "gpu"
+    ],
+    "learn": "수출통제는 나라가 기술 제품을 다른 나라에 못 팔게 막는 거예요. 법이 확정되면 매출이 줄 수 있어서 시장이 먼저 반응해요."
+   },
+   {
     "date": "2026-12-17",
     "type": "good",
     "title": "미국 반도체지수가 이틀 새 크게 올라 엔비디아·AMD가 함께 크게 뛰었어요",
@@ -772,18 +775,6 @@
      "antitrust"
     ],
     "learn": "로펌의 조사는 문제가 있다고 확정된 게 아니에요. 회사가 공시로 알리는 내용을 함께 보세요."
-   },
-   {
-    "date": "2026-12-08",
-    "type": "bad",
-    "title": "AMD가 중국으로 AI 반도체를 수출하는 규제가 부담이라는 얘기가 나와요",
-    "impact": "중국에 팔 수 있는 물건이 줄면 매출에 영향이 갈 수 있어요. 규제 내용이 더 정해질 수 있어요.",
-    "source": "제민일보",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tVXk4M09fTTJ2MnRNMkxtbWk2R1RESFZLUjM0NVoyWFNydDZ0N0N4bTd5RVZ4M2FKeTRuZW9VTmNPMThDU0cwVFVvek8yVm04UFJDTDBTT1JhQ2JLNFZ0SERlUGcwZw?oc=5",
-    "terms": [
-     "export_control"
-    ],
-    "learn": "수출 규제는 나라가 특정 제품을 못 팔게 막는 거예요. 큰 시장이 막히면 매출에 부담이에요."
    }
   ],
   "MU": [
@@ -944,6 +935,19 @@
   ],
   "XOM": [
    {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "중동 선박 공격으로 브렌트유가 크게 올라 엑슨모빌에 관심이 쏠렸어요",
+    "impact": "브렌트유는 세계에서 많이 쓰는 원유 가격 기준이에요. 기름 값이 오르면 엑슨모빌 같은 회사의 수입이 늘 수 있지만, 전쟁 상황에 따라 흔들릴 수 있어요.",
+    "source": "TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ3FuSVdUUzctcVJ4VDNRUzRxSUJwOG51VXlFN3NTYm4xMWZtUEtJSzg1Y3htU2pubkFPQ0R0bFdiclVMaElyYkliWnNSSXRQUGN3eThERlk5TTJzWld4MHRjbE1LcWpwdTJLb0llWVBiRzNQT0xkZ2tncTRxV1k0bFE1Mi1iMlk1bWtkdC1LUkExNjQ0YUdOcndHNldfX21jV2tuRmlfWFdGdlJBTjVsUWlVdmUwaWIwOVFLS09vS1ZMTEwy?oc=5",
+    "terms": [
+     "oil_price",
+     "cyclical"
+    ],
+    "learn": "원유 가격은 전쟁이나 운송 문제 같은 뉴스에 빨리 변해요. 석유 회사는 그 영향을 바로 받아요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "대우건설이 엑슨모빌의 파푸아뉴기니 LNG 가스처리시설 공사를 따냈어요",
@@ -979,19 +983,6 @@
      "oil_price"
     ],
     "learn": "석유가 모자랄 걱정이 크면 유가에 웃돈이 붙어요. 공급이 정상으로 돌아오면 그 웃돈이 빠져요."
-   },
-   {
-    "date": "2026-12-14",
-    "type": "watch",
-    "title": "엑슨모빌이 대규모 LNG 투자를 추진한다고 파이낸셜타임스가 전했어요",
-    "impact": "에너지 공급망을 다양하게 하려는 계획이에요. 아직 추진 단계라 실제로 이뤄질지는 더 지켜봐야 해요.",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVUtwQi12SzlwWHRDYTJ2UjFMYS1acWRRNUMyWE4yRVhGbk5ZbGdsUjQ5bDF4MkxCdjdnNEp6aUN2YVRzWGQ4ZkZMeGpoUk9EMFEzSUJuME9IUzByUjJLUkhFdjVtUDNXNXhKSXRDM3h5ZEZwclVhMEd4aEtxRDhKcQ?oc=5",
-    "terms": [
-     "capex",
-     "oil_price"
-    ],
-    "learn": "설비투자(CAPEX)는 공장·설비에 쓰는 큰돈이에요. 투자가 성과로 돌아오기까지는 시간이 걸려요."
    }
   ],
   "MA": [
@@ -1153,6 +1144,19 @@
   ],
   "CVX": [
    {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "중동 해협 긴장으로 국제 유가가 오르자 에너지 회사들이 강세였어요",
+    "impact": "석유를 캐서 파는 회사는 유가가 오르면 같은 기름을 더 비싸게 팔 수 있어요. 하지만 긴장이 풀리면 유가가 다시 내려갈 수 있어 지켜볼 일이에요.",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXJ4S0tpYVVFQ0hJdlU2UFdUTzlLMk51Y3h3OFQwLUhWWjRMZHJ0dGxtWDJWNllDcDVTdHhxTHBVVW1tQUFDYURSSVNzVThkLUZkTkctSVJZSkJ5dXJtQnRYT29ZSm41cnpCSXh0MWdVblFqWEtXXzZIOUl4SG9rbQ?oc=5",
+    "terms": [
+     "oil_price",
+     "cyclical"
+    ],
+    "learn": "유가는 기름 값이에요. 석유 회사의 매출은 유가와 같이 움직이는 경우가 많아요."
+   },
+   {
     "date": "2026-12-17",
     "type": "watch",
     "title": "셰브론의 헤스 인수 이후 관련 회사 헤스 미드스트림이 이름과 종목코드를 바꿨어요",
@@ -1188,19 +1192,6 @@
      "oil_price"
     ],
     "learn": "유가가 오르면 석유 회사가 파는 기름의 값이 올라요. 반대로 소비자와 항공사에는 부담이 돼요."
-   },
-   {
-    "date": "2026-12-11",
-    "type": "bad",
-    "title": "국제 유가가 급락하자 셰브론 같은 에너지 회사가 약해졌어요",
-    "impact": "셰브론도 원유를 팔아 돈을 벌어요. 유가가 내리면 버는 돈이 줄 수 있어요.",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzByOGxkSjl2WHpOWHdaSC10MF9uNTN1SHVzTlhIU0JvaDRLNjFBTmJtWlRuZE9aRkJrRld6ckZ5WUcyT2VpVlBURXhVaE82M0ZaT192OGJyeU9RcFJQSkNyQ1l4RkcyZU9BMkRtYmE2RTdLM19HYmptM1ZvY2haZA?oc=5",
-    "terms": [
-     "oil_price",
-     "cyclical"
-    ],
-    "learn": "유가가 내리면 에너지 회사의 수입이 줄 수 있어서 함께 약해지는 일이 많아요."
    }
   ],
   "KO": [
@@ -1412,6 +1403,18 @@
   ],
   "MRK": [
    {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "머크와 모더나의 암 백신이 미국 FDA 우선심사 대상으로 지정됐어요",
+    "impact": "우선심사는 FDA가 중요한 신약을 더 빨리 검토해 주는 제도예요. 승인되면 머크가 새 암 치료제를 팔 수 있어요. 아직 승인이 난 건 아니에요.",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGFHNFFCZHRmYWlXWHAzbTNnMTAwWTdrdVVjZV84VzRwQk9yTjBZX0NucDlkYnM1Sjcyc3YwTHBaOFZHRDFHUk01Nks2RnpOSld4XzRxeXptQ29reGxtZWkta1RLalhnNXBrQ3BLVVFKVW1iTHI0TGlVYURGS2U5Rg?oc=5",
+    "terms": [
+     "pipeline"
+    ],
+    "learn": "신약 후보는 임상시험과 FDA 심사를 모두 통과해야 팔 수 있어요. 우선심사는 심사 속도가 빨라진다는 뜻이에요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "머크·모더나의 mRNA 암 백신이 방광암 2상에서도 긍정적 결과를 보였어요",
@@ -1446,19 +1449,6 @@
      "pipeline"
     ],
     "learn": "임상 3상은 사람 대상 마지막 시험이에요. 성공하면 정부 허가를 신청할 수 있어요."
-   },
-   {
-    "date": "2026-12-12",
-    "type": "good",
-    "title": "머크의 먹는 콜레스테롤약이 유럽에서 승인 권고를 받았어요",
-    "impact": "유럽 전문 위원회가 승인하라고 권했어요. 최종 승인은 따로 나와야 해서 결과를 더 봐야 해요.",
-    "source": "데일리바이트(DAILY BYTE)",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2NucFlWMllyR1laX29ZZTRnbVNsUzZKX2xqMDFWb25HSFh1U2NUbTBhbk1BcFlXLThtX2JGU3pZUElmZ1RmSnhlTEUyclBsVEk5UHBLSEY2UHcyWDN3N0g0eEVlVUZ6Mm14eFdJOXlyc2dVQkRJQlBOYUJzZmxZWEdsTGdvNlAwV0RlRmJWMTNfUQ?oc=5",
-    "terms": [
-     "pipeline",
-     "revenue"
-    ],
-    "learn": "신약이 팔리려면 나라마다 허가가 필요해요. 권고는 허가 직전 단계라 곧 결과가 나올 수 있어요."
    }
   ],
   "ORCL": [
@@ -1673,6 +1663,19 @@
   ],
   "GE": [
    {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "보잉 777X 비행시험이 많이 진행됐지만 GE 엔진 문제가 인증의 핵심이에요",
+    "impact": "GE 에어로스페이스가 만드는 777X용 엔진의 결함을 고쳐야 비행 허가를 받을 수 있어요. 해결이 늦어지면 엔진 납품도 늦어질 수 있어요.",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmxKQlhtbW9rSmZEU3A1X3dGNmxRS3pWUGd6VTlVWm5RM3dWYnhIeEdqd0pzQ1RYU0xCa2I5dE5OSmxOY0ZPM2x5MTRXTlVjUzN5YnV1SGJpZDVKcENld2NkRHF0MDJPZk8wYTZOdU5QZzJkYlB5Ym5YQy1uRFAtWEg3eWNuS0drYUYtMzVnMA?oc=5",
+    "terms": [
+     "supply_chain",
+     "backlog"
+    ],
+    "learn": "항공기는 안전 인증을 받아야 팔 수 있어요. 엔진 문제가 풀리지 않으면 비행기 납품이 늦어져요."
+   },
+   {
     "date": "2026-12-16",
     "type": "bad",
     "title": "GE 에어로스페이스가 만든 777X용 엔진의 수리 방안이 시험을 통과하지 못했다고 해요",
@@ -1709,19 +1712,6 @@
      "backlog"
     ],
     "learn": "애프터마켓은 제품을 판 뒤 부품·정비로 버는 돈이에요. 오래 꾸준히 나와요."
-   },
-   {
-    "date": "2026-12-08",
-    "type": "good",
-    "title": "대한항공·진에어가 GE의 비행 분석 시스템을 도입해요",
-    "impact": "비행기 데이터를 분석해 안전과 정비를 돕는 서비스예요. 장비 판매뿐 아니라 서비스 수입이 늘 수 있어요.",
-    "source": "데일리바이트",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWlxcE5kczVSVWVZT1c4TnRJNk5OSF9wYlFRXzc5M1ltckVfbkdHQ3IwUnkxZWd5aUJWa2dkckl1VEp2NTc4bi1lVVIxLUd4Z0c1VVVISFVmWXg0VnVYY09QaEl3eXRMTkctTVcyd2ZJZFRZWDd3UzBvdXQyLTFtSlprNldBN2NTWWR0NHp0ZlFNMndEMkE?oc=5",
-    "terms": [
-     "aftermarket",
-     "recurring_revenue"
-    ],
-    "learn": "애프터마켓은 비행기를 판 뒤 부품과 정비로 버는 돈이에요. 오래 이어져서 안정적이에요."
    }
   ],
   "INTC": [
@@ -1831,6 +1821,19 @@
   ],
   "AMAT": [
    {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "중국 수출통제 법안에 한국 장비주가 먼저 크게 떨어졌고 미국 장비주가 다음 차례로 지목됐어요",
+    "impact": "어플라이드 머티어리얼즈도 중국에 장비를 많이 팔아요. 트럼프 대통령 서명이 아직 안 나서 법이 실제로 시행될지 지켜봐야 해요.",
+    "source": "네이버 프리미엄콘텐츠",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU0l1ZnpBZzBQU0M3ZFZjcGs3bkZuOUg4UzBrQW9xaGx1Sjh5V1JMVWRsOVBMeVFkZFdlUml5bHE0eUNfa3FuYndrY0xnQktmVTk3NERIRUQzTlg1bXVPNTFKanhNVXRCMFRaTEZOVXhzY1FtQnhUcWJLZlNYQ0hJRF8zNGxONmRwR1VvVWJVdXpjRVZO?oc=5",
+    "terms": [
+     "export_control",
+     "semi_equipment"
+    ],
+    "learn": "법안은 국회를 통과해도 대통령이 서명해야 법이 돼요. 그래서 서명 전까지는 결과를 모르는 지켜볼 일이에요."
+   },
+   {
     "date": "2026-12-21",
     "type": "bad",
     "title": "미국 하원이 중국에 반도체 장비를 파는 것을 막는 법안 표결을 앞두고 있어요",
@@ -1867,19 +1870,6 @@
      "etf"
     ],
     "learn": "반도체를 만들려면 장비가 필요해요. 공장이 늘면 장비 회사가 먼저 혜택을 봐요."
-   },
-   {
-    "date": "2026-11-25",
-    "type": "watch",
-    "title": "어플라이드 머티어리얼즈가 중국 시장 불확실성 때문에 흔들렸어요",
-    "impact": "반도체 장비 회사는 중국 판매 비중이 커서 규제 소식에 민감해요.",
-    "source": "Investing.com 한국어",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tWjdtVDllVlJ1N3BYdTRnU3BEeTQ4NG5uLVUxNTc4UmtVbGdsc3pSWTRfTzF4dGE4UnIxZkpuSmJ0TXZvSUtqYVRKOFZYaW5hdy0tTHhiTkFQTHh0a2Z0OEZ0bEpCbkxSWDg1UnRGdjU4elR6MGJ3?oc=5",
-    "terms": [
-     "semi_equipment",
-     "export_control"
-    ],
-    "learn": "반도체 장비는 칩을 만드는 기계예요. 나라 간 규제에 영향을 많이 받아요."
    }
   ],
   "MS": [
@@ -1937,6 +1927,19 @@
   ],
   "LRCX": [
    {
+    "date": "2026-12-22",
+    "type": "bad",
+    "title": "램리서치가 중국 반도체 수출통제 법안 때문에 크게 흔들렸어요",
+    "impact": "램리서치는 반도체 만드는 장비를 팔아요. 중국에 장비를 못 팔게 되면 큰 고객을 잃을 수 있어서 걱정이 커졌어요. 법은 대통령 서명이 남아 있어요.",
+    "source": "TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOakI4N19XU2lsMFQxTUloMlkwUkRwczFfMHZSU3REclR3Tjl4d2dVcUk3N0EzNncybzZGbWNURS1LTmtrNi1HY1RubUl6NXB2ZkpPX2ZSVmluQ0s2cHV0LXkwRzZBVmd5a1ZKbG5XNFhPWGpJbzFXRVlINlkwbmxnakYwajE1YjNUU19GTURBZEtkYVRzak5ZbXBjOXBpSXVoUzNnbkNQVy1idjhfWHF6OEc2THQ?oc=5",
+    "terms": [
+     "export_control",
+     "semi_equipment"
+    ],
+    "learn": "반도체 장비 회사는 공장을 짓는 회사에 장비를 팔아요. 중국 고객이 큰 회사는 수출통제 뉴스에 특히 민감해요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "램리서치가 코트라와 함께 한국 반도체 소재·부품·장비 회사의 공급망 진출을 도와요",
@@ -1974,19 +1977,6 @@
      "semi_equipment"
     ],
     "learn": "금리가 오르면 회사가 돈을 빌려 투자하기 어려워져요."
-   },
-   {
-    "date": "2026-12-04",
-    "type": "bad",
-    "title": "AI 투자 걱정에 램리서치·어플라이드 등 반도체 장비주도 내렸어요",
-    "impact": "장비 회사는 반도체 공장이 장비를 들여야 돈을 벌어요. AI 투자가 줄면 공장 증설도 줄 수 있다는 걱정이 커졌어요.",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSE1ycFY1Z1QtQTlHbUJoNFBSeV84Nk1SMmhLWTFtLXBJTVNnR054Ny1yUWMtNU9rZzNjeVdoX2pJUk1mck9rVTkzdHdTMDVHRllQUlg5NHh0WDBYQ3YwYmU4c1YwMVViQl9ad1pnUG9penRQUzI3SFJCRnRFcWVvS0t6NkEtNDU5ZzFtMHpXOEMwOVc4TnlTN2ZhNVVyLUx0UEdPWnBYUXlPTFpUWG5zbWt5dWxyQjVzRGhBcWduaXk3VF9lbkV5bC0tRWg?oc=5",
-    "terms": [
-     "semi_equipment",
-     "capex"
-    ],
-    "learn": "설비투자는 회사가 공장·장비에 쓰는 돈이에요. 고객의 설비투자가 줄면 장비 회사 매출이 줄어요."
    }
   ],
   "CAT": [
@@ -2045,6 +2035,19 @@
   ],
   "PANW": [
    {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "팔로알토 네트웍스가 보안 회사 클러치 시큐리티 인수를 추진한다고 해요",
+    "impact": "회사를 사서 새 보안 기술을 얻으려는 거예요. 인수는 계약이 끝나야 확정되고 규모와 효과는 아직 지켜봐야 해요.",
+    "source": "Traders Union",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV2FMdVNtOTJTUEZZTE9taWlibnFrb1k3blVFcldnMXZTM1Vya0R3RXB1WmdtbmZMd2I3U20weEZZdmFwSUI5a2dEU3kwTHZib2QwNFVpUkdPdFRXR1cyeVhxd01IT3BmV19acEN3QXRvNS1aeWtwZ2lHUlhYMnhBRDMtUVI2TzRmVzU2V0NNTjI?oc=5",
+    "terms": [
+     "mna",
+     "cybersecurity"
+    ],
+    "learn": "인수합병(M&A)은 회사가 다른 회사를 사서 기술이나 고객을 얻는 일이에요. 비싸게 사면 부담이 될 수도 있어요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "AI 위협 때문에 기업이 보안에 돈을 더 쓸 거라는 기대가 나왔어요",
@@ -2080,19 +2083,6 @@
      "dilution"
     ],
     "learn": "희석은 주식 수가 늘어서 한 주의 몫이 줄어드는 거예요."
-   },
-   {
-    "date": "2026-12-09",
-    "type": "watch",
-    "title": "AI와 양자 기술 우려로 사이버보안 회사들이 다시 주목받고 있어요",
-    "impact": "보안 회사는 해킹 걱정이 커질 때 관심을 받아요. 하지만 너무 빨리 오르면 흔들릴 수도 있다는 경고도 있어요.",
-    "source": "재경일보",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pQkRVLWI4ekM0ZEtVY0hjQjljTjZNa25TRTc1NW5jdE44QVV3ZWtJSk1icnZraE9FVmlycnZDOWo2WDFWMjFtZE1Mdw?oc=5",
-    "terms": [
-     "cybersecurity",
-     "valuation"
-    ],
-    "learn": "밸류에이션은 회사 가치를 매기는 방식이에요. 기대가 크게 반영되면 작은 소식에도 흔들려요."
    }
   ],
   "TXN": [
@@ -2460,6 +2450,19 @@
   ],
   "LIN": [
    {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "린데의 신용등급이 올랐다는 소식이 나왔어요",
+    "impact": "신용등급이 오르면 돈을 빌릴 때 이자를 덜 낼 수 있고 재무가 튼튼하다는 평가를 받았다는 뜻이에요.",
+    "source": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUs5OTUwczI5ZHBvMldrWGlSWDJ0VXVlLVEzWXFzRlhNdzBmemZLbVJHUFo1VElEcEN0RzdXSjdnYks4V2pBSnVyaUVPT1JGMWlzak9zb0VsVXZYOHFZNlVzMDZWU1AzNGEzODFPc3EwbHZ0NmE3UXA1b3djQTMwZVJKMkU4dURFVTlB?oc=5",
+    "terms": [
+     "debt_ratio",
+     "interest_coverage"
+    ],
+    "learn": "신용등급은 빚을 잘 갚을 수 있는지 매긴 점수예요. 높을수록 안전하다는 뜻이에요."
+   },
+   {
     "date": "2026-12-01",
     "type": "watch",
     "title": "린데가 65억 달러 규모 신용공여 계약 2건을 맺었어요",
@@ -2486,14 +2489,6 @@
     "impact": "AI 반도체 공장이 늘수록 산업용 가스도 많이 필요해요.",
     "source": "Indian Chemical News",
     "url": "https://www.indianchemicalnews.com/gas/linde-posts-record-94-billion-quarterly-sales-32464"
-   },
-   {
-    "date": "2026-10-29",
-    "type": "bad",
-    "title": "구조조정 비용으로 순이익 12% 감소",
-    "impact": "일회성 비용이라 본업 실력과는 따로 봐야 해요.",
-    "source": "finsee.ai",
-    "url": "https://finsee.ai/earnings/lin/2026/q3/en/"
    }
   ],
   "ANET": [
@@ -2603,6 +2598,19 @@
   ],
   "IBM": [
    {
+    "date": "2026-12-21",
+    "type": "watch",
+    "title": "IBM이 주식과 채권을 나중에 팔 수 있도록 미국 당국에 일괄 신고서를 냈어요",
+    "impact": "일괄 신고서는 필요할 때 주식이나 채권을 발행해 돈을 모을 수 있게 미리 등록하는 서류예요. 실제로 얼마를 발행할지는 정해지지 않았어요.",
+    "source": "파이낸스투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lSnA1Z0NtQUs0UjV3WVphS0sxcm8yTHpFcXVMTUI3ckxVVTVMVUY1Qi1lN2hCbDd5OWt3dTlGSXE1bVRibDJUak8yckl5eXBtQk9MWkxwa2dnYmJmYnEtTTZpMjN1R29FdTJVMw?oc=5",
+    "terms": [
+     "dilution",
+     "disclosure"
+    ],
+    "learn": "주식을 새로 발행하면 기존 주주의 지분 비율이 줄어들 수 있어요. 이를 희석이라고 해요."
+   },
+   {
     "date": "2026-12-17",
     "type": "good",
     "title": "IBM과 아마존 클라우드(AWS)가 제휴를 맺었어요",
@@ -2639,21 +2647,22 @@
      "consensus"
     ],
     "learn": "매출은 회사가 물건이나 서비스를 팔아 번 돈이에요. 기술이 좋아도 매출이 되기까지는 시간이 걸려요."
-   },
-   {
-    "date": "2026-12-10",
-    "type": "watch",
-    "title": "IBM CEO가 양자 이후 보안 교체에 기업 IT 예산의 2%가 쓰일 수 있다고 말했어요",
-    "impact": "보안 교체가 늘면 소프트웨어 같은 다른 항목 예산이 줄 수 있어요.",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1ZqQlRmVzFXZzFYTk1tRXNZNkhYUGY2UXhtU0s5V3VpbzVscDFQaDBhMmpjYVBLZmZxaDBvZzFTemhMZ3duaEFuQTdjYU9JMUwtRjBxUFhldzFidGNGVmpWU1Z0cGpmOFU0ZWc5bFpwX1pLUEZUZnhleEJ2THU4QzN6WVZyMG9PRzRJWE03TQ?oc=5",
-    "terms": [
-     "cybersecurity"
-    ],
-    "learn": "예산은 정해져 있어서 한 곳에 많이 쓰면 다른 곳이 줄어요."
    }
   ],
   "005930": [
+   {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "외국인이 삼성전자와 SK하이닉스를 크게 팔았고 SK하이닉스가 두 배 넘게 많았어요",
+    "impact": "반도체 실적 정점 걱정과 미국 규제 소식 때문에 외국인이 팔았다고 해요. 한국 증시가 반등하려면 반도체 쪽 투자자 마음이 돌아와야 해요.",
+    "source": "데일리25",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40aHpLVGRFTTI0U2xaSXNLMWxyNkZpX0JNWGEybGo4UHd3SlRYRlo1NWJ6dHoyd1B5blU4YUFMSXlhVkFvZi1oRkNfckpRTUQ5cWZBS0VMTHIzeURaeXp5Z2Z0dnBkV2U2cXV6YjJB?oc=5",
+    "terms": [
+     "kospi_kosdaq",
+     "semiconductor"
+    ],
+    "learn": "삼성전자와 SK하이닉스는 코스피에서 비중이 커서 두 회사가 움직이면 지수 전체가 흔들려요."
+   },
    {
     "date": "2026-12-22",
     "type": "good",
@@ -2692,19 +2701,6 @@
     ],
     "learn": "컨센서스는 증권사들의 예상 평균이에요. 실제 실적이 이보다 좋은지 나쁜지에 따라 시장 반응이 달라져요.",
     "date": "2026-12-21"
-   },
-   {
-    "date": "2026-12-20",
-    "type": "good",
-    "title": "삼성전자가 CES 2027에서 '비스포크 AI 콤보' 신모델을 공개해요",
-    "impact": "삼성전자는 가전도 많이 팔아요. 새 AI 가전을 내놓으면 가전 사업의 경쟁력을 보여줄 수 있어요. 다만 이 회사 이익은 아직 반도체 영향이 훨씬 커요.",
-    "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xWTRfelhoTllkNGFVTkNhRkhPQ251SmhtbHpFNWhTa0N4QkUtSjdCNWlJcHZkNWpjbU1VMkZQNTVTa0RSNE15QWpveGpSM09ZX1dDQUNja185MlVT?oc=5",
-    "terms": [
-     "revenue",
-     "market_share"
-    ],
-    "learn": "매출은 물건을 팔아 번 돈 전체예요. 신제품이 잘 팔려야 매출이 늘어요."
    }
   ],
   "005380": [
@@ -2813,6 +2809,19 @@
   ],
   "000270": [
    {
+    "date": "2026-12-22",
+    "type": "bad",
+    "title": "현대차·기아의 11월 유럽 판매량이 1년 전보다 줄었어요",
+    "impact": "유럽에서 팔린 차가 작년 같은 달보다 줄었다는 뜻이에요. 유럽 시장 경쟁이 세졌는지 앞으로 판매가 회복되는지 지켜봐야 해요.",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ONHF4ZGpJLWdhTGI3SXdxZFhPblNXdGMwdmxCYTVJS3cxVzdfZEtHTlBKZ1JZY0NDblQ3QjJrbWgxTkQwaXpXaXJQN0QzeTBQeWRZZWtOazVOeEJm?oc=5",
+    "terms": [
+     "yoy_qoq",
+     "market_share"
+    ],
+    "learn": "전년 대비는 작년 같은 달과 비교한 수치예요. 계절 영향을 빼고 흐름을 볼 수 있어요."
+   },
+   {
     "type": "good",
     "title": "기아가 CES 2027에서 다목적 차량과 로봇을 합친 물류 로봇을 공개한다고 해요",
     "impact": "자동차를 만드는 데서 로봇·물류 사업으로 영역을 넓히려는 시도예요. 실제로 돈이 되는지는 앞으로 지켜봐야 해요.",
@@ -2848,19 +2857,6 @@
      "supply_chain"
     ],
     "learn": "공급망은 부품이 모여 완성품이 되는 길이에요. 무역 규칙이 바뀌면 이 길이 흔들려요."
-   },
-   {
-    "date": "2026-12-15",
-    "type": "good",
-    "title": "기아가 9개월 연속 성장했다는 보도가 나왔어요",
-    "impact": "현대차와의 격차를 줄이며 꾸준히 커지고 있다는 내용이에요.",
-    "source": "투데이e코노믹",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCbllqR0ZWbkdWclloVmhjWURNRC0zMDV4dTJqd1ZSRkx2dGVyZjJXMG95cGxnRDZyeUZyOF91anhpeG1MMEpEMDVLUlBkOXRYRHBYdmRBVllHTGVKWkVteXNrZUJvZnM?oc=5",
-    "terms": [
-     "yoy_qoq",
-     "market_share"
-    ],
-    "learn": "전년 대비 성장은 1년 전과 비교한 변화예요. 점유율이 늘면 경쟁사보다 잘 팔린다는 뜻이에요."
    }
   ],
   "015760": [
@@ -2916,6 +2912,19 @@
   ],
   "000660": [
    {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "외국인이 SK하이닉스를 삼성전자보다 두 배 넘게 팔았어요",
+    "impact": "반도체 실적이 정점이라는 걱정과 미국의 중국 규제 소식 때문에 외국인이 팔았다고 해요. 내년 코스피가 반등할지는 외국인이 다시 사는지에 달렸어요.",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmeU9qZk1qSGhzTDFKN3Z4X1l6WVFCQ3J6UnpDQVhCZjlnTkIzb0xxWUZtdnFvRWNLWWtrYTJ5aVZzbGdzdnFYN0RKcFpsbncyd3dWR1AwaER0cjZCa25ORdIBeEFVX3lxTE4yWW1JVjFCZEdiTm5BNTNsTTRnalZFUmRITnFFOXk4WElTVFAzai1aUG1mMXk4OC1ZNWc3TmhRaGVLUHg2UUFZV2ttcGRlODJVZ2lHcEQyWmFRaUFMVHZ1Y283cHJWbUNPRk9Vd2lBaUdEVEh5NTY3NA?oc=5",
+    "terms": [
+     "kospi_kosdaq",
+     "memory"
+    ],
+    "learn": "외국인 투자자는 한국 증시에서 큰 비중을 차지해요. 외국인이 많이 팔면 그 종목은 내려가기 쉬워요."
+   },
+   {
     "date": "2026-12-19",
     "type": "watch",
     "title": "미국 법원이 SK하이닉스 D램 소송 2건을 기각해 달라는 요청을 받아들이지 않았어요",
@@ -2953,18 +2962,6 @@
      "capex"
     ],
     "learn": "반도체 공장은 물과 전기를 아주 많이 써요. 환경 문제를 풀어야 공장을 계획대로 지을 수 있어요."
-   },
-   {
-    "date": "2026-12-17",
-    "type": "watch",
-    "title": "SK하이닉스가 대규모 자사주 매입을 마쳐서 회사가 사 주던 물량이 사라졌어요",
-    "impact": "회사가 사들이던 주식이 줄어 거래 흐름이 달라질 수 있어요. 추가 매입 여부는 아직 정해지지 않았어요.",
-    "source": "KBC광주방송",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBya1lxWU1kRUJfNUZKaDFWd0xaZDdrVUxTLXdzMTRyLUdTRHRrTWxxVUhYVkQzem1hUndVU3BuVFYwVG1UdTZfQjBNcEd2WlVVVW9rdmswcmRES2lyVmZUcmdR?oc=5",
-    "terms": [
-     "buyback"
-    ],
-    "learn": "자사주 매입은 회사가 자기 주식을 사는 일이에요. 끝나면 사 주던 큰 손이 빠지는 셈이에요."
    }
   ],
   "066570": [
@@ -3130,6 +3127,19 @@
    {
     "date": "2026-12-22",
     "type": "good",
+    "title": "한국신용평가가 HD현대 핵심 3사의 신용등급 전망을 모두 긍정적으로 올렸어요",
+    "impact": "조선과 정유 사업이 잘돼 빚 부담이 줄었다는 평가예요. 전망이 긍정적이면 나중에 신용등급이 오를 수 있어요.",
+    "source": "마켓인",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXNUJTVmJ6di1iNlNlZ25BTVd4cmcwVGdrc0FsVGYyaTdrazB0TF9YNG9qVENaLWVhUG1pWUxXS3B4VzlTSHRCbl9kOWdvaHJhcUxzblBHOFBCUWgxYXJaci0tWGFrV2Z6YWpadTk0bFU1QQ?oc=5",
+    "terms": [
+     "debt_ratio",
+     "net_cash"
+    ],
+    "learn": "신용등급 전망은 앞으로 등급이 오를지 내릴지 방향을 알려 줘요. 긍정적은 오를 가능성이 있다는 뜻이에요."
+   },
+   {
+    "date": "2026-12-22",
+    "type": "good",
     "title": "HD현대중공업이 이지스구축함 다산정약용함을 해군에 인도했어요",
     "impact": "약속한 배를 납품해 매출이 잡히는 단계에 왔어요. 방위산업 건조 실력을 보여주는 일이에요.",
     "source": "한국면세뉴스",
@@ -3164,21 +3174,22 @@
      "aftermarket"
     ],
     "learn": "애프터마켓은 제품을 판 뒤의 정비·부품 사업이에요. 꾸준히 돈이 들어와서 안정적이에요."
-   },
-   {
-    "date": "2026-12-18",
-    "type": "good",
-    "title": "HD현대중공업이 멕시코 원유 개발 회사와 약 2조 원 규모 공급계약을 맺었어요",
-    "impact": "큰 일감을 받았다는 뜻이에요. 매출로 잡히는 데는 시간이 걸려요.",
-    "source": "언론사",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sbGFkV1QyRjhPOE1QeFJwLXNhcXVaSGFlUTVqa3g1ZG5XWGlJcmVVOXJ6cVphbzVLQl9mV0NKUUZwamRRbG1FSFJIT2lSNVIyeThJdXdUZTRCSFZPazBqN3dDVWQ?oc=5",
-    "terms": [
-     "backlog"
-    ],
-    "learn": "수주잔고는 받아 놓은 일감이에요. 일감이 많으면 앞으로 몇 해 동안 매출을 기대할 수 있어요."
    }
   ],
   "005490": [
+   {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "POSCO홀딩스가 2,500억 원 규모 자사주를 사기로 했어요",
+    "impact": "회사가 자기 주식을 사면 시장에 도는 주식이 줄어서 주주에게 돌아가는 몫이 커질 수 있어요. 철강·리튬 업황이 아직 약해서 회사의 의지를 보여 주는 소식이에요.",
+    "source": "잡포스트",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vVUlMRlFDYUFKeTFUQXpQa2c5WTNtXzdKVXZVTUhVbEhKYS1WbzRiRHdXSHBlaXExRlUtVXhTOWF5YUNZa3N1RWt1SXlONG04Z0RiRkk1OERxN196MVoyY1lObzlsMFJjQ3dnbGVB0gFyQVVfeXFMT0puZXV3eVQxU1JVeV9HNW5ka2VjRXRwTHRGekJWUWJTOFZTbzhhVm1qR3JZTmlXdHR0U2tPeFZGXzBsaDZjaWpvcW5LUnRmOEVJVjUydmdZalpfYlU0NEJoS3FqYTdvV1daSDNvSXcycVJn?oc=5",
+    "terms": [
+     "buyback",
+     "share_cancellation"
+    ],
+    "learn": "자사주 매입은 회사가 자기 주식을 사들이는 거예요. 주주에게 이익을 돌려주는 방법 중 하나예요."
+   },
    {
     "date": "2026-12-17",
     "type": "bad",
@@ -3214,19 +3225,6 @@
      "supply_demand"
     ],
     "learn": "수요보다 공급이 많으면 가격이 내려가요. 철강과 리튬 모두 이런 영향을 받아요."
-   },
-   {
-    "date": "2026-12-13",
-    "type": "watch",
-    "title": "POSCO홀딩스가 광물 회사 MinPos 지분 30%를 약 1조 원에 취득했다고 알려졌어요",
-    "impact": "배터리 소재의 원료를 안정적으로 확보하려는 움직임이에요. 큰돈이 드는 만큼 효과는 시간이 지나야 보여요.",
-    "source": "비건뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pVElrbWdScGtCYkx6aWtDMG13MExNZGhVUHdERVpwcWY5cDJ5aEtESHp4c2VFMG9KRnpNcjBUS1hTM0FoLW5ZVFdidklWWHdJZW1MZk45WTRQM0I0SkRfWHZDYzNndw?oc=5",
-    "terms": [
-     "mna",
-     "supply_chain"
-    ],
-    "learn": "지분 인수(M&A)는 다른 회사 주인 몫을 사는 거예요. 산 값만큼 성과가 나는지가 중요해요."
    }
   ],
   "012330": [
@@ -3334,6 +3332,19 @@
   ],
   "001040": [
    {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "CJ CGV가 영화 어벤져스 개봉 효과로 특별관 흥행을 기대하고 있어요",
+    "impact": "SCREENX와 4DX 같은 특별관은 일반 상영관보다 표값이 비싸요. 큰 영화가 흥행하면 극장 매출과 이익이 늘 수 있어요.",
+    "source": "이코노미사이언스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tSnBKdENCX0kwSW00bDVxSm42enlwTzNGUHhremhpWmdZQXc2WUR2WlNKNHRBN2ZQZEZhZFEyNmRMbkhDaVRoak5CcnkxeDUxcVUyRUUtY2IzdkRRQU9TbkdwLXNhSWlxS2swUzQyMA?oc=5",
+    "terms": [
+     "revenue",
+     "operating_leverage"
+    ],
+    "learn": "영업 레버리지는 매출이 늘 때 이익이 더 크게 늘어나는 효과예요. 극장은 고정비가 커서 흥행하면 효과가 커요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "CJ CGV의 자회사 CJ포디플렉스가 1750억 원 투자를 받아 해외 확장에 나서요",
@@ -3369,19 +3380,6 @@
      "dilution"
     ],
     "learn": "유상증자는 새 주식을 팔아 돈을 모으는 일이에요. 주식 수가 늘면 기존 주주의 몫이 줄어들 수 있어요."
-   },
-   {
-    "date": "2026-12-15",
-    "type": "good",
-    "title": "CJ CGV의 3분기 영업이익이 2019년 이후 가장 컸다고 해요",
-    "impact": "영화관 사업이 코로나 이후 다시 회복하고 있다는 내용이에요.",
-    "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2NkV0RGM4REhRbDVKd28xRzBlWFI5WHpnU3RyQmlBUEdTVzFEM053RnlQaXhFN3NYX0VsTW1pSXRWVDc2WldUNFFDOGxEZWZyMDBSeTdjOXRpX2Nu?oc=5",
-    "terms": [
-     "operating_income",
-     "yoy_qoq"
-    ],
-    "learn": "영업이익은 본업으로 번 돈이에요. 가장 컸다는 건 과거보다 본업이 잘 돌아간다는 뜻이에요."
    }
   ],
   "028260": [
@@ -3699,6 +3697,19 @@
   ],
   "009540": [
    {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "HD현대가 빚보다 현금이 많은 순현금 상태가 됐다고 해요",
+    "impact": "순차입금은 빚에서 현금을 뺀 금액이에요. 순현금이 되면 빚 걱정이 크게 줄고 투자나 주주에게 돌려줄 여유가 생겨요.",
+    "source": "경인방송 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94NDRaNnJuOFRyVGh1MFdqY2NHNUFydC15VjhMZUtWbTRxeWxaMlNULTdvSXA2WVFPMGtpZWREaEtQWDlkVjl5Yy1yNGx4MGNLTXNHN3lWLThOX3N1cDZCWjdZLV_SAWhBVV95cUxQM2lMMmVVaWlIUkc1NEtTQTl0c3ozalhSclF5YzYxcjAxeV9TSlN5bTVrU0RFLW5SeDUzeHJvc0JBTEw4NVJCZEpXTEp5Y2lpQmhQaWFpNTZCMDFPVW9ZdExsRUl0aXpCcg?oc=5",
+    "terms": [
+     "net_cash",
+     "net_debt"
+    ],
+    "learn": "순현금은 가진 현금이 빚보다 많다는 뜻이에요. 재무가 튼튼하다는 신호로 읽혀요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "HD한국조선해양이 FPU 계약 금액을 1조 9,794억 원으로 정정했어요",
@@ -3736,21 +3747,22 @@
      "interest_coverage"
     ],
     "learn": "신용등급은 빚을 잘 갚을 능력을 나타내요. 전망이 긍정적이면 등급이 오를 가능성이 있다는 뜻이에요."
-   },
-   {
-    "date": "2026-12-17",
-    "type": "good",
-    "title": "LNG선 수주가 이어지고 미국 함정 수주 기대도 나오고 있어요",
-    "impact": "배를 주문받아 두면 몇 년간 일감이 생겨요. 미국 함정은 기대일 뿐 확정은 아니에요.",
-    "source": "매일신문",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rQWpCU2RVUUs5NUl3N1pOcE9oNWNjUFJ4YkxVNnQxN1p6SWc4UHV0ZHFPdEZZMEZzaUtoVllTVDhfWHdBQkJKU0hoNGlscGZEQjUzT1p3bVBMU0k5bFVhUzdR?oc=5",
-    "terms": [
-     "backlog"
-    ],
-    "learn": "조선사는 주문을 먼저 받고 몇 년에 걸쳐 배를 만들어요. 수주가 늘면 앞으로의 매출이 커져요."
    }
   ],
   "086280": [
+   {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "SK온과 현대글로비스가 북미 ESS 배터리 물류 협력을 맺었어요",
+    "impact": "ESS는 전기를 저장하는 큰 배터리예요. 현대글로비스는 이 제품을 미국으로 실어 나르는 일을 맡아 새 물류 매출을 기대할 수 있어요.",
+    "source": "인더스트리뉴스",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWdVdMUFdTM2RpbUlWTjRZbE13SHJsYVhiTUtMRTUyNlFDN3V4REJ3YkxRTU5zRWpNaHQ2d3RlaVF0RmNnQUM4RWlZLVdXeWNxamhDU3piNzVFTzNYRmtnRjNySFIzTXMtVldQSVlabnNFZw?oc=5",
+    "terms": [
+     "energy_storage",
+     "supply_chain"
+    ],
+    "learn": "물류는 물건을 만든 곳에서 파는 곳까지 옮기는 일이에요. 새 고객을 얻으면 운송 매출이 늘어요."
+   },
    {
     "date": "2026-12-18",
     "type": "watch",
@@ -3786,18 +3798,6 @@
      "cybersecurity"
     ],
     "learn": "해킹으로 공장이 멈추면 손실이 커요."
-   },
-   {
-    "date": "2026-12-06",
-    "type": "watch",
-    "title": "현대글로비스가 자동차 운반선 20척을 중국 조선소에 발주했다는 보도가 나왔어요",
-    "impact": "국내 조선소 도크가 꽉 차서 중국에 맡겼다는 분석이에요. 배가 늘면 운송 능력이 커져요.",
-    "source": "엠투데이",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiMkhEaV9JLXJqUTY0bzVia3VFd0FWZUoyaGFqcnBHcmZiMFQyd3JmZ0c2UDI5VVFlOXFrV1ZTTHVpMGJ1bWJxN0VDV3ZSOHUtNFRVWHluMURuQkpNSGRkdkFoRVcxLVNvTWdlNi1FMA?oc=5",
-    "terms": [
-     "capex"
-    ],
-    "learn": "설비투자는 배·공장 같은 설비에 쓰는 돈이에요. 앞으로 더 많이 실어 나를 준비예요."
    }
   ],
   "006800": [
@@ -3957,6 +3957,19 @@
   ],
   "097950": [
    {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "CJ제일제당의 비비고 밥상이 필리핀에도 들어가 네 번째 해외 시장이 됐어요",
+    "impact": "한국 음식을 더 많은 나라에 팔면 해외 매출이 늘 수 있어요. 새 시장에서 자리 잡는 데 시간이 걸릴 수 있어요.",
+    "source": "소비자가 만드는 신문",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sYS02dWgtYS1BODNkU3cwS3ZIU3daVXVzMkljZ3N1T09SNmlSd0UyWU01bWNSTEhlLTF4ZWViQmhKVEJOdEs1V0F0ZUFWR21PdlpaUWN3Tl9oV3VSb3ltR2sydG5MSXBNajBxSDZPdVUtaXc?oc=5",
+    "terms": [
+     "revenue",
+     "market_share"
+    ],
+    "learn": "시장점유율은 그 시장에서 우리 회사가 차지하는 비율이에요. 새 나라에서는 낮은 데서 시작해요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "CJ제일제당의 비비고 닭가슴살 만두가 올해 히트상품으로 뽑혔어요",
@@ -3993,21 +4006,22 @@
      "debt_ratio"
     ],
     "learn": "영업이익률은 매출에서 본업 이익이 차지하는 비율이에요."
-   },
-   {
-    "date": "2026-12-10",
-    "type": "good",
-    "title": "CJ제일제당이 가격 인상과 핵심 소재 업황 개선으로 이익이 조금씩 좋아질 거라는 전망이 나왔어요",
-    "impact": "전망이라 실제와 다를 수 있어요.",
-    "source": "알파경제",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pb2VOR2hWXzkzVVR2cnBjTy05MEdfSEkwdUU0NkN4ZzUtVlJNUjdkOHp3VUh5cnhZVXIzYy1BdnRYTE50SW9jaEEzLXNFSy1BQjJuSi13bEE3cTV5SXYwSW9kV2tOWlJGc1EzSEJB?oc=5",
-    "terms": [
-     "pricing_power"
-    ],
-    "learn": "가격을 올려도 잘 팔리면 가격 결정력이 있다고 해요."
    }
   ],
   "012450": [
+   {
+    "date": "2026-12-22",
+    "type": "watch",
+    "title": "한화에어로스페이스의 폴란드 천무 계약이 7조 3,800억 원으로 조정되고 2030년 6월에 끝나요",
+    "impact": "천무는 한국이 만든 로켓 발사 장비예요. 계약 규모와 일정이 조정됐다는 뜻으로 납품과 매출은 앞으로 천천히 이어져요.",
+    "source": "글로벌이코노믹",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlVDRDZscmM4YTFvQnBMU3BuYjcweFBkUl9kcmdLRExtdWhGUmtvVnRXYkRqZ2hwejhGd1N5ZnR4RUUyX1JmMlNKNjZUUGItX2tLSGlNNDNjMW5QS3hvbmNvLVJfSzA2b3VrWUl1S19aZHVrQlpzdTRqaTBxdjlRamNn?oc=5",
+    "terms": [
+     "backlog",
+     "defense"
+    ],
+    "learn": "수주잔고는 계약은 했지만 아직 납품하지 않은 일감이에요. 많을수록 앞으로 매출이 쌓일 가능성이 커요."
+   },
    {
     "date": "2026-12-18",
     "type": "good",
@@ -4045,22 +4059,22 @@
      "capex"
     ],
     "learn": "설비투자는 공장·장비에 쓰는 돈이에요. 지금은 비용이지만 나중에 매출로 돌아올 수 있어요."
-   },
-   {
-    "date": "2026-12-12",
-    "type": "watch",
-    "title": "한화가 미국 원잠 모듈 조선소 인수에 도전하고 있어요",
-    "impact": "경쟁이 치열한 인수전이라 결과는 아직 알 수 없어요.",
-    "source": "글로벌이코노믹",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQazV4VjQyVC10d0kweTczbGc3YnZFVTFyTlV1MjV3YmpLVjhtZi0yeDVtcTJEREUzWGNwZEt4YTJ2aFoxeTl0b3N4aGFJdzFLd0c2TFEwTUJaMXhnanpTaUFZYWpCTFpiZ2hoeDd3YzF2WkRGT21IaHE4c2lWVEhqME9R?oc=5",
-    "terms": [
-     "mna",
-     "defense"
-    ],
-    "learn": "인수합병(M&A)은 다른 회사를 사서 키우는 방법이에요. 성공하면 사업이 넓어져요."
    }
   ],
   "034220": [
+   {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "LG디스플레이가 CES에서 세계 최대 97인치 OLED 패널을 선보여요",
+    "impact": "OLED는 색이 선명한 화면이에요. 큰 화면을 값싸게 만들 수 있다면 중국 회사와 경쟁하는 데 도움이 돼요.",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01c2t3d1NDUXhMeWhtYXFXNFRiTHBwbFlKYnFnc3BLcTJQMk9jOE5Zc0ZtNjdGOTZrYy05MGRNeU9UMkdmS29XdnZqZWFaSjBQSGc3NmNB?oc=5",
+    "terms": [
+     "rnd",
+     "gross_margin"
+    ],
+    "learn": "제조원가를 낮추면 같은 값에 팔아도 남는 돈이 늘어요. 이를 매출총이익률이 오른다고 해요."
+   },
    {
     "date": "2026-12-17",
     "type": "good",
@@ -4096,22 +4110,22 @@
      "market_share"
     ],
     "learn": "경쟁이 심하면 가격과 이익이 영향을 받아요."
-   },
-   {
-    "date": "2026-12-09",
-    "type": "good",
-    "title": "LG디스플레이가 자동차용 OLED로 대한민국 기술대상 국무총리상을 받았어요",
-    "impact": "차에 들어가는 OLED 화면 기술을 인정받았어요. 수상이 곧 매출이 늘었다는 뜻은 아니에요.",
-    "source": "팝콘뉴스",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Xb3pmRl82MHpYTk5NQWdiSEpCZGRrTl93VjFLUkZpOWhUaFdnVDRtaUV5S2t2aUVEMTloNVNLMWFrbGhyLTZBYm1Gd0doM1hRcEIyajFqOWNxM3VWV0V2OGdBWG5YWTFFUDdVbVRnTdIBckFVX3lxTE5PS1dMdmx5cERHUzdoQzhXMDZ6cktBS1gxQ3dXMHU2eDNGMnhJRlg0dlVPeTcySWRlSjNmSDdoOW9NdW81YVZDLUd0ZnQzNURSTEVWZE01V1JQOXdSUGthcUtnck4wR0I4LTRfSW1wcmNCZw?oc=5",
-    "terms": [
-     "rnd",
-     "patent"
-    ],
-    "learn": "연구개발비는 새 기술에 쓰는 돈이에요. 기술력이 쌓이면 경쟁에 도움이 돼요."
    }
   ],
   "003490": [
+   {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "세계 항공 화물 운임이 높게 유지돼 통합 대한항공 화물 사업에 순풍이에요",
+    "impact": "화물기 운임이 높으면 같은 짐을 실어도 더 많이 벌어요. 아시아나 합병으로 화물 규모도 커졌어요.",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DMDJ0d1NhRktLN1F0V1hCM0E5YVZBb3F1aDQ3UDZENTFPZE5tcHRXOGRnOUhtYU1vanVYaTdHTzhVS1AxMF94cTRIZnlvSUZFSlZlUHZ3OHNLN3prR0lBa9IBeEFVX3lxTE9yNU9JdzUwemtsclh6T0UzdF9CbjdiY19yMU5hWWtUSnk1MDR2enRyZkFKMzhvNWp6V2ZGcUVQWlFaRTg2bnFiTVk2STV6T0NSZi05V2lIU1o3QlAwODFBZ3NpSElEVHZWN3V0d3BJZWRlYS1jLUh5TA?oc=5",
+    "terms": [
+     "cyclical",
+     "merger"
+    ],
+    "learn": "운임은 짐을 옮기는 값이에요. 경기나 수요에 따라 오르내려서 실적도 같이 움직여요."
+   },
    {
     "date": "2026-12-18",
     "type": "watch",
@@ -4149,22 +4163,22 @@
      "merger"
     ],
     "learn": "최대주주는 지분을 가장 많이 가진 주주예요. 회사의 큰 결정에 가장 큰 목소리를 낼 수 있어요."
-   },
-   {
-    "date": "2026-12-15",
-    "type": "watch",
-    "title": "아시아나항공이 38년 역사를 마무리하며 대한항공과의 통합이 이어져요",
-    "impact": "마일리지와 제휴카드 등이 하나로 합쳐지고 있어요. 통합 효과는 앞으로 지켜봐야 해요.",
-    "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jaWhBRWMyNjNCS25tS18xQjJvdTl0NHM3czMwU3ZTUURybHRMcXZ1VG9wejJvWHZmUUgzZGhNYU0wczVoX1BqdEVzdUNOVS1WSUVvSE95MEs5X1hl?oc=5",
-    "terms": [
-     "mna",
-     "economies_of_scale"
-    ],
-    "learn": "합병이 끝나면 비용을 나누고 노선을 정리할 수 있어요. 다만 합치는 데도 시간과 비용이 들어요."
    }
   ],
   "078930": [
+   {
+    "date": "2026-12-22",
+    "type": "good",
+    "title": "GS건설이 포스코이앤씨와 필리핀 도로 공사를 5,719억 원 규모로 수주했어요",
+    "impact": "공사를 따내면 몇 년에 걸쳐 매출로 잡혀요. 해외 공사는 비용이나 일정 변수를 챙겨야 해요.",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pU19MX3NvOTVSclF0MmFud2ZiOUFIVUJUQ0J0RGlSbzhMUTN2bWdRRnlrZnYzdEJ0ZWVPcWNicWN4U2hMREdDdlIyaXdMVXlZQmdRcFh6SlpGV1pM?oc=5",
+    "terms": [
+     "backlog",
+     "revenue"
+    ],
+    "learn": "수주는 공사 계약을 따내는 일이에요. 수주가 늘면 앞으로 매출이 늘 가능성이 커요."
+   },
    {
     "date": "2026-12-18",
     "type": "good",
@@ -4200,18 +4214,6 @@
      "backlog"
     ],
     "learn": "우선협상대상자는 계약을 가장 먼저 협상할 자격이에요. 아직 최종 계약은 아니에요."
-   },
-   {
-    "date": "2026-12-07",
-    "type": "good",
-    "title": "GS건설이 도시정비 수주 10조 원을 앞두고 11년 만에 최대 실적을 쓰고 있어요",
-    "impact": "재건축·재개발 일감이 쌓이면 앞으로 몇 년 매출이 든든해요. 다만 빚 부담도 같이 봐야 해요.",
-    "source": "아이뉴스24",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qVDljNDNCcUhHSTFvd3dMV1JQWUpjYmI3aEZqXzFfZVJQWmRGQTVnMTdPWkZhOUFJdGQzeFlrZk5WUUd5Qll0ZEVqVQ?oc=5",
-    "terms": [
-     "backlog"
-    ],
-    "learn": "수주는 공사를 따내는 일이에요. 따낸 공사가 매출로 잡히기까지 시간이 걸려요."
    }
   ]
  }
