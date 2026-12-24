@@ -195,6 +195,19 @@
     "https://www.spglobal.com/spdji/en/education/article/sp-500-equal-weight-index-faq/",
     "https://indexes.nasdaqomx.com/docs/methodology_comp.pdf"
    ]
+  },
+  {
+   "id": "tariff",
+   "term": "관세",
+   "definition": "다른 나라에서 들여오는 물건, 즉 수입품에 붙는 세금이에요.",
+   "example": "관세가 붙으면 수입한 부품과 물건을 들여오는 비용이 늘어날 수 있어요.",
+   "why": "관세가 바뀌면 수출입 기업의 비용과 이익이 달라질 수 있어서 기업 뉴스에 자주 나와요.",
+   "category": "금리·물가·경기 (시장 흐름)",
+   "verified": true,
+   "sources": [
+    "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2034&ccfNo=3&cciNo=1&cnpClsNo=1",
+    "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8"
+   ]
   }
  ]
 }

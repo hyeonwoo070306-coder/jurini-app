@@ -1,62 +1,62 @@
 {
- "id": "ai-2026-12-23",
- "title": "반도체 '정점' 걱정, 사이클이 뭘까요",
+ "id": "ai-2026-12-24",
+ "title": "미·중 무역휴전이 길어지면 왜 반가울까요",
  "terms": [
-  "memory",
-  "cyclical",
-  "supply_demand",
-  "kospi_kosdaq"
+  "tariff",
+  "export_control",
+  "stock_index"
  ],
  "cards": [
-  "22일 외국인이 삼성전자·SK하이닉스를 크게 팔았어요. 메모리 가격이 정점에 가깝다는 걱정이 이유로 꼽혔어요.",
-  "메모리 반도체는 수요와 공급에 따라 가격이 오르내려요. 이런 흐름이 되풀이되는 걸 '사이클'이라고 해요.",
-  "값이 오르면 회사들이 공장을 늘려요. 공급이 늘면 값이 다시 내려갈 수 있어서 사이클이 생겨요.",
-  "'정점'은 값이 더는 빨리 오르지 않는다는 뜻일 수 있어요. 바로 떨어진다는 뜻은 아니에요.",
-  "비슷한 뉴스를 보면 제품 가격, 재고, 공장 증설 소식을 함께 보며 사이클의 어디쯤인지 살펴봐요."
+  "미국과 중국이 1월에 끝날 무역휴전을 내년 7월 10일까지 6개월 늘렸어요. 뉴욕 증시 3대 지수가 모두 올랐어요.",
+  "관세는 수입품에 붙는 세금이에요. 두 나라는 서로 관세를 낮춘 채로 지내기로 한 약속을 이어 가요.",
+  "관세가 낮으면 기업이 물건을 사고팔 때 드는 비용과 걱정이 줄어요. 그래서 시장 분위기가 좋아지기 쉬워요.",
+  "다만 이번 연장에 칩 수출통제는 빠져 있어요. 그래서 반도체 회사는 다른 업종만큼 힘을 내지 못했어요.",
+  "다음에 무역 뉴스를 보면 관세 같은 비용 문제와 수출통제 같은 판매 금지 문제를 나눠서 살펴봐요."
  ],
  "quiz": [
   {
-   "q": "메모리 반도체 가격이 오르내림을 되풀이하는 흐름을 뭐라고 할까요?",
+   "q": "관세는 무엇일까요?",
    "options": [
-    "사이클",
-    "배당",
-    "액면분할",
-    "상장"
+    "수입품에 붙는 세금",
+    "회사가 주주에게 주는 돈",
+    "나라가 빌려주는 대출",
+    "주식을 거래하는 수수료"
    ],
    "answer": 0,
-   "explain": "수요와 공급에 따라 가격이 오르고 내리기를 되풀이하는 흐름을 사이클이라고 해요."
+   "explain": "관세는 다른 나라에서 들여오는 물건, 즉 수입품에 붙는 세금이에요."
   },
   {
-   "q": "값이 오른 뒤 회사들이 공장을 크게 늘리면 어떤 일이 생기기 쉬울까요?",
+   "q": "관세가 낮게 유지되면 기업에 어떤 변화가 생기기 쉬울까요?",
    "options": [
-    "공급이 늘어 값이 내려가기 쉬워요",
-    "값이 반드시 계속 올라요",
-    "수요가 저절로 늘어요",
-    "사이클이 사라져요"
+    "물건을 사고팔 때 드는 비용 부담이 줄어요",
+    "세금을 한 푼도 안 내요",
+    "모든 회사의 이익이 똑같아져요",
+    "수입이 완전히 금지돼요"
    ],
    "answer": 0,
-   "explain": "공급이 수요보다 빨리 늘면 값이 내려가기 쉬워요. 이 때문에 사이클이 생겨요."
+   "explain": "관세가 낮으면 수입·수출 비용 부담이 줄어서 기업의 걱정이 덜어져요."
   },
   {
-   "q": "증권가에서 '가격 정점 우려'가 나왔다는 말의 올바른 해석은?",
+   "q": "이번 무역휴전 연장에서 반도체 회사들이 다른 업종만큼 힘을 내지 못한 이유로 알맞은 것은?",
    "options": [
-    "값이 오르는 속도가 느려질 수 있다는 걱정이에요",
-    "내일 값이 반드시 떨어져요",
-    "회사가 문을 닫아요",
-    "모든 반도체 회사가 적자예요"
+    "칩 수출통제 문제는 연장에 포함되지 않았어요",
+    "미국 증시가 문을 닫았어요",
+    "관세가 크게 올랐어요",
+    "중국이 휴전을 끝냈어요"
    ],
    "answer": 0,
-   "explain": "정점은 오르는 속도가 꺾일 수 있다는 뜻이고, 곧바로 값이 떨어진다는 확정이 아니에요."
+   "explain": "휴전 연장에 칩 수출통제는 포함되지 않아서 반도체 회사는 여전히 걱정거리가 남아 있었어요."
   }
  ],
- "stage": 3,
- "date": "2026-12-23",
- "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vNWI5aHBjOE9WalNxdGhyQXVXMnFVWmU3WDM4RjRhd1FIRkxiOElSYmRyOTREWFZCbzdPaHgwM3llWXVYUmpRMVdYMTNrekpma0lfN1FuSlNERkhXUW9FQdIBeEFVX3lxTE5yVGctWWJ0eVo5SXJ4Tk9DV3NJSHVkX0JTaTg5eldrNjRPeDNhQlltQU5yM0pxMXN3VjNyVVpZZF9FVWZGRERDeG5Uby1JOV9jV3ozM1FqVVVKU2J6VWVtaXpNUV9uaVdTOENiOGtxTXdRZ0pxYTdseA?oc=5",
+ "stage": 2,
+ "date": "2026-12-24",
+ "news_url": "https://economybloc.com/article/131957/",
  "verified": true,
  "sources": [
-  "https://www.topstarnews.net/news/articleView.html?idxno=16306821",
-  "https://jhub.co.kr/news/%EB%AA%A8%EA%B1%B4%EC%8A%A4%ED%83%A0%EB%A6%AC-dram-%EA%B3%84%EC%95%BD%EA%B0%80-%EC%83%81%EC%8A%B9%EB%A5%A0-2026%EB%85%84-4%EB%B6%84%EA%B8%B0-%EC%A0%95%EC%A0%90-%EA%B0%80%EB%8A%A5%EC%84%B1/",
-  "https://maily.so/semiinsight/posts/g1o40ll6zve",
-  "https://www.fnnews.com/news/202612170851299758"
+  "https://newspim.com/news/view/20261225000006",
+  "https://economybloc.com/article/131957/",
+  "https://www.nyse.com/trade/hours-calendars",
+  "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2034&ccfNo=3&cciNo=1&cnpClsNo=1",
+  "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8"
  ]
 }
