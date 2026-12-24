@@ -98,7 +98,13 @@
    "title": "미국 PCE 물가",
    "source": "미국 경제분석국(BEA)",
    "url": "https://www.bea.gov/news/schedule",
-   "id": "2026-12-23:us_pce"
+   "id": "2026-12-23:us_pce",
+   "result": {
+    "summary": "11월 PCE 물가지수가 한 달 전보다 0.1%, 1년 전보다 3.8% 올랐어요. 식품·에너지를 뺀 근원은 1년 전보다 3.4%였어요.",
+    "impact": "PCE는 미국 중앙은행(연준)이 물가를 볼 때 가장 중요하게 쓰는 숫자예요. 1년 전보다 3.8% 올라 물가 부담이 아직 크다는 뜻이고, 앞으로 금리 결정에 영향을 줄 수 있어요.",
+    "source": "미국 경제분석국(BEA)",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   }
   },
   {
    "date": "2026-12-31",
