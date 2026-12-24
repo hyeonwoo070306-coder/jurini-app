@@ -5,43 +5,43 @@
   {
    "date": "2026-12-23",
    "type": "good",
-   "title": "미국 증시가 미·중 무역 휴전 연장과 반도체주 반등으로 올랐어요",
-   "impact": "전날 크게 흔들렸던 반도체주가 다시 살아나면서 나스닥이 크게 올랐어요. 미국과 중국이 무역 휴전을 늘린다는 소식이 겹쳐 불안이 조금 줄었어요.",
-   "source": "글로벌이코노믹",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWtTdlVBTEJzRzZoRUotZllxUUh4UWl5Wl9OWGJyOVFaNmw5NENGMkJsMVM4cTdRUUdUOFFSaXFrdW5Ob3psTFlXWkZSMk9pa1lleWw3QzBBTXpENENkVm5mdXRwY25XQ1BESm1hcWxGQmZlMGx6eVlzV1lCUm1CazZB?oc=5",
+   "title": "미국 증시가 미·중 무역휴전 연장과 반도체주 반등으로 모두 올랐어요",
+   "impact": "미국이 1월에 끝날 무역휴전을 7월까지 늘렸고, 전날 크게 빠졌던 엔비디아·브로드컴이 되살아나 지수를 끌어올렸어요. 유가가 내린 것도 도움이 됐어요.",
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1183130",
    "terms": [
     "stock_index",
-    "semiconductor",
-    "export_control"
+    "export_control",
+    "oil_price"
    ],
-   "learn": "주가지수는 여러 회사 주가를 묶어 시장 전체 분위기를 보여줘요. 반도체주가 지수에서 비중이 커서 함께 움직였어요."
+   "learn": "주가지수는 시장 전체 분위기를 보여줘요. 두 나라가 싸움을 멈추면 기업들의 걱정이 줄어서 지수가 오르기 쉬워요."
   },
   {
    "date": "2026-12-23",
-   "type": "good",
-   "title": "외국인이 오랜만에 삼성전자·SK하이닉스를 다시 사들였어요",
-   "impact": "외국인이 계속 팔다가 처음으로 돌아왔어요. 두 회사는 코스피에서 비중이 커서 외국인이 사고파는 흐름이 시장 전체 분위기에 영향을 줘요.",
-   "source": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNDhkM0UteW15c3lra05NUDAweDVwTGFYQ3FvV0xxa2hUYTRiME9BaEtZcGtIc1RVSUZWdmtndExqcHFUYVRTYUs1OWMyRGlWcHJkc0RqQzJ2ellIc2JwSEJsajhQclNBM19VX19B?oc=5",
-   "terms": [
-    "kospi_kosdaq",
-    "memory"
-   ],
-   "learn": "코스피는 한국 대표 기업들의 주식 시장이에요. 큰 회사를 외국인이 사고팔면 시장 전체가 움직이기 쉬워요."
-  },
-  {
-   "date": "2026-12-23",
-   "type": "watch",
-   "title": "미국 11월 물가지표(PCE) 발표를 앞두고 시장이 물가 흐름을 지켜봤어요",
-   "impact": "PCE는 미국 중앙은행이 금리를 정할 때 중요하게 보는 물가 숫자예요. 물가가 높게 나오면 금리를 내리기 어려워질 수 있어서 시장이 민감하게 봐요.",
-   "source": "뉴시스",
-   "url": "https://www.newsis.com/view/NISX20261221_0003916885",
+   "type": "bad",
+   "title": "미국 11월 물가(PCE)가 예상보다 높게 나와 금리 인상 걱정이 커졌어요",
+   "impact": "물가가 높으면 중앙은행이 금리를 올릴 수 있어요. 금리가 오르면 기업이 돈 빌리기 힘들어져서 시장이 이 숫자를 민감하게 봐요. 다만 지수는 장 후반 올라서 마감했어요.",
+   "source": "시사저널e",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425993",
    "terms": [
     "pce",
-    "inflation",
-    "interest_rate"
+    "rate_hike",
+    "inflation"
    ],
-   "learn": "PCE는 사람들이 쓰는 돈의 가격이 얼마나 올랐는지 재는 물가 지표예요. 결과에 따라 금리 전망이 달라져요."
+   "learn": "PCE는 물가가 얼마나 올랐는지 재는 지표예요. 예상보다 높으면 금리를 올릴 가능성이 커진다고 시장은 읽어요."
+  },
+  {
+   "date": "2026-12-24",
+   "type": "watch",
+   "title": "코스피가 성탄절 휴장을 앞두고 소폭 올랐지만 외국인은 다시 팔았어요",
+   "impact": "미·중 무역휴전 연장 소식으로 기관이 많이 샀지만, 전날 사들였던 외국인이 다시 팔아서 오름폭이 줄었어요. 원·달러 환율은 내려갔어요.",
+   "source": "네이트 뉴스",
+   "url": "https://m.news.nate.com/view/20261224n22978",
+   "terms": [
+    "kospi_kosdaq",
+    "exchange_rate"
+   ],
+   "learn": "코스피는 한국 대표 기업의 시장이에요. 외국인이 사면 오르고 팔면 힘이 빠지는 일이 자주 있어요."
   }
  ],
  "companies": {
@@ -1091,6 +1091,19 @@
   ],
   "COST": [
    {
+    "date": "2026-12-23",
+    "type": "good",
+    "title": "코스트코가 관세 환급금 5억 달러로 일부 상품 가격을 내린다고 해요",
+    "impact": "고객에게 싸게 팔면 더 많은 사람이 회원으로 남아요. 코스트코는 회원비가 주 수입이라 이게 중요해요.",
+    "source": "미주중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85Zmp3dkljQ1RUQWYwUVIxdGRiYnV6ckFBMjZZTk9ETmctS1FiN3A2cHl5NjlSMWlGZHVoZkNMOTFldzhyZ1E0U0szRzJDdkMtTklMR09Tb3A5OThsdTRnejlB?oc=5",
+    "terms": [
+     "membership",
+     "pricing_power"
+    ],
+    "learn": "회원제는 매년 내는 회비로 안정적으로 돈을 버는 방식이에요. 값을 내려도 회원이 늘면 오히려 이득일 수 있어요."
+   },
+   {
     "type": "good",
     "title": "코스트코가 커피·휴지 등 일부 상품 가격을 내리고 이그제큐티브 회원 혜택을 늘려요",
     "impact": "가격을 내려 손님을 더 모으는 전략이에요. 물건이 더 팔리면 회원 수와 연회비 수입을 지키는 데 도움이 돼요.",
@@ -1128,19 +1141,6 @@
      "operating_income"
     ],
     "learn": "코스트코는 회비가 이익의 큰 부분이에요. 회원이 계속 남아 주는 게 중요해요."
-   },
-   {
-    "date": "2026-12-12",
-    "type": "good",
-    "title": "코스트코가 불황 속에 깜짝 실적을 냈다고 해요",
-    "impact": "경기가 어려워도 값싸게 사려는 사람들이 몰려 매출이 늘었다는 내용이에요.",
-    "source": "한국경제",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0Q2RMbVlTVzA3NFBJcXFOYi16NzBpbHQ1R1hhbnJPNUxXRmJLcTZaRVNoT01MNDRHM2ZrUG1YZTN1UC1GREItQzdyam9SWEZyVTBVaGlGNXZMUQ?oc=5",
-    "terms": [
-     "membership",
-     "earnings_surprise"
-    ],
-    "learn": "코스트코는 회원비가 큰 수입원이에요. 회원이 꾸준하면 경기가 나빠도 버텨요."
    }
   ],
   "CVX": [
@@ -1250,6 +1250,19 @@
   ],
   "PLTR": [
    {
+    "date": "2026-12-23",
+    "type": "bad",
+    "title": "팔란티어의 군사 AI '메이븐'을 프랑스·독일이 NATO에서 거부했다는 보도가 나왔어요",
+    "impact": "유럽 군에 시스템을 넓게 파는 데 걸림돌이 될 수 있어요. 다른 회사와의 경쟁도 심해지고 있다고 해요.",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UWWJBb1RPX2NZV0RFb3pGckZ6UkFSU2tsT0N4SEFhakpJSG1yeGpFbENGSnVtRzRuNXFIUVhWOXdvU2hISlE5YW0tcnMzUWVNT3dmTF9FNnpSajlx?oc=5",
+    "terms": [
+     "customer_concentration",
+     "market_share"
+    ],
+    "learn": "정부·군 고객은 한 번 계약하면 크지만, 나라마다 사정이 달라서 판매가 막히면 성장이 느려질 수 있어요."
+   },
+   {
     "date": "2026-12-17",
     "type": "good",
     "title": "팔란티어가 AI 랠리 속에서 크게 올랐고 CEO는 모방 제품은 성공 못 한다고 말했어요",
@@ -1286,18 +1299,6 @@
      "tam"
     ],
     "learn": "TAM은 한 사업이 노릴 수 있는 전체 시장 크기예요. 새 사업은 시장이 커질 수 있다는 뜻이에요."
-   },
-   {
-    "date": "2026-12-11",
-    "type": "watch",
-    "title": "팔란티어 CEO가 특정 AI 기업이 미국 전략을 독점하면 위험하다고 경고했어요",
-    "impact": "팔란티어는 여러 AI를 엮어 쓰는 쪽에 힘을 싣고 있어요.",
-    "source": "파이낸셜뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEZDlfQl9xZzJvWUR4UG9PU19ramlWX3U5eVZMM2xRTzdCUEN4RVpQSHV4bXBYZXpPMjBWUU83bjhNQjVGWlZQZDB2OWdjQ3kxUlpjWGJfRlVoZw?oc=5",
-    "terms": [
-     "saas"
-    ],
-    "learn": "소프트웨어 회사는 한 업체에 기대는 구조를 약점으로 봐요."
    }
   ],
   "PG": [
@@ -2242,6 +2243,19 @@
   ],
   "NFLX": [
    {
+    "date": "2026-12-24",
+    "type": "watch",
+    "title": "넷플릭스의 월드컵 독점 중계에 미국 의회가 무료 시청 기회를 보장하라고 반발했어요",
+    "impact": "넷플릭스가 큰 돈을 들여 중계권을 샀는데, 규제 논의가 나오면 계획대로 장사하기 어려울 수 있어요. 아직 결과는 정해지지 않았어요.",
+    "source": "파이낸스투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNXdGWjk1THRHRk5yS1JDN2xTUHVOOHhEZXZhczlaYXpjZVVoMEVYRU1RRm4yQjZqZktKekRlTjQ5dVVCTmdYZTN2SURhTS04S1pqUHgtQ0RGbmpGd3FoT3FfdlJRZ3ZDTlllbg?oc=5",
+    "terms": [
+     "streaming",
+     "subscription"
+    ],
+    "learn": "스트리밍은 인터넷으로 영상을 보여주는 서비스예요. 큰 경기 중계권은 가입자를 늘리는 무기지만 비용도 커요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "넷플릭스가 2030·2034 월드컵 미국 독점 중계권을 확보했어요",
@@ -2279,19 +2293,6 @@
      "streaming"
     ],
     "learn": "인수설은 확인되기 전엔 소문이에요. 회사가 공식으로 말해야 사실이 돼요."
-   },
-   {
-    "date": "2026-12-05",
-    "type": "bad",
-    "title": "트럼프 대통령이 넷플릭스의 워너 인수는 점유율이 커서 문제라고 말했어요",
-    "impact": "합병이 정부 심사를 통과하기 어려울 수 있다는 뜻이에요. 인수가 무산되면 넷플릭스 성장 계획도 바뀔 수 있어요.",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51Nlk1b21GUjBlRWlBVlE0azRVUVE3alJYdkwzeF9xVFZiN2dVRUJOODluOVl6dmJZcEFhRzhsXzhtbEMyYU5sVXQ5UFpPY1hsT1NIS0pBai1PX0tmektISWtkUmNIa080?oc=5",
-    "terms": [
-     "antitrust",
-     "mna"
-    ],
-    "learn": "반독점은 한 회사가 시장을 독차지하지 못하게 하는 규칙이에요. 큰 인수는 이 심사를 받아요."
    }
   ],
   "GS": [
@@ -2759,6 +2760,19 @@
   ],
   "034730": [
    {
+    "date": "2026-12-24",
+    "type": "watch",
+    "title": "대법원이 최태원 회장의 재산분할금 9440억 원 현금 지급을 확정했어요",
+    "impact": "9년 넘게 이어진 재판이 끝났어요. 회장이 낼 현금을 어떻게 마련하느냐에 따라 SK 주식 보유 구조가 바뀔 수 있어서 지켜봐야 해요.",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Icmpiemhyb0U2NTd4cFAyTi15WFR2cHU3RVRSUVJaSGI2dzJHOVh0elM2RkZSd0xUWTF3VmJvdW5zc2FRZm1pYXcybW83UkR1TzVtRlFn?oc=5",
+    "terms": [
+     "largest_shareholder",
+     "holding_company"
+    ],
+    "learn": "최대주주는 회사를 가장 많이 가진 주주예요. 최대주주가 돈이 필요해 주식을 팔면 회사 지배 구조가 달라질 수 있어요."
+   },
+   {
     "type": "watch",
     "title": "대법원이 SK 최태원 회장의 재산분할 재상고심 판결을 24일 선고할 예정이에요",
     "impact": "결과에 따라 SK㈜ 주식을 얼마나 나눠야 하는지가 정해져요. 지배구조에 영향이 있을 수 있어 결과를 지켜볼 일이에요.",
@@ -2796,18 +2810,6 @@
      "buyback"
     ],
     "learn": "자사주 소각은 회사가 산 자기 주식을 없애는 거예요. 전체 주식 수가 줄어 주주에게 돌려주는 방법이 돼요."
-   },
-   {
-    "date": "2026-12-11",
-    "type": "watch",
-    "title": "주가 누르기 방지법 통과 뒤 지주사를 다시 평가해야 한다는 보고서가 나왔어요",
-    "impact": "지주사가 주주에게 돌려주는 몫이 커질 거라는 기대가 있다는 내용이에요.",
-    "source": "대한데일리",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90T01iWENsWk1vZHc3M1dYcDJaOTVvejVaSnF2anp2WnZsbWpLRkFNWUxjdDJsLW9ua0daUV9vbl9tdWFuTjB2SWpEaHFUWDF3SDhJUXQ0TjJveFM5OHZjdVpneDhsRXA2ZkRF?oc=5",
-    "terms": [
-     "holding_company"
-    ],
-    "learn": "지주회사는 여러 자회사 지분을 가진 회사예요."
    }
   ],
   "000270": [
@@ -2915,6 +2917,19 @@
   ],
   "000660": [
    {
+    "date": "2026-12-24",
+    "type": "watch",
+    "title": "SK하이닉스가 AI·반도체 펀드에 약 13.4조 원(100억 달러)을 출자하기로 했어요",
+    "impact": "번 돈을 AI·반도체 회사에 투자하는 펀드에 넣는다는 뜻이에요. 투자처는 펀드를 만든 뒤에 공개돼서 결과는 아직 몰라요.",
+    "source": "더트래커",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hd2ZCM2tSRGZfVnZ4MmMweE5UQ0toblNGMF8tcGs3STFjOHM4TC1NamRYN1RsSHV3TnVwVHE1Y3BjcWcxbDgtT0Q3b3F1allSRkxkS3ZaMm0?oc=5",
+    "terms": [
+     "capex",
+     "net_cash"
+    ],
+    "learn": "투자(capex)는 미래를 위해 쓰는 큰돈이에요. 쌓아 둔 현금을 어디에 쓰는지가 회사의 성장 계획을 보여줘요."
+   },
+   {
     "type": "watch",
     "title": "외국인이 삼성전자·SK하이닉스를 다시 사들이며 긴 파는 흐름이 끊겼어요",
     "impact": "두 회사는 외국인 거래 비중이 커서 외국인 움직임이 중요해요. 반도체 경기와 함께 앞으로의 흐름을 지켜볼 일이에요.",
@@ -2952,19 +2967,6 @@
      "memory"
     ],
     "learn": "특허 소송은 기술을 베꼈는지 다투는 일이에요. 판결 전에는 어느 쪽이 맞는지 알 수 없어요."
-   },
-   {
-    "date": "2026-12-18",
-    "type": "watch",
-    "title": "삼성전자가 1년 만에 D램 세계 1위를 되찾을 전망이라는 보도가 나왔어요",
-    "impact": "SK하이닉스와 경쟁이 더 치열해진다는 뜻이에요. 전망이라 실제 결과는 확인이 필요해요.",
-    "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BWHc1ZXFOUThZbEpQQWdLRS1HN09MRzJTcU9BNGxmWGxfcmE5TDR4TFZPVFVVQ0FGVXJPOEhlTDRUTG1BeUplbFFfaXJfX3NPQ1dyaHlDRDhMbUlS?oc=5",
-    "terms": [
-     "memory",
-     "market_share"
-    ],
-    "learn": "D램은 컴퓨터가 쓰는 임시 기억 장치예요. 점유율은 그 시장에서 한 회사가 차지한 몫이에요."
    }
   ],
   "066570": [
@@ -3231,6 +3233,19 @@
   ],
   "012330": [
    {
+    "date": "2026-12-24",
+    "type": "watch",
+    "title": "현대모비스가 램프 사업을 파는 등 사업 구조를 재편한다는 분석이 나왔어요",
+    "impact": "돈이 덜 되는 사업을 정리하고 소프트웨어·로봇 쪽에 힘을 싣는 방향이에요. 실제 성과는 내년에 확인해야 해요.",
+    "source": "인포스탁데일리",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZckZOTjVlNWpwYUNNZFNxNjNFUkJOc0liV0QzMXR5RWZPU1dVQUVrU19vWnRyTnNlR1lramN2R0VJeVBPbTZ5ajFmSkNMT1lhckJ6ZXBYWnMtNkQtYVJlQTFwRUxpWGN1ZzVXdTQxNkFKRzFTX3c?oc=5",
+    "terms": [
+     "mna",
+     "operating_margin"
+    ],
+    "learn": "사업을 팔고 사는 것(M&A)은 회사의 체질을 바꿔요. 이익률이 나아지는지 지켜보면 돼요."
+   },
+   {
     "date": "2026-12-18",
     "type": "watch",
     "title": "현대모비스가 램프사업 분할을 예정대로 진행하고, 반대 주주 주식을 사서 대부분 없애기로 했어요",
@@ -3268,18 +3283,6 @@
      "buyback"
     ],
     "learn": "자사주 소각은 회사가 산 자기 주식을 없애는 일이에요. 주식 수가 줄어 한 주의 몫이 커져요."
-   },
-   {
-    "date": "2026-12-15",
-    "type": "watch",
-    "title": "현대모비스 새 대표에 백철승 사장이 맡게 됐어요",
-    "impact": "경영진이 바뀌면 사업 방향이 달라질 수 있어요. 어떤 영향이 있을지는 지켜봐야 해요.",
-    "source": "자본시장뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YdFp0cUd4cGx5MVVZbWxSaUh5NUtnSWlENEhQX3FHdkZpOVB0UDlZTzIzWDFLQkdFVXA2REtRaUpzUWQ5MFVxMUV6VzZSVWl6Qnh1TzZOcjFDOXI0MXhrSmNKNjZsbnc?oc=5",
-    "terms": [
-     "key_person_risk"
-    ],
-    "learn": "핵심 인물 리스크는 중요한 사람이 바뀔 때 생기는 불확실성이에요."
    }
   ],
   "051910": [
@@ -3437,6 +3440,18 @@
   ],
   "036460": [
    {
+    "date": "2026-12-24",
+    "type": "watch",
+    "title": "한국가스공사가 모잠비크 로부마 LNG 사업 참여를 검토 중이며 3개월 안에 다시 공시하기로 했어요",
+    "impact": "아직 참여를 정한 것이 아니라 타당성을 따져 보는 단계예요. 확정되면 다시 알리겠다고 했어요.",
+    "source": "파이낸스투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qVWJ6Q3NPajY2ZElaXzBqVDc1a3FZRnRpaGFYc2tYQzduSGtXWmVHR0s3Z3kyejd6WWdja3dRVjVjTWd3aXhCLXhXZGZTYVZVd0VKVW5qMk9yc2lqei01ZXBOQmlBaU5nZl9QMA?oc=5",
+    "terms": [
+     "disclosure"
+    ],
+    "learn": "공시는 회사가 중요한 일을 투자자에게 공식으로 알리는 거예요. 검토 중이라는 말은 확정이 아니라는 뜻이에요."
+   },
+   {
     "date": "2026-12-18",
     "type": "watch",
     "title": "가스공사가 저탄소 천연가스 신사업 가능성을 찾고 있어요",
@@ -3471,19 +3486,6 @@
      "disclosure"
     ],
     "learn": "공시는 회사가 중요한 소식을 공개하는 거예요. 상을 받은 사실도 공식 발표로 확인해요."
-   },
-   {
-    "date": "2026-12-08",
-    "type": "watch",
-    "title": "한국가스공사가 해외 LNG 설비 회사에 약 7천억 원의 채무보증을 했어요",
-    "impact": "다른 회사가 빌린 돈을 대신 갚겠다고 약속한 거예요. 문제가 생기면 부담이 될 수 있어요.",
-    "source": "www.numbers.co.kr",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UY0lmdmctdzJET3RpS0o2MHV3M0J6bUxKN29ybVdMVUVYMllPb1p3Y2VNOG8yeXJQdzdRTUpyeHNiQ2JmcGRwekFZVERGaDZvdmdkMXBhakRUc2dHZTdOY0tVek9ObW9PMHlZ?oc=5",
-    "terms": [
-     "net_debt",
-     "disclosure"
-    ],
-    "learn": "채무보증은 남의 빚을 보증하는 거예요. 평소엔 부담이 없지만 문제가 생기면 대신 갚아야 해요."
    }
   ],
   "010950": [
