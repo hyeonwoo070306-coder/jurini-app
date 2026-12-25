@@ -2,20 +2,6 @@
  "note": "회사 IR 보도자료로 확인한 실적 발표일. date는 한국 날짜(미국 장 마감 뒤 발표면 다음 날). 예약 작업이 채운다.",
  "events": [
   {
-   "date": "2026-12-10",
-   "ticker": "AVGO",
-   "when": "after",
-   "source": "Broadcom IR",
-   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
-  },
-  {
-   "date": "2026-12-11",
-   "ticker": "COST",
-   "when": "after",
-   "source": "Costco IR",
-   "url": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx"
-  },
-  {
    "date": "2026-12-15",
    "ticker": "ORCL",
    "when": "after",
