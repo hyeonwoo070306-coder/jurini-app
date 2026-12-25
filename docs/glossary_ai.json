@@ -208,6 +208,19 @@
     "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2034&ccfNo=3&cciNo=1&cnpClsNo=1",
     "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8"
    ]
+  },
+  {
+   "id": "santa_rally",
+   "term": "산타랠리",
+   "definition": "12월 마지막 5거래일과 1월 첫 2거래일 동안 주가지수가 오르는 현상을 부르는 말이에요.",
+   "example": "올해 산타랠리 기간은 12월 24일부터 1월 5일까지예요.",
+   "why": "연말 분위기를 읽는 말이지만 해마다 나타나는 건 아니라서, 믿고 따르기보다 참고만 해요.",
+   "category": "주식 기본",
+   "verified": true,
+   "sources": [
+    "https://www.stocktradersalmanac.com/Alert/20220104.aspx",
+    "https://us.plus500.com/en/newsandmarketinsights/santa-rally-what-is-santa-claus-rally-and-is-it-real"
+   ]
   }
  ]
 }
