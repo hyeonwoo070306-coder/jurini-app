@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25",
+ "asof": "2026-12-26",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
@@ -1931,6 +1931,19 @@
   ],
   "LRCX": [
    {
+    "date": "2026-12-24",
+    "type": "watch",
+    "title": "트럼프 대통령이 중국 반도체 수출통제 법안에 서명하겠다고 밝혔어요",
+    "impact": "램리서치는 매출의 35%가 중국이에요. 법안이 효력을 가지면 중국에 파는 장비와 수리 서비스가 줄 수 있어요. 아직 서명 전이고 세부 규칙은 정해져야 해요.",
+    "source": "TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQemZhMjVxXzVsSjhtWVNWb2c1OTgtYjlRT1A5V19kTjktQzh0S01IWlM0TWRLY0FKUlBCWHYxMFgxbUZCVGNiYXMzUGNDUi1SSDZDTk9Cb2pqbHhTTVdaTHA0VjJlSk9aTDhFVkRCTENGb3o3NV93a0hjX0tXOEdFWjZIZHR3U3owVkpkTTdTaDBDM2JDNFV5U1EtaTlHcTJZMlM1djVyMlJFYkxWcV9yVFNWN0ZqRlZhTUkwV1J3Mk9QNFNwclYxWVQ4SQ?oc=5",
+    "terms": [
+     "export_control",
+     "supply_chain"
+    ],
+    "learn": "수출통제는 나라가 특정 물건을 다른 나라에 못 팔게 막는 규칙이에요. 중국 매출이 큰 회사일수록 영향이 커요."
+   },
+   {
     "date": "2026-12-22",
     "type": "bad",
     "title": "램리서치가 중국 반도체 수출통제 법안 때문에 크게 흔들렸어요",
@@ -1968,19 +1981,6 @@
      "export_control"
     ],
     "learn": "반도체 장비는 칩을 만드는 기계예요. 수출이 막히면 장비 회사 매출도 같이 줄어요."
-   },
-   {
-    "date": "2026-12-10",
-    "type": "watch",
-    "title": "연준 금리 인상 소식에 반도체 장비주가 크게 내렸어요",
-    "impact": "금리가 오르면 투자 부담이 커져서 장비 주문이 줄지 걱정해요.",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekplYVZGSU9PcEFibjUzSUtTUFExR2MwVGNEdzgtRURvVEhnOXAyZzZxOUppbzQ2WXNXaVVwTTBZT0NBalpka3N5VFU1QXBnbTVMM3NQM2NaVjJlTWQ2b2Y1RzFiSUVieExQTDR4V3p5SXdJQnIyMUdSSVpTdU5jbGNDdEl3ZTZyTFdjV1dpendNZjZiWDBFc042UW1kVUlTYkFuaE5YMmRWRGM?oc=5",
-    "terms": [
-     "interest_rate",
-     "semi_equipment"
-    ],
-    "learn": "금리가 오르면 회사가 돈을 빌려 투자하기 어려워져요."
    }
   ],
   "CAT": [
