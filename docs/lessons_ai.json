@@ -2389,6 +2389,67 @@
     "https://www.trade-ideas.com/2026/12/18/holiday-trading-low-volume-markets/",
     "https://economybloc.com/article/131957/"
    ]
+  },
+  {
+   "id": "ai-2026-12-27",
+   "title": "AI에 덜 쓰고 돌려준 애플, 자사주 매입이 뭘까요",
+   "terms": [
+    "buyback",
+    "capex",
+    "fcf"
+   ],
+   "cards": [
+    "애플이 AI 설비에는 돈을 아끼고, 번 돈을 주주에게 돌려줘 올해 빅테크 중 선전했다는 평가가 나왔어요.",
+    "설비투자(CapEx)는 데이터센터·장비처럼 오래 쓸 것을 사는 돈이에요. 애플의 올해(2026회계연도) 설비투자는 약 90억 달러였어요.",
+    "같은 해 애플은 자사주를 약 860억 달러어치 샀어요. 자사주 매입은 회사가 자기 주식을 사들여 주식 수를 줄이는 일이에요.",
+    "AI 데이터센터를 크게 짓는 빅테크는 설비투자가 늘어 자사주 매입이 크게 줄었어요. 같은 돈을 두 곳에 다 쓰긴 어려워요.",
+    "다음에 비슷한 뉴스를 보면 회사가 번 돈을 투자와 환원에 각각 얼마나 쓰는지 봐요. 어느 쪽이 정답이라고 할 순 없어요."
+   ],
+   "quiz": [
+    {
+     "q": "설비투자(CapEx)는 어떤 돈일까요?",
+     "options": [
+      "직원에게 주는 월급",
+      "데이터센터·장비처럼 오래 쓸 것을 사는 돈",
+      "주주에게 나눠 주는 돈",
+      "광고에 쓰는 돈"
+     ],
+     "answer": 1,
+     "explain": "설비투자는 공장, 데이터센터, 장비처럼 오래 쓸 자산을 사는 데 쓴 돈이에요."
+    },
+    {
+     "q": "자사주 매입을 하면 보통 무엇이 줄어들까요?",
+     "options": [
+      "시장에 나도는 주식 수",
+      "회사의 직원 수",
+      "회사 건물 수",
+      "회사 이름"
+     ],
+     "answer": 0,
+     "explain": "회사가 자기 주식을 사들이면 시장에 나도는 주식 수가 줄어 남은 주식 하나의 몫이 커져요."
+    },
+    {
+     "q": "AI 데이터센터에 큰돈을 쓰는 빅테크에서 자사주 매입은 어떻게 됐나요?",
+     "options": [
+      "모두 두 배로 늘었어요",
+      "크게 줄었어요",
+      "법으로 금지됐어요",
+      "아무 변화가 없었어요"
+     ],
+     "answer": 1,
+     "explain": "설비투자에 돈이 몰리면서 큰 빅테크 회사들의 자사주 매입은 지난해보다 크게 줄었어요."
+    }
+   ],
+   "stage": 3,
+   "date": "2026-12-27",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ES05GN3RJVlo3dTZRQXlKc1RBaEZVV0pmbVY5MzBBREM1cFcwSE8zek50TVNwNEN5cmxFXzA3VU5oZkp6SHUwbDdXQ0R1d0ozcHJ1NXNDbGlYUQ?oc=5",
+   "verified": true,
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm",
+    "https://finance.yahoo.com/technology/ai/articles/big-tech-ai-spending-spree-110001262.html",
+    "https://finance.yahoo.com/technology/articles/apple-doing-nothing-ai-still-152053831.html",
+    "https://startupfortune.com/big-tech-cut-stock-buybacks-83-in-2026-to-fund-the-ai-boom/"
+   ]
   }
  ]
 }

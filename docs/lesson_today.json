@@ -1,62 +1,61 @@
 {
- "id": "ai-2026-12-25",
- "title": "일찍 닫은 장과 '산타랠리'가 뭘까요",
+ "id": "ai-2026-12-27",
+ "title": "AI에 덜 쓰고 돌려준 애플, 자사주 매입이 뭘까요",
  "terms": [
-  "stock_index",
-  "trading_volume",
-  "santa_rally"
+  "buyback",
+  "capex",
+  "fcf"
  ],
  "cards": [
-  "크리스마스이브(24일) 미국 증시는 오후 1시에 일찍 닫았어요. 3대 지수는 모두 올랐고, 25일은 하루 쉬어요.",
-  "연말에는 쉬는 사람이 많아 거래량이 줄기 쉬워요. 거래가 적은 날은 작은 주문에도 지수가 크게 움직여 보일 수 있어요.",
-  "산타랠리는 12월 마지막 5거래일과 1월 첫 2거래일을 가리키는 말이에요. 올해는 24일부터 1월 5일까지예요.",
-  "이 기간에 지수가 오르는 해가 많았지만 해마다 그런 건 아니에요. 최근 3년은 오르지 않았어요.",
-  "다음에 연말 뉴스를 보면 거래량이 평소와 비슷한지, 오른 이유가 뉴스인지 먼저 살펴봐요."
+  "애플이 AI 설비에는 돈을 아끼고, 번 돈을 주주에게 돌려줘 올해 빅테크 중 선전했다는 평가가 나왔어요.",
+  "설비투자(CapEx)는 데이터센터·장비처럼 오래 쓸 것을 사는 돈이에요. 애플의 올해(2026회계연도) 설비투자는 약 90억 달러였어요.",
+  "같은 해 애플은 자사주를 약 860억 달러어치 샀어요. 자사주 매입은 회사가 자기 주식을 사들여 주식 수를 줄이는 일이에요.",
+  "AI 데이터센터를 크게 짓는 빅테크는 설비투자가 늘어 자사주 매입이 크게 줄었어요. 같은 돈을 두 곳에 다 쓰긴 어려워요.",
+  "다음에 비슷한 뉴스를 보면 회사가 번 돈을 투자와 환원에 각각 얼마나 쓰는지 봐요. 어느 쪽이 정답이라고 할 순 없어요."
  ],
  "quiz": [
   {
-   "q": "24일 미국 증시는 어떻게 운영됐나요?",
+   "q": "설비투자(CapEx)는 어떤 돈일까요?",
    "options": [
-    "오후 1시에 일찍 닫았어요",
-    "아예 열리지 않았어요",
-    "밤늦게까지 열었어요",
-    "평소처럼 오후 4시까지 열었어요"
+    "직원에게 주는 월급",
+    "데이터센터·장비처럼 오래 쓸 것을 사는 돈",
+    "주주에게 나눠 주는 돈",
+    "광고에 쓰는 돈"
    ],
-   "answer": 0,
-   "explain": "뉴욕증권거래소와 나스닥은 크리스마스이브에 오후 1시(미국 동부 시간)에 닫았어요."
+   "answer": 1,
+   "explain": "설비투자는 공장, 데이터센터, 장비처럼 오래 쓸 자산을 사는 데 쓴 돈이에요."
   },
   {
-   "q": "산타랠리 기간은 언제인가요?",
+   "q": "자사주 매입을 하면 보통 무엇이 줄어들까요?",
    "options": [
-    "12월 마지막 5거래일과 1월 첫 2거래일",
-    "1월 한 달 전체",
-    "12월 첫째 주",
-    "매년 1월 1일 하루"
+    "시장에 나도는 주식 수",
+    "회사의 직원 수",
+    "회사 건물 수",
+    "회사 이름"
    ],
    "answer": 0,
-   "explain": "산타랠리는 12월 마지막 5거래일과 1월 첫 2거래일, 모두 7거래일을 말해요."
+   "explain": "회사가 자기 주식을 사들이면 시장에 나도는 주식 수가 줄어 남은 주식 하나의 몫이 커져요."
   },
   {
-   "q": "연휴 즈음 거래량이 줄었을 때 알맞은 해석은?",
+   "q": "AI 데이터센터에 큰돈을 쓰는 빅테크에서 자사주 매입은 어떻게 됐나요?",
    "options": [
-    "작은 주문에도 지수가 크게 움직여 보일 수 있어요",
-    "지수가 반드시 오른다는 뜻이에요",
-    "모든 회사의 이익이 늘었다는 뜻이에요",
-    "시장이 영원히 닫는다는 뜻이에요"
+    "모두 두 배로 늘었어요",
+    "크게 줄었어요",
+    "법으로 금지됐어요",
+    "아무 변화가 없었어요"
    ],
-   "answer": 0,
-   "explain": "거래가 적으면 같은 주문도 가격에 더 크게 영향을 줘서 움직임이 커 보일 수 있어요."
+   "answer": 1,
+   "explain": "설비투자에 돈이 몰리면서 큰 빅테크 회사들의 자사주 매입은 지난해보다 크게 줄었어요."
   }
  ],
- "stage": 2,
- "date": "2026-12-25",
- "news_url": "https://economybloc.com/article/131957/",
+ "stage": 3,
+ "date": "2026-12-27",
+ "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ES05GN3RJVlo3dTZRQXlKc1RBaEZVV0pmbVY5MzBBREM1cFcwSE8zek50TVNwNEN5cmxFXzA3VU5oZkp6SHUwbDdXQ0R1d0ozcHJ1NXNDbGlYUQ?oc=5",
  "verified": true,
  "sources": [
-  "https://www.fidelity.com/learning-center/smart-money/stock-market-holidays",
-  "https://www.stocktradersalmanac.com/Alert/20220104.aspx",
-  "https://us.plus500.com/en/newsandmarketinsights/santa-rally-what-is-santa-claus-rally-and-is-it-real",
-  "https://www.trade-ideas.com/2026/12/18/holiday-trading-low-volume-markets/",
-  "https://economybloc.com/article/131957/"
+  "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm",
+  "https://finance.yahoo.com/technology/ai/articles/big-tech-ai-spending-spree-110001262.html",
+  "https://finance.yahoo.com/technology/articles/apple-doing-nothing-ai-still-152053831.html",
+  "https://startupfortune.com/big-tech-cut-stock-buybacks-83-in-2026-to-fund-the-ai-boom/"
  ]
 }
