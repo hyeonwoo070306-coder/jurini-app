@@ -45,6 +45,18 @@
  "companies": {
   "AAPL": [
    {
+    "date": "2026-12-26",
+    "type": "good",
+    "title": "애플이 AI 투자를 아끼고 주주환원에 집중해 올해 빅테크 중 선전했다는 평가가 나왔어요",
+    "impact": "AI에 돈을 덜 쓰고 번 돈을 주주에게 돌려준 전략이 통했다는 분석이에요. 다만 AI 경쟁에서 뒤처질 수 있다는 걱정도 함께 있어요.",
+    "source": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ES05GN3RJVlo3dTZRQXlKc1RBaEZVV0pmbVY5MzBBREM1cFcwSE8zek50TVNwNEN5cmxFXzA3VU5oZkp6SHUwbDdXQ0R1d0ozcHJ1NXNDbGlYUQ?oc=5",
+    "terms": [
+     "buyback"
+    ],
+    "learn": "자사주 매입은 회사가 자기 주식을 사들여 주주에게 돌려주는 방법이에요."
+   },
+   {
     "date": "2026-12-18",
     "type": "good",
     "title": "애플이 마이크론과 메모리 반도체 장기 공급 협력을 맺었다는 분석이 나왔어요",
@@ -81,19 +93,6 @@
      "inventory"
     ],
     "learn": "재고는 아직 팔리지 않고 쌓여 있는 물건이에요. 재고가 줄면 광고도 다시 해요."
-   },
-   {
-    "date": "2026-12-11",
-    "type": "good",
-    "title": "애플이 주주환원을 잘하는 빅테크로 주목받고 있어요",
-    "impact": "번 돈의 일부를 주주에게 돌려주는 정책이 눈길을 끈다는 내용이에요. 회사가 앞으로도 계속 그렇게 한다는 보장은 아니에요.",
-    "source": "조세금융신문",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PR21VOGhHWXBQNlppZDNtSXVHdXg5RVA3RFNyeGFMeWpGNEVwUjJPYnFoaWxIM3FoU205VkFORTF5MHZadFljMG9iQ2pyc01ReVFHQURLMVhZS3ZpaVBWWVJoWQ?oc=5",
-    "terms": [
-     "buyback",
-     "dividend_yield"
-    ],
-    "learn": "주주환원은 회사가 번 돈을 배당이나 자사주 매입으로 주주에게 돌려주는 거예요."
    }
   ],
   "NVDA": [
@@ -2302,6 +2301,18 @@
    {
     "date": "2026-12-24",
     "type": "watch",
+    "title": "골드만삭스가 티맵모빌리티 지분 81.5%를 약 6000억원에 인수하기로 했어요",
+    "impact": "SK스퀘어가 가진 티맵 지분을 사 최대주주가 돼요. 공정거래위원회 심사가 남아 있어 아직 끝난 거래는 아니에요.",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wTWZyekp1cjYyUGpqUkJvREw1SlpBcldia2RSOXhPSXhsUGoxcVF5eGRnWklFT2EwTmQyWU9feGEwNXF3cllNOWVmZkI5VnlKOXR0TXFMLXZWemlMNV9XOHlXUFhtcm8?oc=5",
+    "terms": [
+     "merger"
+    ],
+    "learn": "인수합병은 회사를 사고파는 일이에요. 심사를 통과해야 거래가 마무리돼요."
+   },
+   {
+    "date": "2026-12-24",
+    "type": "watch",
     "title": "골드만삭스가 티맵모빌리티 경영권을 6,000억 원에 인수하는 계약을 맺었어요",
     "impact": "골드만삭스가 투자로 이익을 내려고 한국 회사의 주인이 되는 거예요. 투자한 회사가 잘 크는지가 앞으로 성과를 정해요.",
     "source": "https://www.standingout.kr/",
@@ -2336,19 +2347,6 @@
      "ipo"
     ],
     "learn": "IPO는 회사가 처음 주식시장에 상장하는 거예요. 상장 직후에는 기존 주주가 마음대로 팔지 못하게 묶기도 해요."
-   },
-   {
-    "date": "2026-12-13",
-    "type": "watch",
-    "title": "골드만삭스가 AI 덕에 신입 은행원 채용을 10% 줄이려 한다고 해요",
-    "impact": "AI로 일을 줄여 비용을 아끼려는 계획이에요. 실제로 어떻게 될지는 더 봐야 해요.",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaHp5Ui1oUE52OV9zUWZzdW02RW15bHkwM25KX0VRUDdDY2dUUmtjalM5M2J5ZzFtT3dPRVlJdFpINWJMNkRodnJDVXB4SUFUc3RWcllZNVQ3b2Z0TzktbXVHVThQQ1JfNlBBNHpYT19zbERYcHRRVEJfN0syYTFTUmlZa2lPOWtDSjRCQTROeGhBUk5DemJsOXgxZnU0YXRwLTJiaVhscDR1czVtSlg5LVgxcDY2MjFpWWc?oc=5",
-    "terms": [
-     "sga",
-     "investment_bank"
-    ],
-    "learn": "판관비는 사람 월급 같은 운영 비용이에요. 비용이 줄면 남는 이익이 늘 수 있어요."
    }
   ],
   "WFC": [
