@@ -1,61 +1,60 @@
 {
- "id": "ai-2026-12-27",
- "title": "AI에 덜 쓰고 돌려준 애플, 자사주 매입이 뭘까요",
+ "id": "ai-2026-12-28",
+ "title": "배당락이 뭐길래 연말 변수일까요",
  "terms": [
-  "buyback",
-  "capex",
-  "fcf"
+  "ex_dividend",
+  "dividend_yield"
  ],
  "cards": [
-  "애플이 AI 설비에는 돈을 아끼고, 번 돈을 주주에게 돌려줘 올해 빅테크 중 선전했다는 평가가 나왔어요.",
-  "설비투자(CapEx)는 데이터센터·장비처럼 오래 쓸 것을 사는 돈이에요. 애플의 올해(2026회계연도) 설비투자는 약 90억 달러였어요.",
-  "같은 해 애플은 자사주를 약 860억 달러어치 샀어요. 자사주 매입은 회사가 자기 주식을 사들여 주식 수를 줄이는 일이에요.",
-  "AI 데이터센터를 크게 짓는 빅테크는 설비투자가 늘어 자사주 매입이 크게 줄었어요. 같은 돈을 두 곳에 다 쓰긴 어려워요.",
-  "다음에 비슷한 뉴스를 보면 회사가 번 돈을 투자와 환원에 각각 얼마나 쓰는지 봐요. 어느 쪽이 정답이라고 할 순 없어요."
+  "올해 마지막 거래 주간에 배당락이 시장의 변수로 꼽혔어요. 연말 배당과 관련된 일이에요.",
+  "배당은 회사가 번 돈 일부를 주주에게 나눠 주는 돈이에요. 기준일에 주주 명부에 있어야 받아요.",
+  "한국 주식은 산 뒤 2영업일이 지나야 내 이름으로 올라요. 그래서 배당 받는 주주는 기준일 2영업일 전에 이미 주인인 사람이에요.",
+  "배당락은 배당 받을 권리가 사라지는 날이에요. 배당금만큼 낮게 시작하기 쉽지만 실제 폭은 달라요.",
+  "요즘은 기준일을 이듬해 봄으로 옮긴 회사가 많아요. 다음엔 그 회사의 배당 기준일 공시를 먼저 봐요."
  ],
  "quiz": [
   {
-   "q": "설비투자(CapEx)는 어떤 돈일까요?",
+   "q": "배당락은 어떤 날일까요?",
    "options": [
-    "직원에게 주는 월급",
-    "데이터센터·장비처럼 오래 쓸 것을 사는 돈",
-    "주주에게 나눠 주는 돈",
-    "광고에 쓰는 돈"
-   ],
-   "answer": 1,
-   "explain": "설비투자는 공장, 데이터센터, 장비처럼 오래 쓸 자산을 사는 데 쓴 돈이에요."
-  },
-  {
-   "q": "자사주 매입을 하면 보통 무엇이 줄어들까요?",
-   "options": [
-    "시장에 나도는 주식 수",
-    "회사의 직원 수",
-    "회사 건물 수",
-    "회사 이름"
+    "배당 받을 권리가 사라지는 날",
+    "회사가 문을 닫는 날",
+    "배당을 두 배로 주는 날",
+    "주식이 새로 생기는 날"
    ],
    "answer": 0,
-   "explain": "회사가 자기 주식을 사들이면 시장에 나도는 주식 수가 줄어 남은 주식 하나의 몫이 커져요."
+   "explain": "배당락 이후에 사면 그해 배당을 받을 권리가 없어요."
   },
   {
-   "q": "AI 데이터센터에 큰돈을 쓰는 빅테크에서 자사주 매입은 어떻게 됐나요?",
+   "q": "한국 주식으로 배당을 받으려면 배당 받는 주주는 기준일 며칠 전에 이미 주식을 가진 사람일까요?",
    "options": [
-    "모두 두 배로 늘었어요",
-    "크게 줄었어요",
-    "법으로 금지됐어요",
-    "아무 변화가 없었어요"
+    "기준일 당일 아침",
+    "기준일 2영업일 전",
+    "기준일 다음 날",
+    "기준일 한 달 뒤"
    ],
    "answer": 1,
-   "explain": "설비투자에 돈이 몰리면서 큰 빅테크 회사들의 자사주 매입은 지난해보다 크게 줄었어요."
+   "explain": "산 뒤 2영업일이 지나야 주주 명부에 올라서, 기준일 2영업일 전에 이미 가진 사람이 배당을 받아요."
+  },
+  {
+   "q": "요즘 연말 배당락의 영향이 회사마다 다른 이유는?",
+   "options": [
+    "배당이 법으로 금지돼서",
+    "기준일을 이듬해 봄으로 옮긴 회사가 많아서",
+    "모든 회사가 같은 날 배당해서",
+    "주식시장이 닫혀서"
+   ],
+   "answer": 1,
+   "explain": "기준일을 12월 말에서 옮긴 회사는 연말에 사도 그 배당을 받지 못해 영향이 달라요."
   }
  ],
- "stage": 3,
- "date": "2026-12-27",
- "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ES05GN3RJVlo3dTZRQXlKc1RBaEZVV0pmbVY5MzBBREM1cFcwSE8zek50TVNwNEN5cmxFXzA3VU5oZkp6SHUwbDdXQ0R1d0ozcHJ1NXNDbGlYUQ?oc=5",
+ "stage": 2,
+ "date": "2026-12-28",
+ "news_url": "https://www.etoday.co.kr/news/view/2665252",
  "verified": true,
  "sources": [
-  "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm",
-  "https://finance.yahoo.com/technology/ai/articles/big-tech-ai-spending-spree-110001262.html",
-  "https://finance.yahoo.com/technology/articles/apple-doing-nothing-ai-still-152053831.html",
-  "https://startupfortune.com/big-tech-cut-stock-buybacks-83-in-2026-to-fund-the-ai-boom/"
+  "https://www.etoday.co.kr/news/view/2665252",
+  "https://www.hankyung.com/article/2026121752396",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750257.html",
+  "https://www.thinkingcatworks.com/posts/ex-dividend-date-explained"
  ]
 }

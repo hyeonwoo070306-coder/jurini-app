@@ -2450,6 +2450,66 @@
     "https://finance.yahoo.com/technology/articles/apple-doing-nothing-ai-still-152053831.html",
     "https://startupfortune.com/big-tech-cut-stock-buybacks-83-in-2026-to-fund-the-ai-boom/"
    ]
+  },
+  {
+   "id": "ai-2026-12-28",
+   "title": "배당락이 뭐길래 연말 변수일까요",
+   "terms": [
+    "ex_dividend",
+    "dividend_yield"
+   ],
+   "cards": [
+    "올해 마지막 거래 주간에 배당락이 시장의 변수로 꼽혔어요. 연말 배당과 관련된 일이에요.",
+    "배당은 회사가 번 돈 일부를 주주에게 나눠 주는 돈이에요. 기준일에 주주 명부에 있어야 받아요.",
+    "한국 주식은 산 뒤 2영업일이 지나야 내 이름으로 올라요. 그래서 배당 받는 주주는 기준일 2영업일 전에 이미 주인인 사람이에요.",
+    "배당락은 배당 받을 권리가 사라지는 날이에요. 배당금만큼 낮게 시작하기 쉽지만 실제 폭은 달라요.",
+    "요즘은 기준일을 이듬해 봄으로 옮긴 회사가 많아요. 다음엔 그 회사의 배당 기준일 공시를 먼저 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "배당락은 어떤 날일까요?",
+     "options": [
+      "배당 받을 권리가 사라지는 날",
+      "회사가 문을 닫는 날",
+      "배당을 두 배로 주는 날",
+      "주식이 새로 생기는 날"
+     ],
+     "answer": 0,
+     "explain": "배당락 이후에 사면 그해 배당을 받을 권리가 없어요."
+    },
+    {
+     "q": "한국 주식으로 배당을 받으려면 배당 받는 주주는 기준일 며칠 전에 이미 주식을 가진 사람일까요?",
+     "options": [
+      "기준일 당일 아침",
+      "기준일 2영업일 전",
+      "기준일 다음 날",
+      "기준일 한 달 뒤"
+     ],
+     "answer": 1,
+     "explain": "산 뒤 2영업일이 지나야 주주 명부에 올라서, 기준일 2영업일 전에 이미 가진 사람이 배당을 받아요."
+    },
+    {
+     "q": "요즘 연말 배당락의 영향이 회사마다 다른 이유는?",
+     "options": [
+      "배당이 법으로 금지돼서",
+      "기준일을 이듬해 봄으로 옮긴 회사가 많아서",
+      "모든 회사가 같은 날 배당해서",
+      "주식시장이 닫혀서"
+     ],
+     "answer": 1,
+     "explain": "기준일을 12월 말에서 옮긴 회사는 연말에 사도 그 배당을 받지 못해 영향이 달라요."
+    }
+   ],
+   "stage": 2,
+   "date": "2026-12-28",
+   "news_url": "https://www.etoday.co.kr/news/view/2665252",
+   "verified": true,
+   "sources": [
+    "https://www.etoday.co.kr/news/view/2665252",
+    "https://www.hankyung.com/article/2026121752396",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750257.html",
+    "https://www.thinkingcatworks.com/posts/ex-dividend-date-explained"
+   ]
   }
  ]
 }
