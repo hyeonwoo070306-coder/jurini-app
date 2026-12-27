@@ -308,6 +308,19 @@
   ],
   "SPCX": [
    {
+    "date": "2026-12-27",
+    "type": "watch",
+    "title": "머스크가 미국 어린이에게 스페이스X 주식을 나눠 주겠다고 밝혔어요",
+    "impact": "스페이스X 주식을 어린이 계좌에 2주씩 넣어 주는 계획이에요. 주주가 늘어 회사에 관심이 커지지만, 실제 방식과 규모는 더 지켜봐야 해요.",
+    "source": "IT조선",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TYURTRUxfeVFETm90eTdhcHN3NUtMOHBpQ1ltdlVOcGN3YnNMcGZNbkFoSmRRcHpueUFrRDhZYnl0d2ZFTDV6Y25qZzVZNWR0ZWtIY29vc2dTMUtDeEVOQk96M2VkczVnVGs0VUNQNlPSAXRBVV95cUxOUTJaWFpfWFJpdkdFcXExN3A0UFhDOFlvNG4zdnUtaGFMRkR0dzkzdTFzcFJ3TW9RMldYZEk2Wk9HNzlzUk5LUThtOEdleVo4Z3h0LVZiRnU0Wk1yWnBxREgwdU81Vm4tUlQwUHpJT1NTM3hUOQ?oc=5",
+    "terms": [
+     "market_cap",
+     "ipo"
+    ],
+    "learn": "주식 몇 주를 선물하면 그 아이도 회사의 아주 작은 주인이 돼요. 회사 가치가 큰 만큼 선물 규모도 커 보여요."
+   },
+   {
     "date": "2026-12-24",
     "type": "watch",
     "title": "스페이스X가 2027년 엔비디아 AI칩을 2500억 달러어치 살 것이라는 보도가 나왔어요",
@@ -345,18 +358,6 @@
      "capex"
     ],
     "learn": "로켓은 시험비행을 여러 번 해서 안전을 확인해요. 시험이 성공하면 사업이 한 걸음 나아갔다는 뜻이에요."
-   },
-   {
-    "date": "2026-12-21",
-    "type": "watch",
-    "title": "스페이스X가 스타십 16차 시험발사를 미뤘어요",
-    "impact": "발사가 늦어지면 계획한 일정도 함께 밀릴 수 있어요. 언제 다시 발사할지는 아직 지켜볼 일이에요.",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMmJqN1psSWJqcVRKNmxsdzVSem5oaDV6eHBBX0tKLTlhUHBua2w0VEpPTWQ5eWxXQ1dmM21oTDVUdjc1Vm1SdzdKdWJnN3prbjFwOEVPQnhybjFaaVpwaUlLcUk5MVBOYVF5TXhZU3ZYTjhlaDd4cXl4MXpvb1VTZQ?oc=5",
-    "terms": [
-     "satellite_internet"
-    ],
-    "learn": "스타십은 위성을 많이 실어 나를 큰 로켓이에요. 발사가 늦어지면 위성 인터넷 확장도 늦어질 수 있어요."
    }
   ],
   "META": [
@@ -834,6 +835,19 @@
   ],
   "V": [
    {
+    "date": "2026-12-26",
+    "type": "watch",
+    "title": "비자가 원화 스테이블코인을 해외에서 쓰도록 연결하는 시험을 한국 카드사와 해요",
+    "impact": "비자는 코인을 직접 만들지 않고, 해외에서 쓰고 결제하는 길만 맡는다고 해요. 새 결제 방식이 생겨도 비자 결제망을 쓰게 하려는 시도예요.",
+    "source": "블록체인투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90UHVTWng3ZUxTUU5rQXRTVmpNRThXWm9PekpRX2tsd1UyNjNwSXZNT3Y4T0pXSklCYzVER201cExDa1ZHQVU0TnVLeUhYbm5UcXZhaHZ3bExlWG0zSWJIaDZWdkpZY0ZiMWo4Q2RtTUk?oc=5",
+    "terms": [
+     "payment_network",
+     "exchange_rate"
+    ],
+    "learn": "결제망은 사는 사람과 파는 가게를 이어 주는 길이에요. 새 돈의 형태가 나와도 이 길을 맡으면 수수료를 벌 수 있어요."
+   },
+   {
     "date": "2026-12-07",
     "type": "good",
     "title": "비자가 카카오뱅크와 해외 결제용 체크카드를 내놨어요",
@@ -868,19 +882,6 @@
      "payment_network"
     ],
     "learn": "결제망은 카드 결제가 오가는 길이에요. AI 결제도 이 길을 타면 비자가 수수료를 벌어요."
-   },
-   {
-    "date": "2026-11-20",
-    "type": "bad",
-    "title": "비자·마스터카드·JP모건 고객 데이터가 제3자 사이버 공격으로 새 나갔대요",
-    "impact": "협력 업체가 해킹당해 고객 정보가 유출됐다고 해요. 신뢰가 중요한 결제 회사라서 어떻게 수습하는지가 중요해요.",
-    "source": "Investing.com 한국어",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xUHVaZ0hhOXdOUFBoVVM1Vm11YUlXdGs2SEQ5aU15QXdweFctM1k5YlFFa3FkNENEVW5DT196LTJrLUw1UVZXVjN3c29tdzFyM3dSWkNTNEw4UFExRktWbklkNExJZTQ2WmFTRDdLMko?oc=5",
-    "terms": [
-     "payment_network",
-     "cybersecurity"
-    ],
-    "learn": "결제 회사는 믿음이 생명이에요. 보안 사고가 나면 고객이 불안해할 수 있어요."
    }
   ],
   "JNJ": [
@@ -988,6 +989,19 @@
   ],
   "MA": [
    {
+    "date": "2026-12-27",
+    "type": "good",
+    "title": "마스터카드의 18억 달러 BVNK 인수가 올해 암호화폐 업계 최대 인수로 꼽혔어요",
+    "impact": "마스터카드가 코인 결제 회사를 사서 새 결제 기술을 얻으려는 거예요. 새 사업이 잘 붙는지는 앞으로 지켜봐야 해요.",
+    "source": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KU3B6aUd6SGRLLUZsYXlTNHVkSXJXcV9rTU90SHdqZm43WkotdVI5ZGd2eFRJOUNrVlJCbFN4MkRrOHJ6T0k5ZkVUSmNYSElT?oc=5",
+    "terms": [
+     "mna",
+     "payment_network"
+    ],
+    "learn": "인수합병(M&A)은 다른 회사를 사서 합치는 거예요. 직접 만들기보다 빨리 새 기술을 얻을 수 있어요."
+   },
+   {
     "date": "2026-12-10",
     "type": "watch",
     "title": "마스터카드가 연준 금리 인상 앞에서도 소비는 탄탄하다고 말했어요",
@@ -1023,18 +1037,6 @@
      "dividend_growth_stock"
     ],
     "learn": "자사주 매입과 배당 증가는 주주에게 돈을 돌려주는 대표적인 방법이에요."
-   },
-   {
-    "date": "2026-11-24",
-    "type": "good",
-    "title": "신한카드가 마스터카드와 아디다스 제휴카드를 내놨어요",
-    "impact": "마스터카드 결제망을 쓰는 카드가 늘어요. 결제가 많아질수록 수수료 수입이 커져요.",
-    "source": "머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFcURCSXJKRUJLUE0wVmJRTzBXSTB1ODVMbTdCeDdQRmtENlBuUkNLWnFKc19qUUdRcGNvYURPaGlVcjdVZ1FmWUx6dEtwTEItRl9wVHZoZkJSc2pwUi1mclc2Y1Q3NW1TUTlBdkR4NVo2MVVYYmg0QtIBfkFVX3lxTE9KNXhCVTI2SG9pSldmMVd6WV9YOFh5d1J4VGNCanhXdVQ0VkRvUGc0bXQ4RnZZVmh4YlFVVkJUYVJwLWtQeC12OFBqcVVZeFFGaE1xZjR1UGs1UWpjSlVVanlMRzRTVjViSDk0UWoydk5OaFFUVmFRSFp4NTdpZw?oc=5",
-    "terms": [
-     "payment_network"
-    ],
-    "learn": "결제망은 카드 결제를 이어 주는 길이에요. 결제가 많이 지나갈수록 수수료가 쌓여요."
    }
   ],
   "ABBV": [
@@ -1250,6 +1252,19 @@
   ],
   "PLTR": [
    {
+    "date": "2026-12-26",
+    "type": "good",
+    "title": "팔란티어가 미국 이민 행정 분야에서 2억 4,470만 달러 계약을 따냈다고 해요",
+    "impact": "정부 일감이 늘면 매출이 안정적으로 들어와요. 다만 정부 사업은 정치 분위기에 따라 흔들릴 수 있어요.",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUndzY1lKcFliZ21PaVFFSWxvVXRTTjZaZWp1bUtGd2RnbHJLQm45Z2R1R1dyQW1HV1ZpaVdteGxvWXpfQ01jUXpkMTBfWFNGQ0RKX3FKWFoteW9HS2hacjVuY0hpa3o3?oc=5",
+    "terms": [
+     "revenue",
+     "customer_concentration"
+    ],
+    "learn": "한 곳(정부)에 매출이 몰리면 그 고객이 바뀔 때 타격이 커요. 계약이 늘어도 의존도를 함께 봐요."
+   },
+   {
     "date": "2026-12-23",
     "type": "bad",
     "title": "팔란티어의 군사 AI '메이븐'을 프랑스·독일이 NATO에서 거부했다는 보도가 나왔어요",
@@ -1287,18 +1302,6 @@
      "customer_concentration"
     ],
     "learn": "방위산업은 나라가 주요 고객이에요. 한 고객 의존이 크면 계약 변화에 영향을 받아요."
-   },
-   {
-    "date": "2026-12-12",
-    "type": "watch",
-    "title": "팔란티어 CEO가 AI 주권을 강조했어요",
-    "impact": "나라와 기업이 자기 데이터를 스스로 지키며 AI를 쓰게 하겠다는 신사업 방향이에요.",
-    "source": "제민일보",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6TjZwaHN6bmFlLUNaQ0c2MDlLUlJpelppcTB6TFRHa202T2ZjU0o1bEpkcXlEX1l2eE9TVnVGX3BLSFNtekhfWlljN24tcXZYWW43RUJrM0FWQ1h3aHJIUFB4Zkp3Zw?oc=5",
-    "terms": [
-     "tam"
-    ],
-    "learn": "TAM은 한 사업이 노릴 수 있는 전체 시장 크기예요. 새 사업은 시장이 커질 수 있다는 뜻이에요."
    }
   ],
   "PG": [
@@ -2708,6 +2711,19 @@
   ],
   "005380": [
    {
+    "date": "2026-12-27",
+    "type": "bad",
+    "title": "올해 글로벌 판매에서 중국 BYD가 현대차를 57만 대 앞질렀다고 해요",
+    "impact": "전기차에 강한 BYD가 크게 커지면서 현대차와의 경쟁이 더 거세졌어요. 현대차는 로봇·신차로 맞서야 해요.",
+    "source": "데일리한국",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xcGVpdFJpeVhEa29vbGJxYnhOWXZNTFRpYUNVZFJ1VmJSSUFrTzZ6akplTlVaUDgwazAwZmh2NDZJaEkyc2lPeXVHZF9Ydi1lWVR5NVgySjZIcHl4SkFEQ2xCNjR3blN5V1lGSkREONIBc0FVX3lxTE1pWFpic0Z4TXFUbmt5LURDQnhrSmkxSnN4VWgtQ3lCZjEydHBZUVhiYWNsYzFFNHRJa0tZbXl2ZnRfemthXzhyY18wNEUxREZXN1QxeUJZZEtvR3Z0R0ZUaVJ5WWx1OWhIZU1XT1VDdndPNE0?oc=5",
+    "terms": [
+     "market_share",
+     "ev"
+    ],
+    "learn": "시장점유율은 전체 판매 중 내 몫이에요. 경쟁사가 앞서면 내 몫이 줄 수 있어요."
+   },
+   {
     "date": "2026-12-23",
     "type": "good",
     "title": "현대차가 인도에서 약 50만 평 연구개발 부지를 배정받았어요",
@@ -2744,18 +2760,6 @@
      "data_center"
     ],
     "learn": "설비투자는 공장이나 건물에 쓰는 큰돈이에요. 나중에 돈을 벌어다 줄 수도 있지만 당장은 부담이 돼요."
-   },
-   {
-    "type": "good",
-    "title": "로봇 사업 기대로 현대차 주식이 하루에 크게 올랐고 그룹주도 함께 올랐어요",
-    "impact": "로봇 사업이 새 성장 거리가 될 거라는 기대가 모였어요. 기대가 실제 실적으로 이어질지는 아직 알 수 없어요.",
-    "source": "매일경제",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LYUFvUWg2UnpGdF9ZQk4zRkFPdWpnZFJLMzF5N3FKZS1VNWdNWmQ1YkhuQ3JpZ3V4c3p2MFBWUlJRZXhyMC1za3d1eEpfRVhvMWc?oc=5",
-    "terms": [
-     "market_cap"
-    ],
-    "learn": "시가총액은 회사 전체의 주식 값이에요. 기대가 커지면 시가총액이 빠르게 늘기도 해요.",
-    "date": "2026-12-21"
    }
   ],
   "034730": [
@@ -2917,6 +2921,19 @@
   ],
   "000660": [
    {
+    "date": "2026-12-27",
+    "type": "watch",
+    "title": "SK하이닉스 미국 ADR과 국내 주식 사이 가격 차이가 40%대로 여전하다고 해요",
+    "impact": "같은 회사인데 미국과 한국에서 값이 달라요. ADR을 한국 주식으로 바꾸는 데 제약이 있어 차이가 쉽게 안 줄어요.",
+    "source": "산경투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90Ym9TOVhWU0tseGs5aHdzOWNvRHNsZ21aYUZaRS1icWNXcVQ0T2hmSHp6VjY4bUhpaXlmV1hZVzhVNnczR29nUGxpN3gyaEJEVUo5VjBWSmhISVdabU94T3dta0lvTDNYVmFlQ0hOeXTSAXRBVV95cUxOTUNINmlIWkt2MTlNaVd4M0N3UFBTUTUtaFRvWnBsbXZtd2hQMUtneFVRcGR5Z3VUWGlENU42dGZteldCdnYwYy1Vbzc3SEpaYlJ1M0xhSVBfSUNGUnZrUmRZaDdFcWc5cVBfUHNfaGpHMW9BdQ?oc=5",
+    "terms": [
+     "stock",
+     "exchange_rate"
+    ],
+    "learn": "ADR은 한국 회사 주식을 미국에서 사고팔 수 있게 만든 증서예요. 서로 바꾸기 어려우면 값이 따로 놀 수 있어요."
+   },
+   {
     "date": "2026-12-24",
     "type": "watch",
     "title": "SK하이닉스가 AI·반도체 펀드에 13조 4,000억 원을 현금으로 출자한다고 해요",
@@ -2954,19 +2971,6 @@
     ],
     "learn": "메모리 반도체는 데이터를 저장하는 칩이에요. 이 시장이 좋고 나쁜지에 따라 두 회사 실적이 크게 달라져요.",
     "date": "2026-12-23"
-   },
-   {
-    "date": "2026-12-22",
-    "type": "watch",
-    "title": "외국인이 SK하이닉스를 삼성전자보다 두 배 넘게 팔았어요",
-    "impact": "반도체 실적이 정점이라는 걱정과 미국의 중국 규제 소식 때문에 외국인이 팔았다고 해요. 내년 코스피가 반등할지는 외국인이 다시 사는지에 달렸어요.",
-    "source": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmeU9qZk1qSGhzTDFKN3Z4X1l6WVFCQ3J6UnpDQVhCZjlnTkIzb0xxWUZtdnFvRWNLWWtrYTJ5aVZzbGdzdnFYN0RKcFpsbncyd3dWR1AwaER0cjZCa25ORdIBeEFVX3lxTE4yWW1JVjFCZEdiTm5BNTNsTTRnalZFUmRITnFFOXk4WElTVFAzai1aUG1mMXk4OC1ZNWc3TmhRaGVLUHg2UUFZV2ttcGRlODJVZ2lHcEQyWmFRaUFMVHZ1Y283cHJWbUNPRk9Vd2lBaUdEVEh5NTY3NA?oc=5",
-    "terms": [
-     "kospi_kosdaq",
-     "memory"
-    ],
-    "learn": "외국인 투자자는 한국 증시에서 큰 비중을 차지해요. 외국인이 많이 팔면 그 종목은 내려가기 쉬워요."
    }
   ],
   "066570": [
@@ -3653,6 +3657,19 @@
   ],
   "000720": [
    {
+    "date": "2026-12-27",
+    "type": "bad",
+    "title": "10대 건설사의 올해 분양이 목표의 약 3분의 2에 그쳤다고 해요",
+    "impact": "집을 짓고 팔려던 계획이 많이 밀렸다는 뜻이에요. 내년 공급도 불투명해서 건설사 매출 걱정이 이어져요.",
+    "source": "노컷뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1URGhLbzBKQjR6SFRWZGpoRUdPYVV3NXlTTkswWS1VYXZUQVlKb2k2Ny1OTmZxTEg3QngxRkZPU2NQYUR2OFo0UFdQeUhvekp6TUNoMg?oc=5",
+    "terms": [
+     "revenue",
+     "backlog"
+    ],
+    "learn": "수주잔고는 앞으로 지을 일감이에요. 분양이 부진하면 새 일감이 줄 수 있어요."
+   },
+   {
     "date": "2026-12-23",
     "type": "watch",
     "title": "공공기관 지방이전 발표에 건설 관련 회사들이 눈길을 받았어요",
@@ -3688,19 +3705,6 @@
     ],
     "learn": "사고 조사·보상에 드는 비용은 이익을 줄일 수 있어요. 건설사는 안전 관리가 중요해요.",
     "date": "2026-12-21"
-   },
-   {
-    "date": "2026-12-19",
-    "type": "good",
-    "title": "현대건설이 도시정비 수주 15조 원을 넘어 역대 최대를 기록했어요",
-    "impact": "재건축·재개발 일감이 많이 쌓였어요. 앞으로 몇 년간 공사를 하며 매출이 잡힐 거예요.",
-    "source": "월드투데이",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16SUtrU205VkhScVplYy1iVk1zSnlDWER3c3RSREZfTWxnUlppX2V0azRqaTc5Tko5UDN5OUFsQVRTSVhmZEcwbEZ0M0hjdWpoSmtDdGE4TGUzUlJxZ1Q2MUlXdWxQbl9lMGgweGR3?oc=5",
-    "terms": [
-     "backlog",
-     "revenue"
-    ],
-    "learn": "수주는 공사를 따낸 거예요. 아직 매출이 아니고 공사가 진행되면서 조금씩 매출로 잡혀요."
    }
   ],
   "009540": [
