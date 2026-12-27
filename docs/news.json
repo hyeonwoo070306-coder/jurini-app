@@ -1,7 +1,20 @@
 {
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
+  {
+   "date": "2026-12-27",
+   "type": "watch",
+   "title": "올해 마지막 거래 주간에 배당락과 미국 금리 걱정이 변수로 꼽혀요",
+   "impact": "배당을 받을 권리가 사라지는 배당락 날에는 배당주가 흔들리기 쉬워요. 미국 연준의 금리 방향도 시장이 지켜보는 일이에요.",
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2665252",
+   "terms": [
+    "ex_dividend",
+    "fed_fomc"
+   ],
+   "learn": "배당락은 배당 받을 권리가 없어지는 날이에요. 이날 주가가 조정되는 건 흔한 일이에요."
+  },
   {
    "date": "2026-12-24",
    "type": "good",
@@ -201,6 +214,18 @@
   ],
   "GOOGL": [
    {
+    "date": "2026-12-27",
+    "type": "good",
+    "title": "알파벳이 엔비디아에 맞설 AI 칩 TPU 공급을 늘린다는 보도가 나왔어요",
+    "impact": "자기 칩을 외부에 더 팔면 새 매출이 생기고 AI 칩을 엔비디아에만 기대지 않아도 돼요. 아직 성과는 지켜봐야 해요.",
+    "source": "더페어",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNeVdoY0I3Qmt3V3Fkd1N3QU5uWXQtdWpDQVI0UEJKUnp0Z19rSkF0WFRrcHJNODZNN0VXV2JrZnN0NjdJd2N4eC1FNUlLUURlOTRYc0RTWHdnMUdaOGFLaXMxcGpiWlBEalFaYmt5cjjSAXRBVV95cUxOTXJZTWJKUC0tSDBnMl84dnB2OV9YaHdtWkY4UGFkcUloTFlTLTQzcVMzdzMwQk02bmxyTkdBUzE5OGNLQ29XbmlDZWk1WUM2TGFQMFV4SnllR3RKX2h2NkdpZ2I2TTBiUks5M1lFSG9pTFRZSA?oc=5",
+    "terms": [
+     "capex"
+    ],
+    "learn": "설비투자(CAPEX)는 칩·공장 같은 설비에 쓰는 돈이에요. 이 돈이 나중에 매출로 돌아오는지가 중요해요."
+   },
+   {
     "date": "2026-12-22",
     "type": "watch",
     "title": "구글이 검색은 늘었지만 AI 답변으로 돈 버는 건 아직 적다고 인정했어요",
@@ -237,19 +262,6 @@
      "fcf"
     ],
     "learn": "잉여현금흐름은 번 돈에서 꼭 써야 할 투자비를 뺀 현금이에요. 이게 마이너스면 번 돈보다 더 쓰고 있다는 뜻이에요."
-   },
-   {
-    "date": "2026-12-18",
-    "type": "good",
-    "title": "구글이 코딩 비용을 최대 30% 줄여 주는 AI 모델을 새로 내놓았어요",
-    "impact": "개발자가 쓰는 AI 도구가 더 싸지면 기업 고객을 끌어오기 쉬워져요. 구글의 AI 사업이 넓어질 수 있는 소식이에요.",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWpNVjJhSjMxbGdwYUlvazZFUFVpYmV4WTVkLXU5b3lrZ282MUYxVlZuQU1oZUtpekpJZzhXY045cnpia3YyOWJIakd4WGpCY3hwTm9QcTBWVlEtcnEyVEg4Yk1oNzQzNjBoUENfT1dJZ01PWmpLQ0hTVzVFWFJYWQ?oc=5",
-    "terms": [
-     "rnd",
-     "cloud"
-    ],
-    "learn": "R&D는 연구개발비예요. 새 AI 모델처럼 신제품은 이런 투자에서 나와요."
    }
   ],
   "AMZN": [
@@ -573,6 +585,18 @@
   ],
   "BRK.B": [
    {
+    "date": "2026-12-27",
+    "type": "watch",
+    "title": "버핏의 세 자녀가 버크셔 의결권의 29.6%를 갖게 됐다는 소식이에요",
+    "impact": "회사의 중요한 결정에 투표하는 힘이 버핏 가족에게 이어진다는 뜻이에요. 앞으로 경영 방향이 어떻게 될지 지켜볼 일이에요.",
+    "source": "OBC 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aMjZ1aE02WmVPOWpReFdPSFU3U0pRZnBPU05WN042WVZyZVBYUEg4aDI2dlZ2MXlOcklkUmFYeVZ6WTFYMmhudjcwYXFuREJ3T3BmZDlfSm9qOG40LTRyMjFMbWYycHJIenc?oc=5",
+    "terms": [
+     "stock_index"
+    ],
+    "learn": "의결권은 주주총회에서 투표할 수 있는 힘이에요. 지분이 많을수록 회사 결정에 영향이 커요."
+   },
+   {
     "date": "2026-12-21",
     "type": "watch",
     "title": "버핏 유산 공동관리인이 버크셔 A주 38.4% 보유를 신고했어요",
@@ -610,19 +634,6 @@
      "largest_shareholder"
     ],
     "learn": "공시는 회사나 큰 주주가 중요한 일을 투자자에게 알리는 거예요. 큰 주주가 지분을 늘리면 그 회사를 좋게 본다는 뜻일 수 있지만, 그 자체가 정답은 아니에요."
-   },
-   {
-    "date": "2026-12-18",
-    "type": "watch",
-    "title": "버크셔 해서웨이가 자사주 매입과 주택 건설업체 인수에 나섰다는 소식이 나왔어요",
-    "impact": "회사가 자기 주식을 사들이고 새 사업을 사는 일이에요. 투자자들이 이 결정을 어떻게 받아들이는지가 관심사예요.",
-    "source": "Simply Wall St",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGgwOExRcVRBRmNWWmV6MnRmMHVzYy1pYWVyZnhCeThYY3QycVNMS0xPRXVSRWlzTVBOcXJIZVRId0dnNHl6ZG1KU3YtMVBFNlVjRFR2elhINnZVekd3WlZBSlZDaTJ4ZVNjeHlQSnd2T2s2ZS1CVnBwUm0wR3Q1RTg2OVVkU3c1UkRjMWVYM21oYldiTjM3RlNxQlItNExwSGd3c2ZHVUN3Z1lDWFHSAbMBQVVfeXFMT25nT2dYZXhzX2llM21lcGJldzBadEJENHAwYWEtYndJV3g1clNQNVRfRjJRb253SnVRZWUyVFBkeXRMTFZjY255VWYtRmdzNmdvOHJxcGhTMDZtdWF0czZrWDNSRmlGVGJ4NDVBSVF4V3NEdVZic21peVZJdm1Bbmg5ZUhLakQyWm1mSkFIakdFZm51amVWbzZkelc1WDBSWjB1MnZuc2hITWR2MDNuLURNakk?oc=5",
-    "terms": [
-     "buyback",
-     "mna"
-    ],
-    "learn": "자사주 매입은 회사가 자기 주식을 사는 거예요. 남은 주식의 몫이 커지는 효과가 있어요. 인수합병은 다른 회사를 사는 일이에요."
    }
   ],
   "WMT": [
@@ -937,6 +948,18 @@
   ],
   "XOM": [
    {
+    "date": "2026-12-27",
+    "type": "good",
+    "title": "미국 재무장관이 EU의 러시아 LNG 금지로 미국산 공급이 늘 것이라고 했어요",
+    "impact": "유럽이 러시아산 가스를 못 쓰면 미국 에너지 회사가 그 자리를 채울 기회가 생겨요. 엑슨모빌도 수혜 후보로 거론됐어요.",
+    "source": "TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMFJpZ25zT0h6Y1FYSXNFdWJlYWdFV3BoY3lvRnJaVWpIWURSUXJDYjdKWWxtUHdacGFvQVhMeGlQQUJobFlPWlZ4Wk5wMVlyaWFHcnFzay1jZG5wWlloY28zZTFncjJ1VkwtMkVNdGE3N1NnX2JkbDFjMUZMUnNKOWlqcXlWMDdCVHhUMTM2ZGlQdGxpbk9sUnRZcHlTYVozTkh6cnZjU2tja0xkWC15VDl3WDd3QQ?oc=5",
+    "terms": [
+     "capex"
+    ],
+    "learn": "LNG는 액체로 만든 천연가스예요. 사 가는 나라가 늘면 파는 회사의 일감이 늘어요."
+   },
+   {
     "date": "2026-12-22",
     "type": "watch",
     "title": "중동 선박 공격으로 브렌트유가 크게 올라 엑슨모빌에 관심이 쏠렸어요",
@@ -973,18 +996,6 @@
      "capex"
     ],
     "learn": "설비투자(CAPEX)는 공장·시설에 쓰는 돈이에요. 에너지 회사는 이런 큰 투자가 나중 수익의 바탕이 돼요."
-   },
-   {
-    "date": "2026-12-16",
-    "type": "watch",
-    "title": "미 재무장관이 중동 산유국의 생산이 전쟁 전 수준으로 돌아왔다고 말했어요",
-    "impact": "기름 공급이 늘면 유가가 내리기 쉬워서 석유 회사 수익에는 부담이에요. 정세에 따라 다시 바뀔 수 있어요.",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZVVpZ1l4NUdpSWRqanNHdHBaUGJ6VW1UZWViZGhPbVpRTnBmNnRMSVdLbDJEekR1VktXWTRsZEJsYzd1eUdzMUhEWVBIOE9zc2g3MXpydE5TRXUyRTFWYlFNNXpEeHlUQjNTUl9ENkJYUzhwSW8yZHNuVHI2ZWk3NTQtbjByajgweEVITHBkdTdYc2RrWk10Uk1LUERnaHByM09vLU14anU5cFJvOU9kUFhGSFhnYlBXdFYyQg?oc=5",
-    "terms": [
-     "oil_price"
-    ],
-    "learn": "석유가 모자랄 걱정이 크면 유가에 웃돈이 붙어요. 공급이 정상으로 돌아오면 그 웃돈이 빠져요."
    }
   ],
   "MA": [
@@ -1041,6 +1052,18 @@
   ],
   "ABBV": [
    {
+    "date": "2026-12-27",
+    "type": "good",
+    "title": "애브비의 새 약 스카이리치 분기 매출이 휴미라 전성기 때를 넘어섰어요",
+    "impact": "주력 약 휴미라의 매출이 줄어도 새 약이 빈자리를 채우고 있다는 뜻이라 회사에 좋은 소식이에요.",
+    "source": "Martin Cid Magazine",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPVEVfTW1FM3UxLW1lc3lzdEY5ckFKUC1lOURDN240Sl9EeXpYc0xDSVY3TFJoRWx0aWF0Y2xKSGhYdF9tenc4S1ZjeHdQQ1BTZTYzRFUzbzdIdDNyV2VwckMxYWV3RVhBbmhsQ2h0dGpkb3BQZVFudnVDeG5QczlqY3U0Qk5VTTRDR0hEaUZyRF9LQ3g5STAwVURaRWVBeGdKcWVZUlFZUXJmT3JxeGRnU0VpUGNBVkNVU2tFTGNBWFpfdGFxMzFpNzJUdzBKOUdpNnp3UVQ1aVhibHEwWVo1X1RPWjNNQUZjV3k0STdkdmp6MmtXYnY5eTltdlYzNnVmQzNMUlU5RzhJSEtBQUpwMWV0aHhjRjAzSm5OZjRZX0dUZVYtbkJpa3BieFNWdw?oc=5",
+    "terms": [
+     "consensus"
+    ],
+    "learn": "한 약에 기대는 회사는 그 약이 약해지면 흔들려요. 새 약이 잘 팔리면 그 걱정이 줄어요."
+   },
+   {
     "date": "2026-12-21",
     "type": "watch",
     "title": "애브비가 중국 회사의 비만약 후보물질을 들여오는 계약(약 22억 달러 규모)을 맺었어요",
@@ -1077,18 +1100,6 @@
      "pipeline"
     ],
     "learn": "파이프라인은 개발 중인 신약 목록이에요. 임상을 통과해야 약으로 팔 수 있어요."
-   },
-   {
-    "date": "2026-12-16",
-    "type": "good",
-    "title": "애브비의 다발골수종 신약이 미국에서 신속심사 대상으로 지정됐어요",
-    "impact": "심사가 더 빨리 진행되어 신약이 환자에게 더 일찍 쓰일 수 있어요. 승인이 확정된 것은 아니에요.",
-    "source": "뉴스더보이스헬스케어",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UR3FNMUYzYWVKUzV2UVdnN0ROc2pDbW41d3A5VDNHVXpNUktWcGxHQWVsSmdCUTF6ZWRqWmd2S01sQkY0R3lKZkRianFpN01VTkIwYUcwOXlIVmNBMGlKY3pJZ2hoN3d6a1dfdHU1QQ?oc=5",
-    "terms": [
-     "pipeline"
-    ],
-    "learn": "파이프라인은 개발 중인 신약 목록이에요. 임상을 통과하고 승인을 받아야 약을 팔 수 있어요."
    }
   ],
   "COST": [
@@ -2657,6 +2668,19 @@
   ],
   "005930": [
    {
+    "date": "2026-12-27",
+    "type": "watch",
+    "title": "삼성전자 배당락과 미국 금리 걱정이 올해 마지막 고비로 꼽혔어요",
+    "impact": "배당을 받을 수 있는 날이 지나 배당락이 오고, 미국 금리 걱정도 겹쳐 연말 시장이 흔들릴 수 있다는 내용이에요.",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GeVl1YjlEbWQ5QWZOSXVEZ3RERVpFZ0JDYnRYdEZVR1A4Q1dXRFg0T1Nab082TWJYYVAtQlRCMEVUeUI0Rk4wU29aempLamNKUWc?oc=5",
+    "terms": [
+     "ex_dividend",
+     "interest_rate"
+    ],
+    "learn": "배당락은 배당 받을 권리가 없어지는 날이에요. 이날 주가가 내려도 배당만큼 조정된 것일 수 있어요."
+   },
+   {
     "date": "2026-12-24",
     "type": "watch",
     "title": "삼성전자·SK하이닉스의 약 50조 원 배당이 다음 주 시장 자금 흐름을 바꿀지 관심이에요",
@@ -2694,19 +2718,6 @@
      "semiconductor"
     ],
     "learn": "삼성전자와 SK하이닉스는 코스피에서 비중이 커서 두 회사가 움직이면 지수 전체가 흔들려요."
-   },
-   {
-    "date": "2026-12-22",
-    "type": "good",
-    "title": "삼성전자가 하반기 성과급을 공지했어요. 반도체(DS)부문은 최대 월 기본급의 100%예요",
-    "impact": "직원 보상이 사업별 실적에 따라 달라졌어요. 메모리가 잘 번 만큼 크게 나왔고, 가전은 상대적으로 적어요. 회사의 비용이 늘 수 있지만 사업 성적 차이를 보여줘요.",
-    "source": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40QlhNckdvVDNBOFFQVlo2d2drdFZUMnpaSFF4X3ZBT1hBajhhZnNtdUp3UFl6T0xjMGRhWW5wLTlCeUN2MDlBQV9hWHB1dw?oc=5",
-    "terms": [
-     "operating_income",
-     "memory"
-    ],
-    "learn": "영업이익은 본업으로 번 돈이에요. 성과급은 이 이익을 낸 사업부에 더 많이 돌아가요."
    }
   ],
   "005380": [
@@ -2923,6 +2934,19 @@
    {
     "date": "2026-12-27",
     "type": "watch",
+    "title": "하나증권이 SK하이닉스 4분기 영업이익 전망을 99조 원으로 조금 낮췄어요",
+    "impact": "증권사들의 예상치가 조금 내려갔지만 여전히 아주 큰 이익을 낼 것으로 본다는 뜻이에요. 실제 발표 때 예상과 비교해 봐야 해요.",
+    "source": "인포스탁데일리",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJczQ0MzB1S1p4TUNoUXJiQjlmUjQ4UTczZW42eFF4UkpJdTAweUZQNG1yMnRlSFNRdlFIZ3ZpeE5HUjkxV1JFQ0N6QjFhX25nOExzS19pd0JRSXF6NjNqMV8tNWh6MlByOUFUdm5vRGMxZTN5S1E?oc=5",
+    "terms": [
+     "consensus",
+     "earnings_surprise"
+    ],
+    "learn": "컨센서스는 증권사 예상 평균이에요. 실제 실적이 이보다 높으면 좋은 소식, 낮으면 아쉬운 소식으로 받아들여요."
+   },
+   {
+    "date": "2026-12-27",
+    "type": "watch",
     "title": "SK하이닉스 미국 ADR과 국내 주식 사이 가격 차이가 40%대로 여전하다고 해요",
     "impact": "같은 회사인데 미국과 한국에서 값이 달라요. ADR을 한국 주식으로 바꾸는 데 제약이 있어 차이가 쉽게 안 줄어요.",
     "source": "산경투데이",
@@ -2958,19 +2982,6 @@
      "net_cash"
     ],
     "learn": "투자(capex)는 미래를 위해 쓰는 큰돈이에요. 쌓아 둔 현금을 어디에 쓰는지가 회사의 성장 계획을 보여줘요."
-   },
-   {
-    "type": "watch",
-    "title": "외국인이 삼성전자·SK하이닉스를 다시 사들이며 긴 파는 흐름이 끊겼어요",
-    "impact": "두 회사는 외국인 거래 비중이 커서 외국인 움직임이 중요해요. 반도체 경기와 함께 앞으로의 흐름을 지켜볼 일이에요.",
-    "source": "데일리25",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNDhkM0UteW15c3lra05NUDAweDVwTGFYQ3FvV0xxa2hUYTRiME9BaEtZcGtIc1RVSUZWdmtndExqcHFUYVRTYUs1OWMyRGlWcHJkc0RqQzJ2ellIc2JwSEJsajhQclNBM19VX19B?oc=5",
-    "terms": [
-     "memory",
-     "semiconductor"
-    ],
-    "learn": "메모리 반도체는 데이터를 저장하는 칩이에요. 이 시장이 좋고 나쁜지에 따라 두 회사 실적이 크게 달라져요.",
-    "date": "2026-12-23"
    }
   ],
   "066570": [
