@@ -2510,6 +2510,67 @@
     "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750257.html",
     "https://www.thinkingcatworks.com/posts/ex-dividend-date-explained"
    ]
+  },
+  {
+   "id": "ai-2026-12-29",
+   "title": "연말 소비가 강하면 왜 금리가 변수일까요",
+   "terms": [
+    "gdp",
+    "inflation",
+    "interest_rate"
+   ],
+   "cards": [
+    "미국 연말 쇼핑 철 소비가 예상보다 강하다는 집계가 나왔어요. 아직 중간 집계라 최종 숫자는 나중에 나와요.",
+    "소비는 사람들이 물건과 서비스에 쓴 돈이에요. 미국에서는 소비가 GDP를 이루는 가장 큰 부분이에요.",
+    "다만 물건값이 오르면 쓴 돈이 늘어 보여요. 그래서 물가 영향을 뺀 숫자인지 같이 봐야 해요.",
+    "소비가 튼튼하면 경제가 버틴다는 신호예요. 하지만 물가가 쉽게 안 잡혀 금리를 내리기 어렵다고 보는 시각도 있어요.",
+    "다음에 소비 뉴스를 보면 물가를 뺀 숫자인지, 그 뒤 금리 이야기가 어떻게 나오는지 함께 살펴봐요."
+   ],
+   "quiz": [
+    {
+     "q": "미국 GDP를 이루는 가장 큰 부분은 무엇일까요?",
+     "options": [
+      "소비",
+      "수출",
+      "정부 건물",
+      "기업 광고"
+     ],
+     "answer": 0,
+     "explain": "미국 경제에서 소비가 GDP의 가장 큰 부분이에요."
+    },
+    {
+     "q": "소비 지출 숫자를 볼 때 물가 영향을 빼고 봐야 하는 이유는?",
+     "options": [
+      "물건값이 올라도 쓴 돈은 늘어 보여서",
+      "숫자가 너무 작아서",
+      "날짜가 달라서",
+      "회사 이름이 바뀌어서"
+     ],
+     "answer": 0,
+     "explain": "값이 오른 만큼 쓴 돈이 늘어 보일 수 있어서, 물가를 뺀 실질 숫자도 같이 봐요."
+    },
+    {
+     "q": "소비가 강하다는 소식에 금리 걱정이 함께 나오는 이유로 알맞은 것은?",
+     "options": [
+      "물가가 쉽게 안 잡힐 수 있다고 보는 시각이 있어서",
+      "은행이 문을 닫아서",
+      "주식시장이 쉬어서",
+      "환율이 사라져서"
+     ],
+     "answer": 0,
+     "explain": "소비가 강하면 물가가 잘 안 내려갈 수 있어 금리를 내리기 어렵다고 보는 시각이 있어요."
+    }
+   ],
+   "stage": 2,
+   "date": "2026-12-29",
+   "news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQnJnMTJZbkhwV0IxNWtNb2otSXRqeGZKbUY1TEV2X3VFUG90ZEQ3aC0zQnJFQWpDSFozUUlEQloyZzlydFB1MzNBR1pibVlQdDhnN09kbzFLTWtVUXJyVTRDZ0ZWc1FzbTZ0ZGF6eDVfb0pPSE9CVGRETDN6dE95NQ?oc=5",
+   "verified": true,
+   "sources": [
+    "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
+    "https://www.emarketer.com/content/holiday-retail-sales-2026-beat-forecasts-online-growth-gta-vi",
+    "https://www.census.gov/retail/mrts_general_faqs.html",
+    "https://eb.com/money/what-is-the-us-retail-sales-report"
+   ]
   }
  ]
 }

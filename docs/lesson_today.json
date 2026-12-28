@@ -1,60 +1,61 @@
 {
- "id": "ai-2026-12-28",
- "title": "배당락이 뭐길래 연말 변수일까요",
+ "id": "ai-2026-12-29",
+ "title": "연말 소비가 강하면 왜 금리가 변수일까요",
  "terms": [
-  "ex_dividend",
-  "dividend_yield"
+  "gdp",
+  "inflation",
+  "interest_rate"
  ],
  "cards": [
-  "올해 마지막 거래 주간에 배당락이 시장의 변수로 꼽혔어요. 연말 배당과 관련된 일이에요.",
-  "배당은 회사가 번 돈 일부를 주주에게 나눠 주는 돈이에요. 기준일에 주주 명부에 있어야 받아요.",
-  "한국 주식은 산 뒤 2영업일이 지나야 내 이름으로 올라요. 그래서 배당 받는 주주는 기준일 2영업일 전에 이미 주인인 사람이에요.",
-  "배당락은 배당 받을 권리가 사라지는 날이에요. 배당금만큼 낮게 시작하기 쉽지만 실제 폭은 달라요.",
-  "요즘은 기준일을 이듬해 봄으로 옮긴 회사가 많아요. 다음엔 그 회사의 배당 기준일 공시를 먼저 봐요."
+  "미국 연말 쇼핑 철 소비가 예상보다 강하다는 집계가 나왔어요. 아직 중간 집계라 최종 숫자는 나중에 나와요.",
+  "소비는 사람들이 물건과 서비스에 쓴 돈이에요. 미국에서는 소비가 GDP를 이루는 가장 큰 부분이에요.",
+  "다만 물건값이 오르면 쓴 돈이 늘어 보여요. 그래서 물가 영향을 뺀 숫자인지 같이 봐야 해요.",
+  "소비가 튼튼하면 경제가 버틴다는 신호예요. 하지만 물가가 쉽게 안 잡혀 금리를 내리기 어렵다고 보는 시각도 있어요.",
+  "다음에 소비 뉴스를 보면 물가를 뺀 숫자인지, 그 뒤 금리 이야기가 어떻게 나오는지 함께 살펴봐요."
  ],
  "quiz": [
   {
-   "q": "배당락은 어떤 날일까요?",
+   "q": "미국 GDP를 이루는 가장 큰 부분은 무엇일까요?",
    "options": [
-    "배당 받을 권리가 사라지는 날",
-    "회사가 문을 닫는 날",
-    "배당을 두 배로 주는 날",
-    "주식이 새로 생기는 날"
+    "소비",
+    "수출",
+    "정부 건물",
+    "기업 광고"
    ],
    "answer": 0,
-   "explain": "배당락 이후에 사면 그해 배당을 받을 권리가 없어요."
+   "explain": "미국 경제에서 소비가 GDP의 가장 큰 부분이에요."
   },
   {
-   "q": "한국 주식으로 배당을 받으려면 배당 받는 주주는 기준일 며칠 전에 이미 주식을 가진 사람일까요?",
+   "q": "소비 지출 숫자를 볼 때 물가 영향을 빼고 봐야 하는 이유는?",
    "options": [
-    "기준일 당일 아침",
-    "기준일 2영업일 전",
-    "기준일 다음 날",
-    "기준일 한 달 뒤"
+    "물건값이 올라도 쓴 돈은 늘어 보여서",
+    "숫자가 너무 작아서",
+    "날짜가 달라서",
+    "회사 이름이 바뀌어서"
    ],
-   "answer": 1,
-   "explain": "산 뒤 2영업일이 지나야 주주 명부에 올라서, 기준일 2영업일 전에 이미 가진 사람이 배당을 받아요."
+   "answer": 0,
+   "explain": "값이 오른 만큼 쓴 돈이 늘어 보일 수 있어서, 물가를 뺀 실질 숫자도 같이 봐요."
   },
   {
-   "q": "요즘 연말 배당락의 영향이 회사마다 다른 이유는?",
+   "q": "소비가 강하다는 소식에 금리 걱정이 함께 나오는 이유로 알맞은 것은?",
    "options": [
-    "배당이 법으로 금지돼서",
-    "기준일을 이듬해 봄으로 옮긴 회사가 많아서",
-    "모든 회사가 같은 날 배당해서",
-    "주식시장이 닫혀서"
+    "물가가 쉽게 안 잡힐 수 있다고 보는 시각이 있어서",
+    "은행이 문을 닫아서",
+    "주식시장이 쉬어서",
+    "환율이 사라져서"
    ],
-   "answer": 1,
-   "explain": "기준일을 12월 말에서 옮긴 회사는 연말에 사도 그 배당을 받지 못해 영향이 달라요."
+   "answer": 0,
+   "explain": "소비가 강하면 물가가 잘 안 내려갈 수 있어 금리를 내리기 어렵다고 보는 시각이 있어요."
   }
  ],
  "stage": 2,
- "date": "2026-12-28",
- "news_url": "https://www.etoday.co.kr/news/view/2665252",
+ "date": "2026-12-29",
+ "news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQnJnMTJZbkhwV0IxNWtNb2otSXRqeGZKbUY1TEV2X3VFUG90ZEQ3aC0zQnJFQWpDSFozUUlEQloyZzlydFB1MzNBR1pibVlQdDhnN09kbzFLTWtVUXJyVTRDZ0ZWc1FzbTZ0ZGF6eDVfb0pPSE9CVGRETDN6dE95NQ?oc=5",
  "verified": true,
  "sources": [
-  "https://www.etoday.co.kr/news/view/2665252",
-  "https://www.hankyung.com/article/2026121752396",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750257.html",
-  "https://www.thinkingcatworks.com/posts/ex-dividend-date-explained"
+  "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
+  "https://www.emarketer.com/content/holiday-retail-sales-2026-beat-forecasts-online-growth-gta-vi",
+  "https://www.census.gov/retail/mrts_general_faqs.html",
+  "https://eb.com/money/what-is-the-us-retail-sales-report"
  ]
 }
