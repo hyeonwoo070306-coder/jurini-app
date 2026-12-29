@@ -221,6 +221,31 @@
     "https://www.stocktradersalmanac.com/Alert/20220104.aspx",
     "https://us.plus500.com/en/newsandmarketinsights/santa-rally-what-is-santa-claus-rally-and-is-it-real"
    ]
+  },
+  {
+   "id": "geopolitical_risk",
+   "term": "지정학 위험",
+   "definition": "전쟁, 제재, 무역 갈등처럼 나라 사이 정치 일이 경제와 시장을 흔들 수 있는 위험이에요.",
+   "example": "나라 사이 충돌 뉴스가 나오면 투자자들이 조심스러워져 시장이 출렁일 수 있어요.",
+   "why": "불확실성이 커지면 사람들이 위험을 피하려 해서 시장 분위기가 바뀌기 쉬워요.",
+   "category": "주식 기본",
+   "verified": true,
+   "sources": [
+    "https://www.nab.com.au/business/insights/investments/geopolitical-risk-and-how-it-impacts-investors"
+   ]
+  },
+  {
+   "id": "rare_earth",
+   "term": "희토류",
+   "definition": "전기차 모터 자석, 풍력발전, 반도체 장비 등에 쓰이는 17가지 특별한 광물을 묶어 부르는 말이에요.",
+   "example": "희토류 자석은 전기차 모터와 풍력발전기에 들어가요.",
+   "why": "공급이 한 나라에 몰려 있어, 수출 제한 뉴스가 나오면 관련 산업이 영향을 받을 수 있어요.",
+   "category": "에너지·산업·소비재",
+   "verified": true,
+   "sources": [
+    "https://www.iea.org/reports/rare-earth-elements/executive-summary",
+    "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry"
+   ]
   }
  ]
 }
