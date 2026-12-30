@@ -2635,6 +2635,68 @@
     "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry",
     "https://www.nab.com.au/business/insights/investments/geopolitical-risk-and-how-it-impacts-investors"
    ]
+  },
+  {
+   "id": "ai-2026-12-31",
+   "title": "매출은 늘었는데 남는 돈은 왜 줄까요",
+   "terms": [
+    "gross_margin",
+    "data_center",
+    "guidance"
+   ],
+   "cards": [
+    "인텔은 데이터센터 매출이 크게 늘었지만, 4분기엔 남는 돈의 비율이 낮아질 거라고 알렸어요.",
+    "매출총이익률은 판 돈에서 만드는 데 든 원가를 빼고 남는 비율이에요. 100원 팔아 40원 남으면 40%예요.",
+    "회사가 미리 알리는 다음 분기 전망을 가이던스라고 해요. 인텔은 매출도 직전 분기보다 줄 거라고 했어요.",
+    "이유는 이스라엘 공장 사고로 생산이 멈춘 것과 PC 시장 둔화예요. 공장이 멈추면 비용 부담이 커져요.",
+    "다음에 '매출 증가' 뉴스를 보면 남는 비율인 마진과 회사의 가이던스도 함께 확인해 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "100원어치를 팔고 원가가 60원이면 매출총이익률은?",
+     "options": [
+      "40%",
+      "60%",
+      "100%",
+      "4%"
+     ],
+     "answer": 0,
+     "explain": "(100-60)÷100=40%예요. 판 돈에서 원가를 빼고 남는 비율이에요."
+    },
+    {
+     "q": "회사가 미리 알리는 다음 분기 실적 전망을 뭐라고 할까요?",
+     "options": [
+      "배당락",
+      "가이던스",
+      "액면분할",
+      "자사주 소각"
+     ],
+     "answer": 1,
+     "explain": "가이던스는 회사가 스스로 내놓는 앞으로의 실적 전망이에요."
+    },
+    {
+     "q": "인텔 뉴스에서 4분기 마진이 낮아질 거라고 한 이유로 알맞은 것은?",
+     "options": [
+      "이스라엘 공장 사고와 PC 시장 둔화",
+      "데이터센터 사업을 접어서",
+      "배당을 늘려서",
+      "회사 이름을 바꿔서"
+     ],
+     "answer": 0,
+     "explain": "공장 가동이 멈춘 일과 PC 시장 둔화가 함께 영향을 줬다고 알려졌어요."
+    }
+   ],
+   "stage": 2,
+   "date": "2026-12-31",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fazc4dkp2TlFLWkxZbnk1WEpZT2xhVFlrMmV4UVM4cGRxREd5N0xYeE1EWUZuU0NyWUFYb1RxMldpS2NDMUwyblgzOU1Semd2a3pHOGJZM3pmcjdwNThpZXZja1dSeTQ?oc=5",
+   "verified": true,
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm",
+    "https://www.etnews.com/20261030000003",
+    "https://www.dhdaily.co.kr/news/articleView.html?idxno=27709",
+    "https://www.tikr.com/ko/blog/intel-tumbles-as-israel-fab-shutdown-and-substrate-shortage-hit-q4-guidance",
+    "https://taxguide.im/blog/gross-profit-gross-margin-management"
+   ]
   }
  ]
 }
