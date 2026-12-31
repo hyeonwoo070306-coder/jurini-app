@@ -2697,6 +2697,67 @@
     "https://www.tikr.com/ko/blog/intel-tumbles-as-israel-fab-shutdown-and-substrate-shortage-hit-q4-guidance",
     "https://taxguide.im/blog/gross-profit-gross-margin-management"
    ]
+  },
+  {
+   "id": "ai-2027-01-01",
+   "title": "국채금리가 오르면 주식은 왜 부담일까요",
+   "terms": [
+    "treasury_yield",
+    "oil_price",
+    "rate_hike"
+   ],
+   "cards": [
+    "올해 마지막 거래일, 미국 증시는 유가와 국채금리가 오르면서 내렸어요.",
+    "국채금리는 나라가 빌린 돈에 주는 이자율이에요. 다른 대출 금리를 정할 때 기준이 되기도 해요.",
+    "국채금리가 오르면 안전한 국채의 매력이 커져요. 기업의 이자 부담도 늘어서 주식엔 부담이 될 수 있어요.",
+    "유가 상승은 물가 걱정으로 이어져요. 연준 의사록도 금리를 더 올릴 수 있다는 분위기여서 걱정이 겹쳤어요.",
+    "다음에 금리 뉴스를 보면 왜 올랐는지, 물가 걱정인지 경기가 좋아서인지 먼저 확인해 봐요."
+   ],
+   "quiz": [
+    {
+     "q": "국채금리는 무엇일까요?",
+     "options": [
+      "나라가 빌린 돈에 주는 이자율",
+      "회사가 나눠주는 배당금",
+      "물건 값이 오르는 속도",
+      "주식 거래 수수료"
+     ],
+     "answer": 0,
+     "explain": "국채는 나라가 돈을 빌리며 발행하는 채권이고, 국채금리는 그 이자율이에요."
+    },
+    {
+     "q": "국채금리가 오르면 주식에 부담이 될 수 있는 이유로 알맞은 것은?",
+     "options": [
+      "안전한 국채의 매력이 커지고 기업의 이자 부담이 늘 수 있어서",
+      "모든 회사의 매출이 바로 두 배가 돼서",
+      "주식 시장이 문을 닫아서",
+      "회사가 이름을 바꿔서"
+     ],
+     "answer": 0,
+     "explain": "국채 이자가 높아지면 안전한 쪽으로 돈이 향할 수 있고, 기업의 돈 빌리는 비용도 늘 수 있어요."
+    },
+    {
+     "q": "유가가 오르면 왜 금리 걱정이 커질 수 있을까요?",
+     "options": [
+      "물가가 오를 수 있어서",
+      "배당이 늘어서",
+      "환율이 멈춰서",
+      "주식이 상장폐지돼서"
+     ],
+     "answer": 0,
+     "explain": "기름값이 오르면 운송비와 생산비가 늘어 물가가 오를 수 있고, 그러면 금리를 더 올릴 수 있다는 걱정이 생겨요."
+    }
+   ],
+   "stage": 3,
+   "date": "2027-01-01",
+   "news_url": "https://fnnews.com/news/202701010651095032",
+   "verified": true,
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+    "https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+    "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
+    "https://kbthink.com/bond/treasury-yield-rise.html"
+   ]
   }
  ]
 }

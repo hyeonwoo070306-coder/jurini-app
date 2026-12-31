@@ -1,62 +1,61 @@
 {
- "id": "ai-2026-12-31",
- "title": "매출은 늘었는데 남는 돈은 왜 줄까요",
+ "id": "ai-2027-01-01",
+ "title": "국채금리가 오르면 주식은 왜 부담일까요",
  "terms": [
-  "gross_margin",
-  "data_center",
-  "guidance"
+  "treasury_yield",
+  "oil_price",
+  "rate_hike"
  ],
  "cards": [
-  "인텔은 데이터센터 매출이 크게 늘었지만, 4분기엔 남는 돈의 비율이 낮아질 거라고 알렸어요.",
-  "매출총이익률은 판 돈에서 만드는 데 든 원가를 빼고 남는 비율이에요. 100원 팔아 40원 남으면 40%예요.",
-  "회사가 미리 알리는 다음 분기 전망을 가이던스라고 해요. 인텔은 매출도 직전 분기보다 줄 거라고 했어요.",
-  "이유는 이스라엘 공장 사고로 생산이 멈춘 것과 PC 시장 둔화예요. 공장이 멈추면 비용 부담이 커져요.",
-  "다음에 '매출 증가' 뉴스를 보면 남는 비율인 마진과 회사의 가이던스도 함께 확인해 봐요."
+  "올해 마지막 거래일, 미국 증시는 유가와 국채금리가 오르면서 내렸어요.",
+  "국채금리는 나라가 빌린 돈에 주는 이자율이에요. 다른 대출 금리를 정할 때 기준이 되기도 해요.",
+  "국채금리가 오르면 안전한 국채의 매력이 커져요. 기업의 이자 부담도 늘어서 주식엔 부담이 될 수 있어요.",
+  "유가 상승은 물가 걱정으로 이어져요. 연준 의사록도 금리를 더 올릴 수 있다는 분위기여서 걱정이 겹쳤어요.",
+  "다음에 금리 뉴스를 보면 왜 올랐는지, 물가 걱정인지 경기가 좋아서인지 먼저 확인해 봐요."
  ],
  "quiz": [
   {
-   "q": "100원어치를 팔고 원가가 60원이면 매출총이익률은?",
+   "q": "국채금리는 무엇일까요?",
    "options": [
-    "40%",
-    "60%",
-    "100%",
-    "4%"
+    "나라가 빌린 돈에 주는 이자율",
+    "회사가 나눠주는 배당금",
+    "물건 값이 오르는 속도",
+    "주식 거래 수수료"
    ],
    "answer": 0,
-   "explain": "(100-60)÷100=40%예요. 판 돈에서 원가를 빼고 남는 비율이에요."
+   "explain": "국채는 나라가 돈을 빌리며 발행하는 채권이고, 국채금리는 그 이자율이에요."
   },
   {
-   "q": "회사가 미리 알리는 다음 분기 실적 전망을 뭐라고 할까요?",
+   "q": "국채금리가 오르면 주식에 부담이 될 수 있는 이유로 알맞은 것은?",
    "options": [
-    "배당락",
-    "가이던스",
-    "액면분할",
-    "자사주 소각"
-   ],
-   "answer": 1,
-   "explain": "가이던스는 회사가 스스로 내놓는 앞으로의 실적 전망이에요."
-  },
-  {
-   "q": "인텔 뉴스에서 4분기 마진이 낮아질 거라고 한 이유로 알맞은 것은?",
-   "options": [
-    "이스라엘 공장 사고와 PC 시장 둔화",
-    "데이터센터 사업을 접어서",
-    "배당을 늘려서",
-    "회사 이름을 바꿔서"
+    "안전한 국채의 매력이 커지고 기업의 이자 부담이 늘 수 있어서",
+    "모든 회사의 매출이 바로 두 배가 돼서",
+    "주식 시장이 문을 닫아서",
+    "회사가 이름을 바꿔서"
    ],
    "answer": 0,
-   "explain": "공장 가동이 멈춘 일과 PC 시장 둔화가 함께 영향을 줬다고 알려졌어요."
+   "explain": "국채 이자가 높아지면 안전한 쪽으로 돈이 향할 수 있고, 기업의 돈 빌리는 비용도 늘 수 있어요."
+  },
+  {
+   "q": "유가가 오르면 왜 금리 걱정이 커질 수 있을까요?",
+   "options": [
+    "물가가 오를 수 있어서",
+    "배당이 늘어서",
+    "환율이 멈춰서",
+    "주식이 상장폐지돼서"
+   ],
+   "answer": 0,
+   "explain": "기름값이 오르면 운송비와 생산비가 늘어 물가가 오를 수 있고, 그러면 금리를 더 올릴 수 있다는 걱정이 생겨요."
   }
  ],
- "stage": 2,
- "date": "2026-12-31",
- "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fazc4dkp2TlFLWkxZbnk1WEpZT2xhVFlrMmV4UVM4cGRxREd5N0xYeE1EWUZuU0NyWUFYb1RxMldpS2NDMUwyblgzOU1Semd2a3pHOGJZM3pmcjdwNThpZXZja1dSeTQ?oc=5",
+ "stage": 3,
+ "date": "2027-01-01",
+ "news_url": "https://fnnews.com/news/202701010651095032",
  "verified": true,
  "sources": [
-  "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm",
-  "https://www.etnews.com/20261030000003",
-  "https://www.dhdaily.co.kr/news/articleView.html?idxno=27709",
-  "https://www.tikr.com/ko/blog/intel-tumbles-as-israel-fab-shutdown-and-substrate-shortage-hit-q4-guidance",
-  "https://taxguide.im/blog/gross-profit-gross-margin-management"
+  "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+  "https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+  "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
+  "https://kbthink.com/bond/treasury-yield-rise.html"
  ]
 }
