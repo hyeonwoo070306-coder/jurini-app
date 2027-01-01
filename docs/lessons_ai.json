@@ -2758,6 +2758,65 @@
     "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
     "https://kbthink.com/bond/treasury-yield-rise.html"
    ]
+  },
+  {
+   "id": "ai-2027-01-02",
+   "title": "증시가 쉬는 날, 새 소식은 어디로 갈까요",
+   "terms": [
+    "stock",
+    "stock_index"
+   ],
+   "cards": [
+    "1월 1일 새해 첫날 미국과 한국 증시가 모두 쉬었어요. 새해 첫 거래는 4일 월요일이에요.",
+    "증시는 주말과 공휴일에 문을 닫아요. 쉬는 날엔 주식을 사고팔 수 없어서 지수도 움직이지 않아요.",
+    "쉬는 동안에도 새 소식은 나와요. 그 소식은 다음 거래일 시장에 한꺼번에 반영될 수 있어요.",
+    "한국은 새해 첫 거래일인 4일에 평소보다 한 시간 늦은 오전 10시에 시작해요.",
+    "다음에 긴 연휴 뉴스를 보면 쉬는 동안 어떤 소식이 쌓였는지 먼저 살펴봐요."
+   ],
+   "quiz": [
+    {
+     "q": "2027년 한국 증시의 새해 첫 거래일은 언제일까요?",
+     "options": [
+      "1월 4일 월요일",
+      "1월 1일 금요일",
+      "1월 2일 토요일",
+      "1월 3일 일요일"
+     ],
+     "answer": 0,
+     "explain": "1월 1일은 신정 휴장이고 2~3일은 주말이라 4일 월요일에 첫 거래를 시작해요."
+    },
+    {
+     "q": "증시가 쉬는 날 주식 지수는 어떻게 될까요?",
+     "options": [
+      "거래가 없어서 움직이지 않아요",
+      "하루 종일 오르내려요",
+      "저절로 두 배가 돼요",
+      "매일 같은 값으로 정해져요"
+     ],
+     "answer": 0,
+     "explain": "거래가 열리지 않으면 가격이 새로 정해지지 않아서 지수도 움직이지 않아요."
+    },
+    {
+     "q": "증시가 쉬는 동안 나온 소식은 어떻게 될 수 있을까요?",
+     "options": [
+      "다음 거래일에 한꺼번에 반영될 수 있어요",
+      "영원히 사라져요",
+      "휴장 중에 자동으로 거래돼요",
+      "다음 해에 반영돼요"
+     ],
+     "answer": 0,
+     "explain": "쉬는 동안 쌓인 소식은 문을 다시 여는 거래일에 한꺼번에 반영될 수 있어요."
+    }
+   ],
+   "stage": 1,
+   "date": "2027-01-02",
+   "news_url": "https://www.ggilbo.com/news/articleView.html?idxno=1202636",
+   "verified": true,
+   "sources": [
+    "https://www.nyse.com/trade/hours-calendars",
+    "https://www.dailian.co.kr/news/view/1733650/2027%EB%85%84-%EC%B2%AB-%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%9D%801%EC%9B%94-4%EC%9D%BC-%EC%98%A4%EC%A0%84-2026",
+    "https://www.newspost.kr/news/articleView.html?idxno=228600"
+   ]
   }
  ]
 }
