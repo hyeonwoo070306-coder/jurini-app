@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "note": "회사 관련 뉴스를 AI(Claude)가 쉽게 요약한 것. type: good=호재, bad=악재, watch=지켜볼 일",
  "market": [
   {
@@ -40,6 +40,19 @@
     "export_control"
    ],
    "learn": "코스피는 한국 대표 회사들의 주가를 모은 지수예요. 큰 회사가 흔들리면 지수도 움직여요."
+  },
+  {
+   "date": "2027-01-01",
+   "type": "watch",
+   "title": "새해 첫날 미국과 한국 증시가 모두 쉬고, 4일 월요일에 새해 첫 거래를 시작해요",
+   "impact": "시장이 쉬는 날에는 주식값이 움직이지 않아요. 쉬는 동안 나온 소식은 다음 거래일 시장에 한꺼번에 반영될 수 있어요.",
+   "source": "금강일보",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1202636",
+   "terms": [
+    "stock",
+    "stock_index"
+   ],
+   "learn": "증시는 주말과 공휴일에 문을 닫아요. 그래서 쉬는 동안 쌓인 소식이 다음 거래일에 한꺼번에 반영되기도 해요."
   }
  ],
  "companies": {
@@ -843,6 +856,18 @@
   ],
   "V": [
    {
+    "date": "2027-01-01",
+    "type": "good",
+    "title": "비자의 스테이블코인 결제액이 1년 사이 7배 넘게 늘었다는 보도가 나왔어요",
+    "impact": "스테이블코인은 값이 안정적인 디지털 돈이에요. 비자 결제망을 쓰는 새 방식이 커지고 있다는 뜻이에요.",
+    "source": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oUVBsWk1jN0pwRkpTWkp0REk5MXU5QXhZQXZTVlZCenpUQ09LZlA2dEVmLTNsUGgyQ09IOHJJU29aLVoybExHR0ttS1ZuQzlk?oc=5",
+    "terms": [
+     "payment_network"
+    ],
+    "learn": "결제망은 카드 결제가 오가는 길이에요. 쓰는 사람과 방식이 늘면 결제망의 쓸모가 커져요."
+   },
+   {
     "date": "2026-12-31",
     "type": "watch",
     "title": "KB국민카드가 비자 시그니처 혜택이 들어간 체크카드를 내놓았어요",
@@ -880,19 +905,6 @@
      "consensus"
     ],
     "learn": "비자는 카드가 쓰일 때마다 수수료를 벌어요. 소비가 예상(컨센서스)보다 많으면 결제액도 늘어요."
-   },
-   {
-    "date": "2026-12-26",
-    "type": "watch",
-    "title": "비자가 원화 스테이블코인을 해외에서 쓰도록 연결하는 시험을 한국 카드사와 해요",
-    "impact": "비자는 코인을 직접 만들지 않고, 해외에서 쓰고 결제하는 길만 맡는다고 해요. 새 결제 방식이 생겨도 비자 결제망을 쓰게 하려는 시도예요.",
-    "source": "블록체인투데이",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90UHVTWng3ZUxTUU5rQXRTVmpNRThXWm9PekpRX2tsd1UyNjNwSXZNT3Y4T0pXSklCYzVER201cExDa1ZHQVU0TnVLeUhYbm5UcXZhaHZ3bExlWG0zSWJIaDZWdkpZY0ZiMWo4Q2RtTUk?oc=5",
-    "terms": [
-     "payment_network",
-     "exchange_rate"
-    ],
-    "learn": "결제망은 사는 사람과 파는 가게를 이어 주는 길이에요. 새 돈의 형태가 나와도 이 길을 맡으면 수수료를 벌 수 있어요."
    }
   ],
   "JNJ": [
@@ -2862,6 +2874,19 @@
   ],
   "000270": [
    {
+    "date": "2027-01-01",
+    "type": "good",
+    "title": "기아가 인도에서 한 해 판매 33만 대로 신기록을 세웠고, 2030년 초 목표로 제2공장을 지어 생산 능력을 63만 대로 늘려요",
+    "impact": "인도는 자동차를 사는 사람이 빠르게 늘어나는 큰 시장이에요. 공장을 늘리면 더 많이 팔 수 있지만, 큰돈이 들어가는 계획이에요.",
+    "source": "한국신용신문",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HMWxnSEU2d3hWaXBKV3Y4TkZsMlJ4a1VEQVJsMDNEOUUxTXRLY3YxYUR2TktlSVp4SUxNQTg0X3Q1Z2x2dzViak1ldVFTUl9jMGc1bG5CZFVnQ2g5WDN3RFBKZUR1YXdXMXFJ?oc=5",
+    "terms": [
+     "capex",
+     "market_share"
+    ],
+    "learn": "설비투자(capex)는 공장처럼 오래 쓸 것에 쓰는 돈이에요. 지금은 돈이 나가지만 나중에 더 많이 팔 기반이 돼요."
+   },
+   {
     "date": "2026-12-31",
     "type": "good",
     "title": "기아가 캐나다에서 4만 달러 이하 전기차 EV3를 내놓았어요",
@@ -2899,18 +2924,6 @@
      "exchange_rate"
     ],
     "learn": "영업이익률은 100원 팔아 본업으로 남긴 돈이에요. 매출이 늘어도 이 비율이 떨어질 수 있어요."
-   },
-   {
-    "date": "2026-12-28",
-    "type": "watch",
-    "title": "기아 실적이 내년 상반기 저점을 지나 하반기부터 회복할 것이라는 전망이 나왔어요",
-    "impact": "증권가 전망이라 실제와 다를 수 있어요. 자동차 업황과 환율에 따라 회복 시기가 달라질 수 있어요.",
-    "source": "경제타임스",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JVHhfUV8xak03eVhfYjFKTzAwRW9OMEpwVm05a0NXSGJwaktCZXQyaG05UWVUbHV3TWY1ZDVNNEozRXZCZHRLRUdmM1hSSWVUQ3Nj?oc=5",
-    "terms": [
-     "operating_income"
-    ],
-    "learn": "영업이익은 본업으로 번 돈이에요. 저점이라는 건 이 돈이 가장 적은 시기를 말해요."
    }
   ],
   "015760": [
@@ -3184,6 +3197,18 @@
    {
     "date": "2027-01-01",
     "type": "good",
+    "title": "정기선 HD현대 회장이 47억 원 규모 자사주를 사서 지분율이 9.71%가 됐어요",
+    "impact": "회사 대표가 자기 돈으로 회사 주식을 더 샀다는 소식이에요. 회사 경영을 책임지고 가겠다는 뜻으로 읽는 사람이 많아요.",
+    "source": "뉴스토마토",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50anVkbmozU1RGZ1FQd3VRQUE3ZWdpMVhrRFVRUm1tZzB1YzBDLWpCUUZablREV25kUm9mY0hxbnpHOThXWVd0WjhuX25leksyVlllTm44WVlfMlE1N1JTTg?oc=5",
+    "terms": [
+     "largest_shareholder"
+    ],
+    "learn": "최대주주는 회사에서 지분이 가장 많은 사람이에요. 이 사람이 지분을 늘리면 회사를 더 책임지고 이끈다는 신호로 볼 수 있어요."
+   },
+   {
+    "date": "2027-01-01",
+    "type": "good",
     "title": "정기선 HD현대 회장이 자기 회사 주식을 47억 원어치 샀어요",
     "impact": "회사를 이끄는 사람이 직접 주식을 샀다는 사실이에요. 회장의 지분율이 9.71%로 올랐어요.",
     "source": "뉴스토마토",
@@ -3218,22 +3243,22 @@
      "disclosure"
     ],
     "learn": "대주주가 주식을 사면 지분율이 올라가 경영권이 안정돼요."
-   },
-   {
-    "date": "2026-12-30",
-    "type": "good",
-    "title": "HD현대일렉트릭이 약 2,225억 원 규모 영덕남부 풍력 공사 계약을 공시했어요",
-    "impact": "큰 수주는 앞으로 받을 매출이 늘어난다는 뜻이에요. 다만 이번 계약은 정식 계약 전 단계인 텀 시트 구조라는 해설이 있어요.",
-    "source": "한국투데이",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0MmZpVy10eDlNYlk2bUVFdkRrc1BlWTBobFZfMm5GcmlkRU42NzBWenlVcWgydFE1UXFWUDdpcmRyNUdrSURCY09mcVdZTzUzcEhBdXlLQU5iNGp3ZFBFZ05BS2w0aDhIaXc?oc=5",
-    "terms": [
-     "backlog",
-     "disclosure"
-    ],
-    "learn": "수주잔고는 계약했지만 아직 매출로 잡히지 않은 일감이에요. 많을수록 앞으로 일이 많다는 뜻이에요."
    }
   ],
   "005490": [
+   {
+    "date": "2027-01-01",
+    "type": "good",
+    "title": "POSCO홀딩스가 자사주 취득 결과를 보고했어요",
+    "impact": "회사가 자기 주식을 사들였다는 공시예요. 주주에게 돌려주는 방법 중 하나로 여겨져요.",
+    "source": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GN09YS3JXTVd0N09pdHctZmdETTNWSkJEMEE0ejJBUW10QWl0RUZ1QlRWZXVzcnVuTmhnWnpJdGgtRHNZS3FUX24wTQ?oc=5",
+    "terms": [
+     "buyback",
+     "disclosure"
+    ],
+    "learn": "자사주 매입은 회사가 자기 주식을 사는 거예요. 공시는 회사가 중요한 일을 공식으로 알리는 글이에요."
+   },
    {
     "date": "2026-12-30",
     "type": "good",
@@ -3272,19 +3297,6 @@
      "share_cancellation"
     ],
     "learn": "자사주 소각은 산 주식을 없애는 거예요. 총 주식 수가 줄어 주당 가치가 커질 수 있어요."
-   },
-   {
-    "date": "2026-12-29",
-    "type": "watch",
-    "title": "POSCO홀딩스가 HMM 인수 참여는 아직 결정된 바 없다고 밝혔어요",
-    "impact": "소문이 났지만 검토 단계라는 답이에요. 결정되면 큰 인수라 영향이 커요.",
-    "source": "한스경제",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtd0tlOUlmT2luYlZWOEdDenNtVlhweVRsNHJ3dU1QOHRaeUF3cHJ3RXZBdXY5am1PQkozRTlsSzBobE5yeTJZVE9KRHUwQzFIYUJqdmxqYnNvUmduSTN6VVZ2RWhpY1FFMmdsUA?oc=5",
-    "terms": [
-     "mna",
-     "disclosure"
-    ],
-    "learn": "인수합병은 다른 회사를 사는 일이에요. 돈이 많이 드니 신중히 봐야 해요."
    }
   ],
   "012330": [
@@ -3873,6 +3885,19 @@
   ],
   "006800": [
    {
+    "date": "2027-01-01",
+    "type": "bad",
+    "title": "두나무 합병이 무산되면서 미래에셋이 투자한 8000억 원이 묶일 수 있다는 보도가 나왔어요",
+    "impact": "투자한 돈을 당장 되찾기 어려울 수 있다는 걱정이에요. 다만 앞으로 어떻게 풀릴지는 아직 정해지지 않았어요.",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1ZFNqbXVMNTljOU9RZ2VkbVRRRkIzemEtVWJQMzU5T01rNlJob3Fzd1gyYy1sOHpGcmZCUDdxTXpzOXhXWUNZRXQ4b3p3M3J0UlE?oc=5",
+    "terms": [
+     "mna",
+     "merger"
+    ],
+    "learn": "합병은 두 회사가 하나로 합치는 일이에요. 계획대로 안 되면 이미 넣은 돈이 어떻게 될지 불확실해져요."
+   },
+   {
     "date": "2026-12-31",
     "type": "bad",
     "title": "증권주가 고점보다 크게 떨어지고 거래가 줄어 실적도 꺾였다는 분석이 나왔어요",
@@ -3909,18 +3934,6 @@
      "market_share"
     ],
     "learn": "거래대금은 하루에 주식이 거래된 돈이에요. 많을수록 증권사가 수수료를 더 벌어요."
-   },
-   {
-    "date": "2026-12-28",
-    "type": "good",
-    "title": "미래에셋증권이 지난해 대형 증권사 해외 순이익의 67.6%를 차지했어요",
-    "impact": "해외 사업에서 돈을 잘 번다는 뜻이에요. 한국 시장에만 기대지 않는 점이 강점이에요.",
-    "source": "이포커스",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oMXpHY2pCQjVhRHlsNndWNnhNZ1ZsMXFCNFZQTENVTjd0TE43eHd3LWdnMlFZTV9QUFM5WWlfV1d2b2JIdERMbnhtOXUtSHFWUW1jblBodTJELVJNSVpNYThBMTZTOVBWUmpzUEpn?oc=5",
-    "terms": [
-     "net_income"
-    ],
-    "learn": "순이익은 모든 비용과 세금을 빼고 남은 돈이에요. 해외에서 번 순이익 비중이 크면 수입처가 다양해요."
    }
   ],
   "139480": [
@@ -4137,6 +4150,18 @@
   ],
   "034220": [
    {
+    "date": "2027-01-01",
+    "type": "good",
+    "title": "LG디스플레이의 스마트폰용 OLED 시장 점유율이 처음으로 20%를 넘었어요",
+    "impact": "스마트폰 화면 시장에서 더 많이 팔게 됐다는 뜻이에요. 점유율이 오르면 회사의 매출 기반이 넓어져요.",
+    "source": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLMUxUMUl2MDFUWDFnOFo4TVJGSDFIU1RpdjFqcGpGaG5FaGtEU2MtQWZpelg4R29ZNHpxdmZyeGtBMk84TzF5WGU5RQ?oc=5",
+    "terms": [
+     "market_share"
+    ],
+    "learn": "시장 점유율은 전체 판매 중 한 회사가 차지하는 비율이에요. 오르면 경쟁에서 더 많이 팔고 있다는 뜻이에요."
+   },
+   {
     "date": "2026-12-31",
     "type": "bad",
     "title": "협력사 해킹으로 공장이 멈춘 사례가 나와 전자업계가 공급망 보안을 강화해야 해요",
@@ -4173,18 +4198,6 @@
      "mna"
     ],
     "learn": "자산을 사고파는 일은 회사의 돈 사정과 사업 규모를 바꿔요. 잔금이 들어와야 거래가 끝나요."
-   },
-   {
-    "date": "2026-12-26",
-    "type": "bad",
-    "title": "삼성디스플레이의 차량용 OLED 점유율이 50%대로 내려가고 LG·BOE가 따라오고 있다는 분석이 나왔어요",
-    "impact": "경쟁사가 점유율을 나눠 가지면서 시장 판이 바뀌고 있어요. LG디스플레이에게는 기회가 될 수 있지만, 중국 BOE의 추격도 만만치 않아요.",
-    "source": "엠투데이",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xX3Y3OWNpMkdPU2EyTk9yZTFNSm5PUEFtV2ZGTjBRUnlRVUZUNHpQNzkxbV9MeXQ0aG5hUThUcllFS3BvcUw5Q0dHeDFWVFRabFlDVnJOMVlvNktOdVZOeGtnZ0dnNVdsaUZzNTZRcw?oc=5",
-    "terms": [
-     "market_share"
-    ],
-    "learn": "시장점유율은 전체 시장에서 한 회사가 차지하는 몫이에요. 1위 몫이 줄면 2위권 회사에 기회가 생기기도 해요."
    }
   ],
   "003490": [
