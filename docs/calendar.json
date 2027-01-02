@@ -1,25 +1,7 @@
 {
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "note": "경제 지표는 각 기관 공식 일정, 실적 발표일은 회사가 공식 발표한 날짜예요. 시각은 한국 시간.",
  "events": [
-  {
-   "date": "2026-12-18",
-   "kst": null,
-   "type": "earnings",
-   "kind": "earnings",
-   "ticker": "MU",
-   "when": "after",
-   "title": "마이크론 실적 발표",
-   "source": "Micron IR",
-   "url": "https://investors.micron.com/events-and-presentations/",
-   "id": "2026-12-18:MU",
-   "result": {
-    "summary": "마이크론 회계연도 1분기 매출 636.1억 달러로 작년 같은 분기(136.4억)보다 크게 늘었고, 순이익은 472억 달러였어요.",
-    "impact": "컴퓨터 메모리 반도체를 파는 회사의 매출과 이익이 작년보다 크게 늘었어요. 회사는 다음 분기에도 또 최고 기록을 낼 것으로 본다고 밝혔어요.",
-    "source": "Micron IR",
-    "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
-   }
-  },
   {
    "date": "2026-12-23",
    "kst": "2026-12-23 22:30",
